@@ -1,0 +1,32 @@
+id: ap2-sec-005
+exam: a-plus-core-2
+domain: security
+objective: Security principles
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - least-privilege
+prompt: A new help desk analyst needs to reset passwords for staff accounts. The admin gives them **only** the password-reset right, not full domain admin rights. Which principle is this?
+options:
+  - id: least
+    text: Least privilege
+  - id: mfa
+    text: Multifactor authentication
+  - id: sso
+    text: Single sign-on
+  - id: dlp
+    text: Data loss prevention
+correct: least
+explanation: |-
+  **Least privilege** means giving each account only the rights it needs for its job. If the account is misused or compromised, the damage stays limited.
+
+  - **MFA** strengthens sign-in.
+  - **SSO** lets one sign-in cover many apps.
+  - **DLP** stops sensitive data from leaving the organization.
+references:
+  - title: Principle of least privilege
+    url: https://en.wikipedia.org/wiki/Principle_of_least_privilege
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,34 @@
+id: ap1-hw-004
+exam: a-plus-core-1
+domain: hardware
+objective: "RAM types: ECC"
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - memory
+  - ecc
+  - server
+prompt: A database server must keep running even if a single bit in memory is flipped by electrical noise. Which memory type detects **and corrects** such errors on the fly?
+options:
+  - id: ecc
+    text: ECC memory
+  - id: nonecc
+    text: Non-ECC memory
+  - id: parity
+    text: Parity memory
+  - id: sodimm
+    text: SODIMM
+correct: ecc
+explanation: |-
+  **ECC** (error-correcting code) memory finds and **fixes** single-bit errors as it works, and detects (but cannot fix) two-bit errors. It is standard in servers.
+
+  - **Parity** memory can only **detect** a single-bit error; it cannot repair it.
+  - **Non-ECC** memory, used in most home PCs, notices nothing, so a flipped bit may crash the app or the system.
+  - **SODIMM** is a size of module, not an error-checking feature.
+references:
+  - title: ECC memory
+    url: https://en.wikipedia.org/wiki/ECC_memory
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

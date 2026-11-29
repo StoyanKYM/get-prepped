@@ -1,0 +1,32 @@
+id: ap2-sw-006
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: Troubleshooting mobile security
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - rooting
+  - jailbreak
+  - mdm
+prompt: An employee's Android phone can no longer open company email, and the MDM portal flags the device as non-compliant. The employee admits they **rooted** it to install a custom theme. Why was it blocked?
+options:
+  - id: root
+    text: Rooting gives apps full administrative control and bypasses the OS's security protections, so MDM blocks such devices
+  - id: battery
+    text: Rooting drains the battery faster
+  - id: cellular
+    text: Rooted phones cannot use cellular data
+  - id: storage
+    text: Rooting fills the storage
+correct: root
+explanation: |-
+  **Rooting** (Android) and **jailbreaking** (iOS) give root-level access. Apps can then bypass sandboxing and the OS's security model, and some updates stop working. MDM detects this, and often Developer Mode too, and blocks access to corporate data.
+
+  The fix is to restore the official firmware (a factory reset with the stock OS) and re-enrol the phone in MDM.
+references:
+  - title: Rooting (Android)
+    url: https://en.wikipedia.org/wiki/Rooting_(Android)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

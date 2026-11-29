@@ -1,0 +1,49 @@
+id: ap1-net-009
+exam: a-plus-core-1
+domain: networking
+objective: "IPv4 addressing: private and public ranges"
+difficulty: hard
+type: categorize
+status: published
+set: 1
+tags:
+  - ipv4
+  - rfc1918
+prompt: Sort each IPv4 address into private (RFC 1918) or public.
+categories:
+  - id: private
+    text: Private
+  - id: public
+    text: Public
+items:
+  - id: a10
+    text: 10.20.1.5
+    category: private
+  - id: a172
+    text: 172.16.8.1
+    category: private
+  - id: a192
+    text: 192.168.50.10
+    category: private
+  - id: g8
+    text: 8.8.4.4
+    category: public
+  - id: a17232
+    text: 172.32.0.1
+    category: public
+  - id: a52
+    text: 52.10.3.4
+    category: public
+explanation: |-
+  RFC 1918 reserves three private ranges that are not routed on the internet:
+
+  - **10.0.0.0 – 10.255.255.255** (10.0.0.0/8)
+  - **172.16.0.0 – 172.31.255.255** (172.16.0.0/12)
+  - **192.168.0.0 – 192.168.255.255** (192.168.0.0/16)
+
+  **172.32.0.1** looks similar but is just outside the 172.16–172.31 range, so it is public. Private hosts reach the internet through NAT on the router.
+references:
+  - title: "RFC 1918: Address Allocation for Private Internets"
+    url: https://www.rfc-editor.org/rfc/rfc1918
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

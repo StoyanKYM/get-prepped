@@ -1,0 +1,31 @@
+id: ap2-sw-010
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: "Troubleshooting Windows: user profiles"
+difficulty: hard
+type: single
+status: published
+set: 1
+tags:
+  - user-profile
+  - ntuser
+prompt: A user's Windows profile is corrupted and loads very slowly. The technician creates a new profile and copies the user's data across. Which items should **not** be copied from the old profile?
+options:
+  - id: ntuser
+    text: NTUSER.DAT and the AppData folder
+  - id: docs
+    text: Documents and Pictures
+  - id: desktop
+    text: Files on the Desktop
+  - id: favorites
+    text: Exported browser bookmarks
+correct: ntuser
+explanation: |-
+  **NTUSER.DAT** holds the user's registry hive, and **AppData** holds app settings and caches. These are where corruption usually lives, so copying them brings the problem along.
+
+  Copy only personal data (Documents, Pictures, Desktop, exported bookmarks), then let the apps rebuild their settings in the new profile.
+references:
+  - title: Roaming user profile
+    url: https://en.wikipedia.org/wiki/Roaming_user_profile
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

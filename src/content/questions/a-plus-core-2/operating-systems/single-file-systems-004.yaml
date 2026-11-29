@@ -1,0 +1,33 @@
+id: ap2-os-004
+exam: a-plus-core-2
+domain: operating-systems
+objective: File systems
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - file-systems
+  - exfat
+prompt: A video editor needs one USB drive that both a Windows PC and a Mac can read **and write**, and some video files are larger than 4 GB. Which file system fits best?
+options:
+  - id: exfat
+    text: exFAT
+  - id: fat32
+    text: FAT32
+  - id: ntfs
+    text: NTFS
+  - id: apfs
+    text: APFS
+correct: exfat
+explanation: |-
+  **exFAT** is read-write on both Windows and macOS and has no 4 GB file-size limit, which makes it the usual choice for removable drives shared between systems.
+
+  - **FAT32** is just as compatible but cannot store a file of **4 GB or more**.
+  - **NTFS** is Windows-native; macOS reads it but cannot write to it out of the box.
+  - **APFS** is Apple's file system; Windows cannot use it without extra software.
+references:
+  - title: exFAT
+    url: https://en.wikipedia.org/wiki/ExFAT
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

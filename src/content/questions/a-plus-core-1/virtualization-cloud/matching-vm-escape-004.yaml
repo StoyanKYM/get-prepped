@@ -1,0 +1,50 @@
+id: ap1-vc-004
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: Virtualization security
+difficulty: medium
+type: matching
+status: published
+set: 1
+tags:
+  - vm-escape
+  - vm-sprawl
+  - security
+prompt: Match each virtualization risk with its description.
+left:
+  - id: escape
+    text: VM escape
+  - id: hopping
+    text: VM hopping
+  - id: sprawl
+    text: VM sprawl
+  - id: sandbox
+    text: Sandbox escape
+right:
+  - id: host
+    text: Code inside a guest breaks out and reaches the hypervisor or host
+  - id: sideways
+    text: An attacker moves from one VM to another VM on the same host
+  - id: unmanaged
+    text: So many VMs are created without control that some are forgotten and left unpatched
+  - id: isolation
+    text: Malicious code gets around the isolation of a sandbox to reach protected parts of the system
+pairs:
+  - - escape
+    - host
+  - - hopping
+    - sideways
+  - - sprawl
+    - unmanaged
+  - - sandbox
+    - isolation
+explanation: |-
+  - **VM escape** usually exploits a flaw in the hypervisor, which is why the hypervisor must be **patched** and securely configured.
+  - **VM hopping** abuses weak isolation or misconfiguration between guests on the same host.
+  - **VM sprawl** is a management problem. Forgotten VMs keep running without updates or monitoring and become easy targets.
+  - **Sandbox escape** is the same idea applied to sandboxes, such as the ones browsers use to isolate websites.
+references:
+  - title: Virtual machine escape
+    url: https://en.wikipedia.org/wiki/Virtual_machine_escape
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

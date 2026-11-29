@@ -1,0 +1,32 @@
+id: ap1-hw-018
+exam: a-plus-core-1
+domain: hardware
+objective: "CPU architecture: 32-bit and 64-bit"
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - cpu
+  - x64
+  - memory
+prompt: A video editor installs **32 GB** of RAM, but the operating system can use only about 4 GB of it. What is the most likely reason?
+options:
+  - id: 32bit
+    text: A 32-bit (x86) operating system is installed
+  - id: arm
+    text: The CPU is ARM-based
+  - id: ecc
+    text: The RAM is not ECC
+  - id: dual
+    text: The modules are in dual-channel mode
+correct: 32bit
+explanation: |-
+  A **32-bit (x86)** operating system can address only about **4 GB** of memory. A **64-bit (x64)** OS removes that limit. A 64-bit OS can also run most 32-bit apps, but not the other way round. Drivers must match the OS version (32 or 64-bit).
+
+  The CPU architecture, ECC and dual-channel mode do not cause this limit.
+references:
+  - title: x86-64
+    url: https://en.wikipedia.org/wiki/X86-64
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

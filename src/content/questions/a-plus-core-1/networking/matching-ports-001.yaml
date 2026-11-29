@@ -1,0 +1,55 @@
+id: ap1-net-001
+exam: a-plus-core-1
+domain: networking
+objective: TCP and UDP ports and protocols
+difficulty: medium
+type: matching
+status: published
+set: 1
+tags:
+  - ports
+prompt: Match each protocol with its default port.
+left:
+  - id: ssh
+    text: SSH
+  - id: dns
+    text: DNS
+  - id: https
+    text: HTTPS
+  - id: rdp
+    text: RDP
+  - id: smb
+    text: SMB
+right:
+  - id: p22
+    text: "22"
+  - id: p53
+    text: "53"
+  - id: p443
+    text: "443"
+  - id: p3389
+    text: "3389"
+  - id: p445
+    text: "445"
+pairs:
+  - - ssh
+    - p22
+  - - dns
+    - p53
+  - - https
+    - p443
+  - - rdp
+    - p3389
+  - - smb
+    - p445
+explanation: |-
+  - **SSH 22**: encrypted remote command line; it replaced Telnet (23), which sends everything in clear text.
+  - **DNS 53**: name resolution (UDP for most queries, TCP for large replies and zone transfers).
+  - **HTTPS 443**: encrypted web traffic (plain HTTP is 80).
+  - **RDP 3389**: Remote Desktop, to control a whole Windows desktop or a single app.
+  - **SMB 445**: Windows file and printer sharing (older networks also used NetBIOS on 137–139).
+references:
+  - title: IANA service name and port number registry
+    url: https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,37 @@
+id: ap2-sec-019
+exam: a-plus-core-2
+domain: security
+objective: Wireless encryption
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - wpa2
+  - aes
+  - tkip
+prompt: Which pairing of wireless protocol and encryption is correct?
+options:
+  - id: wpa2aes
+    text: WPA2 – AES (CCMP)
+  - id: weptkip
+    text: WEP – AES
+  - id: wpa3rc4
+    text: WPA3 – RC4
+  - id: wpatkipaes
+    text: WPA2 – RC4
+correct: wpa2aes
+explanation: |-
+  Each protocol has its own encryption:
+
+  - **WEP**: RC4, broken.
+  - **WPA**: TKIP, a stop-gap that is also broken.
+  - **WPA2**: **AES with CCMP**.
+  - **WPA3**: AES with GCMP, plus SAE for Personal mode and 192-bit strength for Enterprise.
+
+  RC4 belongs only to WEP.
+references:
+  - title: Wi-Fi Protected Access
+    url: https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

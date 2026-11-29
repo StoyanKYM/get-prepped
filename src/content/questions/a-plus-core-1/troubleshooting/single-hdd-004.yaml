@@ -1,0 +1,31 @@
+id: ap1-ts-004
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting storage drives
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - hdd
+  - clicking
+prompt: A desktop's hard disk drive has started making a repeated **clicking** noise and files open slowly. What should be done first?
+options:
+  - id: backup
+    text: Back up the data right away, then plan to replace the drive
+  - id: defrag
+    text: Run a full defragmentation
+  - id: format
+    text: Format the drive and reinstall the OS
+  - id: ignore
+    text: Ignore it; clicking is normal for HDDs
+correct: backup
+explanation: |-
+  Clicking or grinding means a **mechanical** failure of the read/write heads or the platters. The drive may die at any moment, so **save the data first** and then replace it.
+
+  Defragmenting puts heavy load on a failing drive, and formatting destroys the data you are trying to save.
+references:
+  - title: Hard disk drive failure
+    url: https://en.wikipedia.org/wiki/Hard_disk_drive_failure
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

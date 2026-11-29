@@ -1,0 +1,38 @@
+id: az900-gov-match-001
+exam: az-900
+domain: governance
+objective: Describe monitoring tools in Azure
+difficulty: medium
+type: matching
+status: published
+tags: [advisor, monitor, service-health, cost-management]
+prompt: Match each tool to what it gives you.
+left:
+  - { id: advisor, text: "Azure Advisor" }
+  - { id: monitor, text: "Azure Monitor" }
+  - { id: health, text: "Azure Service Health" }
+  - { id: cost, text: "Cost Management" }
+right:
+  - { id: r-advisor, text: "Personalized recommendations for cost, security, reliability, performance and operational excellence" }
+  - { id: r-monitor, text: "Collection and analysis of metrics and logs from Azure, on-premises and other clouds" }
+  - { id: r-health, text: "Outages and planned maintenance that affect the services and regions you use" }
+  - { id: r-cost, text: "Cost analysis, budgets and budget alerts" }
+pairs:
+  - [advisor, r-advisor]
+  - [monitor, r-monitor]
+  - [health, r-health]
+  - [cost, r-cost]
+explanation: |-
+  - **Azure Advisor** evaluates your resources and recommends actions to improve
+    reliability, security, performance, operational excellence and cost.
+  - **Azure Monitor** collects metric and log data, analyzes and visualizes it, and can
+    act on it (for example alerts or autoscaling). It works for Azure, on-premises and
+    multi-cloud resources.
+  - **Azure Service Health** focuses on the services and regions *you* use: outages,
+    planned maintenance and health advisories.
+  - **Cost Management** shows cost analysis and lets you set budgets with alerts.
+references:
+  - { title: "Introduction to Azure Advisor", url: "https://learn.microsoft.com/en-us/azure/advisor/advisor-overview" }
+  - { title: "Azure Monitor overview", url: "https://learn.microsoft.com/en-us/azure/azure-monitor/overview" }
+  - { title: "What is Azure Service Health?", url: "https://learn.microsoft.com/en-us/azure/service-health/overview" }
+  - { title: "What is Cost Management?", url: "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management" }

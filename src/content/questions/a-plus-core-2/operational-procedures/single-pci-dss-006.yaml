@@ -1,0 +1,32 @@
+id: ap2-ops-006
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Regulated data
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - pci-dss
+  - regulated-data
+prompt: An online shop starts taking card payments on its own website. Which standard must it follow for the cardholder data?
+options:
+  - id: pci
+    text: PCI DSS
+  - id: hipaa
+    text: HIPAA
+  - id: gdpr
+    text: Only GDPR
+  - id: eula
+    text: The EULA
+correct: pci
+explanation: |-
+  **PCI DSS** (Payment Card Industry Data Security Standard) is set by the card brands for anyone who stores, processes or sends cardholder data. It requires things such as encryption, firewalls and regular scans, and it forbids storing the CVV after authorization.
+
+  - **HIPAA** covers health information (PHI) in the US.
+  - **GDPR** covers personal data of people in the EU. The shop may need it too, but on its own it is not the card standard.
+references:
+  - title: "PCI Security Standards Council: standards"
+    url: https://www.pcisecuritystandards.org/standards/
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

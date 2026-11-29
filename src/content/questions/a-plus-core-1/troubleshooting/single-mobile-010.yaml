@@ -1,0 +1,32 @@
+id: ap1-ts-010
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting mobile devices: battery"
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - mobile
+  - battery
+  - safety
+prompt: A user's phone case is bulging and the screen is lifting at one edge. What should the technician do?
+options:
+  - id: stop
+    text: Stop using and charging it, and have the swollen battery replaced and recycled safely
+  - id: press
+    text: Press the screen back down and keep using the phone
+  - id: puncture
+    text: Puncture the battery to let the gas out
+  - id: calibrate
+    text: Run a battery calibration
+correct: stop
+explanation: |-
+  A **swollen lithium-ion battery** is a fire hazard. Do not charge it, press on it or puncture it. Take the device out of service, have the battery replaced, and recycle the old one according to local rules.
+
+  Swelling is caused by gas building up inside the cell, often after age, heat or damage.
+references:
+  - title: Lithium-ion battery
+    url: https://en.wikipedia.org/wiki/Lithium-ion_battery
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

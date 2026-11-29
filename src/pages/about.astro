@@ -1,0 +1,37 @@
+---
+import { visibleExams } from '@/lib/exams';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE } from '@/config/site';
+import { examCode } from '@/lib/exam-code';
+
+const codes = (await visibleExams()).map((e) => examCode(e.data));
+const list = codes.length > 1 ? `${codes.slice(0, -1).join(', ')} and ${codes.at(-1)}` : codes[0];
+---
+
+<BaseLayout title="About">
+  <article class="sheet mx-5 mt-12 p-6 sm:mx-auto sm:max-w-[760px] sm:p-10 [&_h2]:mt-12 [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:pl-6">
+    <h1>About</h1>
+    <p class="text-lg text-muted">
+      {SITE.name} is a free practice site for people studying for IT certification exams. It currently offers practice
+      for {list}.
+    </p>
+
+    <h2>How the questions are written</h2>
+    <p>
+      Every question is original. Questions are written from the author's own study notes and mapped to the publicly
+      published skills outline for each exam. Each one has an explanation and links to the relevant public documentation.
+    </p>
+    <p>
+      This site does not contain, and will never publish, real exam questions. Sharing actual exam content breaks the exam
+      provider's rules and devalues the certification for everyone who earned it honestly.
+    </p>
+
+    <h2>What you can do here</h2>
+    <ul>
+      <li>Practice by domain, difficulty and question type, with an explanation after every answer.</li>
+      <li>Take a timed mock exam with a score breakdown by domain.</li>
+      <li>Review the questions you got wrong and practice them again.</li>
+    </ul>
+    <p>Your progress is stored only in your own browser. There are no accounts and no tracking.</p>
+  </article>
+</BaseLayout>

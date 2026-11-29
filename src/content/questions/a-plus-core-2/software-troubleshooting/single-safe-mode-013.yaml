@@ -1,0 +1,31 @@
+id: ap2-sw-013
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: "Troubleshooting Windows: Safe Mode"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - safe-mode
+  - networking
+prompt: An infected PC must be scanned in Safe Mode, but the technician also needs to download the newest malware definitions on that PC first. Which startup option fits?
+options:
+  - id: network
+    text: Safe Mode with Networking
+  - id: safe
+    text: Safe Mode (without networking)
+  - id: cmd
+    text: Safe Mode with Command Prompt
+  - id: normal
+    text: Normal startup
+correct: network
+explanation: |-
+  **Safe Mode** loads only essential drivers and services, so most malware cannot start. **Safe Mode with Networking** also loads the network drivers, so definitions can be downloaded.
+
+  Remember the system should be quarantined: allow only the minimum connection needed, or copy the definitions over from a clean PC on a USB drive instead. **Safe Mode with Command Prompt** gives a command line and no desktop.
+references:
+  - title: Start your PC in safe mode
+    url: https://support.microsoft.com/en-us/windows/start-your-pc-in-safe-mode-in-windows-92c27cff-db89-8644-1ce4-b3e5e56fe234
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

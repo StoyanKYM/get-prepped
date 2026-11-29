@@ -1,0 +1,36 @@
+id: ap1-hw-010
+exam: a-plus-core-1
+domain: hardware
+objective: "Encryption hardware: TPM and HSM"
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - tpm
+  - hsm
+  - encryption
+prompt: A company runs thousands of servers and wants **one central, hardened appliance** to create, store and back up their encryption keys. What should it use?
+options:
+  - id: hsm
+    text: A hardware security module (HSM)
+  - id: tpm
+    text: The TPM chip on each server's motherboard
+  - id: usb
+    text: A USB flash drive in each server
+  - id: bios
+    text: A BIOS supervisor password
+correct: hsm
+explanation: |-
+  An **HSM** is a dedicated, tamper-resistant device (or card) that manages keys for **many** systems at scale, including central backup of those keys.
+
+  A **TPM** is a crypto chip on **one** motherboard that protects keys for that single device, for example for drive encryption or Secure Boot measurements.
+
+  A flash drive is not hardened, and a BIOS password does not manage keys.
+references:
+  - title: Hardware security module
+    url: https://en.wikipedia.org/wiki/Hardware_security_module
+  - title: Trusted Platform Module overview
+    url: https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/trusted-platform-module-overview
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

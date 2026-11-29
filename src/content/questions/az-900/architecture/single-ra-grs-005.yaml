@@ -1,0 +1,25 @@
+id: az900-arch-005
+exam: az-900
+domain: architecture
+objective: Describe Azure Storage redundancy options
+difficulty: medium
+type: single
+status: published
+tags: [storage, redundancy]
+prompt: >-
+  An app must be able to **read** its data from the secondary region **at any time**,
+  even while the primary region is working normally. Which option meets this?
+options:
+  - { id: ragrs, text: "Read-access geo-redundant storage (RA-GRS)" }
+  - { id: grs, text: "Geo-redundant storage (GRS)" }
+  - { id: zrs, text: "Zone-redundant storage (ZRS)" }
+  - { id: lrs, text: "Locally redundant storage (LRS)" }
+correct: ragrs
+explanation: |-
+  With **GRS** or **GZRS**, the copy in the secondary region can be read **only after a
+  failover** to that region. If you need read access to the secondary region all the
+  time, choose **RA-GRS** or **RA-GZRS**.
+
+  LRS and ZRS keep data only in the primary region.
+references:
+  - { title: "Azure Storage redundancy", url: "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy" }

@@ -1,0 +1,31 @@
+id: ap1-ts-025
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting mobile devices: malware"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - mobile
+  - malware
+prompt: A phone's battery drains far faster than usual, it runs hot while idle, and its mobile data use has tripled this month. An unknown app has requested accessibility access. What is the most reliable way to clean the device?
+options:
+  - id: reset
+    text: Back up personal data, factory-reset the phone, update the OS and reinstall apps only from the official store
+  - id: uninstall
+    text: Uninstall the unknown app and keep using the phone
+  - id: brightness
+    text: Lower the screen brightness
+  - id: airplane
+    text: Leave it in airplane mode for a day
+correct: reset
+explanation: |-
+  Battery drain, heat, unexplained data use and apps that ask for broad permissions are typical signs of **mobile malware**. Removing one app does not prove the attacker is gone. A **factory reset** with an updated OS is the reliable fix; after that, install security software and grant apps only the permissions they need.
+
+  Back up only personal data such as photos and contacts, not the apps themselves, so the malware does not come back.
+references:
+  - title: Mobile malware
+    url: https://en.wikipedia.org/wiki/Mobile_malware
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

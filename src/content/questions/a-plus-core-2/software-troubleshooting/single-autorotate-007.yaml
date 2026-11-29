@@ -1,0 +1,31 @@
+id: ap2-sw-007
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: Troubleshooting mobile OS issues
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - autorotate
+  - mobile
+prompt: A tablet's screen no longer rotates when it is turned sideways, in any app. What should be checked first?
+options:
+  - id: lock
+    text: Whether rotation lock (portrait orientation lock) is turned on
+  - id: accelerometer
+    text: Replace the accelerometer
+  - id: reset
+    text: Factory-reset the tablet
+  - id: wifi
+    text: Reconnect to Wi-Fi
+correct: lock
+explanation: |-
+  Start with the simplest cause: the **rotation lock** toggle in quick settings. Also bear in mind that some apps only support one orientation.
+
+  Only if rotation fails everywhere with the lock off should you suspect the motion sensor (accelerometer or gyroscope) itself. Then try a restart and updates before resetting or repairing the tablet.
+references:
+  - title: Accelerometer
+    url: https://en.wikipedia.org/wiki/Accelerometer
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

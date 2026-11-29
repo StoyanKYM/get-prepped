@@ -1,0 +1,31 @@
+id: ap2-ops-014
+exam: a-plus-core-2
+domain: operational-procedures
+objective: "Documentation: knowledge base"
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - knowledge-base
+  - documentation
+prompt: The same Outlook error has been fixed five times this month by different technicians, each starting from scratch. What would help most?
+options:
+  - id: kb
+    text: Write a knowledge base article with the symptoms and the fix
+  - id: sla
+    text: Sign a new SLA
+  - id: cab
+    text: Hold a CAB meeting
+  - id: aup
+    text: Update the AUP
+correct: kb
+explanation: |-
+  A **knowledge base (KB) article** documents a known problem and its solution, so the next technician, or even the user, can fix it quickly. Linking it to tickets in the **ticketing system** helps people find it.
+
+  An SLA, a CAB meeting and the AUP do not record how to fix anything.
+references:
+  - title: Knowledge base
+    url: https://en.wikipedia.org/wiki/Knowledge_base
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,31 @@
+id: ap2-ops-011
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Change management
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - change-management
+  - rollback-plan
+prompt: An approved firewall upgrade goes wrong at 2 a.m. and remote staff cannot connect. Which part of the change request should the technician follow now?
+options:
+  - id: backout
+    text: The rollback (backout) plan
+  - id: purpose
+    text: The purpose of the change
+  - id: sla
+    text: The vendor's SLA
+  - id: aup
+    text: The acceptable use policy
+correct: backout
+explanation: |-
+  Every change request should include a **rollback** (backout) plan: how to return to the last known good state if the change fails. Follow it, restore service, and document what happened for the CAB.
+
+  Scheduling changes outside business hours, and testing them in a **sandbox** first, keep the impact small.
+references:
+  - title: Change management (ITSM)
+    url: https://en.wikipedia.org/wiki/Change_management_(ITSM)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

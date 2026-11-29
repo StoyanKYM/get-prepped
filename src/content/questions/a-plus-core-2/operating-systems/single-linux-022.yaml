@@ -1,0 +1,32 @@
+id: ap2-os-022
+exam: a-plus-core-2
+domain: operating-systems
+objective: Linux application management
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - linux
+  - apt
+  - packages
+prompt: Which command installs a software package from the repositories on a **Debian or Ubuntu** system?
+options:
+  - id: apt
+    text: sudo apt install <package>
+  - id: dnf
+    text: sudo dnf install <package>
+  - id: chown
+    text: sudo chown <package>
+  - id: grep
+    text: grep install <package>
+correct: apt
+explanation: |-
+  Debian-based distributions use **APT** with .deb packages. Red Hat-based ones (Fedora, RHEL, CentOS) use **DNF**, the successor of YUM, with .rpm packages.
+
+  **chown** changes file ownership, and **grep** searches text.
+references:
+  - title: apt(8)
+    url: https://manpages.debian.org/bookworm/apt/apt.8.en.html
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

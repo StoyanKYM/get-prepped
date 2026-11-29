@@ -1,0 +1,26 @@
+---
+import { visibleExams } from '@/lib/exams';
+import { SITE } from '@/config/site';
+import { composeDisclaimer } from '@/lib/disclaimer';
+import { t } from '@/i18n';
+import { withBase } from '@/lib/url';
+
+const year = new Date().getFullYear();
+const disclaimer = composeDisclaimer((await visibleExams()).map((e) => e.data));
+---
+
+<footer class="mt-24 border-t border-white/70 bg-white/70">
+  <div class="mx-auto flex max-w-[1120px] flex-col gap-4 px-5 py-10 text-sm text-muted">
+    <!-- Required on every page (spec section 1, Constraints). -->
+    <p>{disclaimer}</p>
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <p>© {year} {SITE.name}</p>
+      <nav aria-label="Footer">
+        <ul class="flex gap-5">
+          <li><a href={withBase('/about/')} class="text-muted hover:text-text">{t('nav.about')}</a></li>
+          <li><a href={withBase('/legal/')} class="text-muted hover:text-text">{t('nav.legal')}</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,31 @@
+id: ap2-ops-010
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Regulated data
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - gdpr
+  - privacy
+prompt: A US-based web shop starts selling to customers in Germany and Bulgaria and stores their names and addresses. Which regulation now applies to that data?
+options:
+  - id: gdpr
+    text: GDPR
+  - id: hipaa
+    text: HIPAA
+  - id: pci
+    text: PCI DSS only
+  - id: none
+    text: None, because the company is in the US
+correct: gdpr
+explanation: |-
+  **GDPR** protects personal data of people **in the EU**, wherever the company is based. Duties include a lawful basis for processing, the **right to erasure** ("right to be forgotten"), and reporting breaches to the authority within 72 hours.
+
+  HIPAA is for US health data. PCI DSS covers card data only.
+references:
+  - title: General Data Protection Regulation (EUR-Lex)
+    url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

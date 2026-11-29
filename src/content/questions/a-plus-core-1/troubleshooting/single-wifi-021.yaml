@@ -1,0 +1,32 @@
+id: ap1-ts-021
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting wireless networks
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - wifi
+  - interference
+  - 2.4ghz
+prompt: A laptop's Wi-Fi drops every lunchtime, when the office microwave is in use. The access point supports both bands. What should be tried?
+options:
+  - id: 5ghz
+    text: Connect the laptop to the 5 GHz band
+  - id: only24
+    text: Force the laptop to 2.4 GHz only
+  - id: cat6
+    text: Replace the Ethernet cable
+  - id: dhcp
+    text: Shorten the DHCP lease
+correct: 5ghz
+explanation: |-
+  Microwave ovens emit around **2.4 GHz**, the same band as many Wi-Fi channels (and Bluetooth). The **5 GHz** band avoids that interference and has more non-overlapping channels, although its range through walls is shorter.
+
+  When troubleshooting wireless issues, also check signal strength (RSSI), walls and metal in the way, and whether client and access point support the same standards.
+references:
+  - title: 2.4 GHz radio use (interference sources)
+    url: https://en.wikipedia.org/wiki/2.4_GHz_radio_use
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

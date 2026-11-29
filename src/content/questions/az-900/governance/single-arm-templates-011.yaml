@@ -1,0 +1,29 @@
+id: az900-gov-011
+exam: az-900
+domain: governance
+objective: Describe infrastructure as code and ARM templates
+difficulty: medium
+type: single
+status: published
+tags: [arm, bicep, iac]
+prompt: >-
+  Every Monday a QA team rebuilds its test environment from scratch. They want the
+  environment described in files kept in Git, so each rebuild is identical and checked
+  before anything is created. What should they use?
+options:
+  - { id: arm, text: "ARM templates or Bicep files (infrastructure as code)" }
+  - { id: portal, text: "Create each resource by hand in the Azure portal" }
+  - { id: advisor, text: "Azure Advisor" }
+  - { id: lock, text: "Resource locks" }
+correct: arm
+explanation: |-
+  **Azure Resource Manager (ARM)** is the deployment and management service for Azure.
+  With **ARM templates** (declarative JSON) or **Bicep** (a simpler declarative language),
+  you describe the desired resources once:
+
+  - the template is **validated before** anything is deployed;
+  - ARM creates the resources in the right order and **in parallel** where possible;
+  - the files can be kept in **version control** and reused for identical environments.
+references:
+  - { title: "What are ARM templates?", url: "https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/overview" }
+  - { title: "What is Bicep?", url: "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview" }

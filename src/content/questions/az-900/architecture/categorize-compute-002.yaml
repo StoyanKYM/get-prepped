@@ -1,0 +1,30 @@
+id: az900-arch-cat-002
+exam: az-900
+domain: architecture
+objective: Compare compute types and application hosting options
+difficulty: medium
+type: categorize
+status: published
+tags: [compute]
+prompt: Choose the best compute option for each requirement.
+categories:
+  - { id: vm, text: "Azure Virtual Machines" }
+  - { id: functions, text: "Azure Functions" }
+  - { id: appservice, text: "Azure App Service" }
+  - { id: aci, text: "Azure Container Instances" }
+items:
+  - { id: os, text: "Full control over the operating system and custom software", category: vm }
+  - { id: event, text: "Short code that runs only when an event triggers it", category: functions }
+  - { id: web, text: "Host a web app or REST API without managing servers", category: appservice }
+  - { id: container, text: "Run a single container without managing any servers or clusters", category: aci }
+explanation: |-
+  - **Virtual Machines** (IaaS): total control over the OS, custom software and hosting
+    configuration, but you maintain them.
+  - **Azure Functions**: event-driven and serverless; you pay only while the code runs.
+  - **Azure App Service**: fully managed hosting for web apps, APIs and mobile back ends in
+    many languages, on Windows or Linux.
+  - **Azure Container Instances**: the fastest, simplest way to run a container, with no
+    servers or cluster to manage.
+references:
+  - { title: "Describe Azure compute and networking services", url: "https://learn.microsoft.com/en-us/training/modules/describe-azure-compute-networking-services/" }
+  - { title: "What is Azure Container Instances?", url: "https://learn.microsoft.com/en-us/azure/container-instances/container-instances-overview" }

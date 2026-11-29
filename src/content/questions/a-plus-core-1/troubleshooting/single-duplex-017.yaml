@@ -1,0 +1,32 @@
+id: ap1-ts-017
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting network performance
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - duplex
+  - speed
+  - nic
+prompt: One desktop transfers files very slowly while others on the same switch are fine. Its network card shows **10 Mbps, half duplex**, while the switch port is fixed at 1 Gbps full duplex. What is the fix?
+options:
+  - id: autoneg
+    text: Make the NIC and the switch port settings match, for example both on auto-negotiation
+  - id: dns
+    text: Change the DNS server
+  - id: apipa
+    text: Release the APIPA address
+  - id: cat3
+    text: Replace the cable with Cat 3
+correct: autoneg
+explanation: |-
+  A **speed or duplex mismatch** causes collisions and very slow transfers on one client. Set both ends to **auto-negotiate**, or fix both to the same speed and duplex. Also check the NIC driver, and the cable if the link will not reach 1 Gbps.
+
+  When only **one client** is slow, look at that client (duplex, speed, driver, malware). If a whole **segment** is slow, look at its switch. If the **whole network** is slow, look at the router, gateway or firewall.
+references:
+  - title: Duplex mismatch
+    url: https://en.wikipedia.org/wiki/Duplex_mismatch
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

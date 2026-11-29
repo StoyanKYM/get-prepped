@@ -1,0 +1,26 @@
+id: az900-arch-008
+exam: az-900
+domain: architecture
+objective: Describe virtual machine options
+difficulty: easy
+type: single
+status: published
+tags: [compute, vm, scale-sets]
+prompt: >-
+  You need a group of **identical, load-balanced** virtual machines whose number grows
+  and shrinks **automatically** with demand. What should you use?
+options:
+  - { id: vmss, text: "Virtual machine scale sets" }
+  - { id: avset, text: "Virtual machine availability sets" }
+  - { id: avd, text: "Azure Virtual Desktop" }
+  - { id: aci, text: "Azure Container Instances" }
+correct: vmss
+explanation: |-
+  **Virtual machine scale sets** let you create and centrally manage a group of identical,
+  load-balanced VMs. The number of instances can scale automatically with demand or on a
+  schedule, and a load balancer is deployed for you.
+
+  **Availability sets** are about resilience (spreading VMs across fault and update
+  domains), not automatic scaling.
+references:
+  - { title: "What are virtual machine scale sets?", url: "https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview" }

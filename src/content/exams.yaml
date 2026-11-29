@@ -1,0 +1,70 @@
+# One entry per exam. Adding a new exam = a new entry here + a new folder under
+# src/content/questions/<exam-id>/ — no code changes.
+#
+# AZ-900 values checked against the official study guide on Microsoft Learn on 2026-11-29:
+# "Skills measured as of July 20, 2026", weights 25–30 / 35–40 / 30–35 %, 45 minutes.
+# examQuestions = default length of a mock exam (the setup screen also offers shorter ones).
+- id: az-900
+  title: 'AZ-900: Azure Fundamentals'
+  vendor: Microsoft
+  trademarkNotice: 'Azure and AZ-900 are trademarks of Microsoft Corporation.'
+  skillsOutlineDate: '2026-07-20'
+  passingScore: 700
+  examMinutes: 45
+  examQuestions: 40
+  referenceHosts: [learn.microsoft.com]
+  domains:
+    - { id: concepts, title: 'Describe cloud concepts', weightMin: 25, weightMax: 30 }
+    - { id: architecture, title: 'Describe Azure architecture and services', weightMin: 35, weightMax: 40 }
+    - { id: governance, title: 'Describe Azure management and governance', weightMin: 30, weightMax: 35 }
+
+# CompTIA A+ Core 1 (220-1201, "V15"). Checked against comptia.org on 2026-11-29:
+# up to 90 questions in 90 minutes, passing score 675 on a 100–900 scale, domain weights
+# 13 / 23 / 25 / 11 / 28 %. CompTIA gives one weight per domain, so weightMin = weightMax.
+# The mock exams are half length at the real pace (1 minute per question): two fixed
+# 45-question tests (`set: 1` / `set: 2` in the question files) plus a random mix.
+- id: a-plus-core-1
+  code: 'A+ Core 1'
+  title: 'CompTIA A+ Core 1 (220-1201)'
+  vendor: CompTIA
+  trademarkNotice: 'CompTIA and A+ are trademarks of CompTIA, Inc.'
+  skillsOutlineDate: '2025-03-25'
+  scoreMin: 100
+  scoreMax: 900
+  passingScore: 675
+  examMinutes: 45
+  examQuestions: 45
+  # Official docs first (CompTIA, Microsoft, Apple, man pages, RFC/IANA, NIST, OWASP, PCI SSC, EUR-Lex, HHS);
+  # Wikipedia for general hardware and networking concepts that have no single vendor page.
+  referenceHosts:
+    [www.comptia.org, learn.microsoft.com, support.microsoft.com, www.microsoft.com, support.apple.com, man7.org, manpages.debian.org, www.sudo.ws, www.rfc-editor.org, www.iana.org, csrc.nist.gov, pages.nist.gov, owasp.org, www.pcisecuritystandards.org, eur-lex.europa.eu, www.hhs.gov, www.fluke.com, en.wikipedia.org]
+  domains:
+    - { id: mobile, title: 'Mobile devices', weightMin: 13, weightMax: 13 }
+    - { id: networking, title: 'Networking', weightMin: 23, weightMax: 23 }
+    - { id: hardware, title: 'Hardware', weightMin: 25, weightMax: 25 }
+    - { id: virtualization-cloud, title: 'Virtualization and cloud computing', weightMin: 11, weightMax: 11 }
+    - { id: troubleshooting, title: 'Hardware and network troubleshooting', weightMin: 28, weightMax: 28 }
+
+# CompTIA A+ Core 2 (220-1202, "V15"). Checked on 2026-11-29: up to 90 questions in 90 minutes,
+# passing score 700 on a 100–900 scale (comptia.org), domain weights 28 / 28 / 23 / 21 %.
+# Same format as Core 1: two fixed 45-question tests (split 13 / 13 / 10 / 9) plus a random mix.
+- id: a-plus-core-2
+  code: 'A+ Core 2'
+  title: 'CompTIA A+ Core 2 (220-1202)'
+  vendor: CompTIA
+  trademarkNotice: 'CompTIA and A+ are trademarks of CompTIA, Inc.'
+  skillsOutlineDate: '2025-03-25'
+  scoreMin: 100
+  scoreMax: 900
+  passingScore: 700
+  examMinutes: 45
+  examQuestions: 45
+  # Official docs first (CompTIA, Microsoft, Apple, man pages, RFC/IANA, NIST, OWASP, PCI SSC, EUR-Lex, HHS);
+  # Wikipedia for general hardware and networking concepts that have no single vendor page.
+  referenceHosts:
+    [www.comptia.org, learn.microsoft.com, support.microsoft.com, www.microsoft.com, support.apple.com, man7.org, manpages.debian.org, www.sudo.ws, www.rfc-editor.org, www.iana.org, csrc.nist.gov, pages.nist.gov, owasp.org, www.pcisecuritystandards.org, eur-lex.europa.eu, www.hhs.gov, www.fluke.com, en.wikipedia.org]
+  domains:
+    - { id: operating-systems, title: 'Operating systems', weightMin: 28, weightMax: 28 }
+    - { id: security, title: 'Security', weightMin: 28, weightMax: 28 }
+    - { id: software-troubleshooting, title: 'Software troubleshooting', weightMin: 23, weightMax: 23 }
+    - { id: operational-procedures, title: 'Operational procedures', weightMin: 21, weightMax: 21 }

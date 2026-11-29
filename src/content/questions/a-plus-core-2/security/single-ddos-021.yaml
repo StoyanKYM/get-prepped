@@ -1,0 +1,31 @@
+id: ap2-sec-021
+exam: a-plus-core-2
+domain: security
+objective: Threats and vulnerabilities
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - ddos
+  - botnet
+prompt: An online shop goes down during a sale because thousands of hijacked home routers and cameras around the world flood it with requests at the same time. What is this?
+options:
+  - id: ddos
+    text: A distributed denial-of-service (DDoS) attack using a botnet
+  - id: dos
+    text: A denial-of-service attack from one computer
+  - id: sqli
+    text: SQL injection
+  - id: spoof
+    text: Email spoofing
+correct: ddos
+explanation: |-
+  Traffic from **many** sources at once is a **DDoS**. The infected devices are **bots** (zombies) in a **botnet**, controlled by the attacker. Because the traffic comes from everywhere, blocking a single IP address does not help; upstream filtering and DDoS protection services do.
+
+  A plain **DoS** comes from a single source.
+references:
+  - title: Denial-of-service attack
+    url: https://en.wikipedia.org/wiki/Denial-of-service_attack
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

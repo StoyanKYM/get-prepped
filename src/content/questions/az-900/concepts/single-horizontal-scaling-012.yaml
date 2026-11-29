@@ -1,0 +1,23 @@
+id: az900-con-012
+exam: az-900
+domain: concepts
+objective: Describe the benefits of scalability and elasticity
+difficulty: easy
+type: single
+status: published
+tags: [scalability]
+prompt: >-
+  Traffic to a web application jumps sharply, so the team goes from 1 virtual
+  machine to 4 identical virtual machines. What kind of scaling is this?
+options:
+  - { id: out, text: "Horizontal scaling (scaling out)" }
+  - { id: up, text: "Vertical scaling (scaling up)" }
+  - { id: down, text: "Vertical scaling (scaling down)" }
+  - { id: in, text: "Horizontal scaling (scaling in)" }
+correct: out
+explanation: >-
+  **Horizontal scaling** adds or removes *instances*. Going from 1 VM to 4 VMs is
+  scaling **out**; removing instances when demand drops is scaling **in**.
+  Vertical scaling would make a single VM more powerful instead.
+references:
+  - { title: "Describe the benefits of using cloud services", url: "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/" }

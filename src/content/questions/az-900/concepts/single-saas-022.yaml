@@ -1,0 +1,27 @@
+id: az900-con-022
+exam: az-900
+domain: concepts
+objective: Describe cloud service types
+difficulty: easy
+type: single
+status: published
+tags: [saas]
+prompt: >-
+  A team subscribes to a fully developed email and messaging application. They
+  only manage their users and the data they put in. Which service type is this?
+options:
+  - { id: saas, text: "Software as a Service (SaaS)" }
+  - { id: paas, text: "Platform as a Service (PaaS)" }
+  - { id: iaas, text: "Infrastructure as a Service (IaaS)" }
+  - { id: hybrid, text: "Hybrid cloud" }
+correct: saas
+explanation: >-
+  With **SaaS** you rent or use a fully developed application. Email, financial
+  software and messaging apps are common examples. You stay responsible for
+  your **data, devices and users**; nearly everything else, including developing
+  and patching the application, is the provider's job.
+
+
+  "Hybrid cloud" is a deployment model, not a service type.
+references:
+  - { title: "Describe cloud service types", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/" }

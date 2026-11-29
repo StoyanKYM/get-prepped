@@ -1,0 +1,31 @@
+id: ap2-os-016
+exam: a-plus-core-2
+domain: operating-systems
+objective: NTFS and share permissions
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - ntfs
+  - share-permissions
+prompt: A shared folder gives the Sales group **Full Control** as a share permission, but only **Read** as an NTFS permission. What can a Sales user do when opening the folder **over the network**?
+options:
+  - id: read
+    text: Only read files
+  - id: full
+    text: Full Control
+  - id: modify
+    text: Read and change files
+  - id: none
+    text: Nothing; the permissions cancel out
+correct: read
+explanation: |-
+  Over the network, Windows applies **both** sets of permissions and the **more restrictive** one wins. Full Control (share) combined with Read (NTFS) gives **Read**.
+
+  When the user is sitting at the server itself, only the **NTFS** permissions apply. A common approach is to give the share broad access and control everything with NTFS permissions.
+references:
+  - title: File system permissions (share and NTFS)
+    url: https://en.wikipedia.org/wiki/File-system_permissions
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

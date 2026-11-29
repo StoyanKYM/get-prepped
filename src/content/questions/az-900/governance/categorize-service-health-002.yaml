@@ -1,0 +1,26 @@
+id: az900-gov-cat-002
+exam: az-900
+domain: governance
+objective: Describe Azure Service Health
+difficulty: medium
+type: categorize
+status: published
+tags: [service-health, monitoring]
+prompt: Which part of Azure Service Health answers each question?
+categories:
+  - { id: status, text: "Azure Status" }
+  - { id: service, text: "Service Health" }
+  - { id: resource, text: "Resource Health" }
+items:
+  - { id: global, text: "Is there an outage anywhere in Azure, in any region?", category: status }
+  - { id: maintenance, text: "Is planned maintenance coming to the services and regions we use?", category: service }
+  - { id: vm, text: "Why is this specific virtual machine unavailable?", category: resource }
+explanation: |-
+  Azure Service Health has three views, from broad to narrow:
+
+  - **Azure Status**: a global picture of Azure health across **all** services and regions.
+  - **Service Health**: focuses on the services and regions **you actually use**:
+    outages, planned maintenance and health advisories, with alerts.
+  - **Resource Health**: zooms in on **individual resources**, such as one VM.
+references:
+  - { title: "What is Azure Service Health?", url: "https://learn.microsoft.com/en-us/azure/service-health/overview" }

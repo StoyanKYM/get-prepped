@@ -1,0 +1,31 @@
+id: ap2-ops-005
+exam: a-plus-core-2
+domain: operational-procedures
+objective: "Safety procedures: ESD"
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - esd
+  - safety
+prompt: Before adding memory to a desktop PC, what should a technician do to protect the components from static electricity?
+options:
+  - id: esd
+    text: Unplug the PC and wear an ESD wrist strap connected to a ground point
+  - id: carpet
+    text: Work on a carpet so the PC stays steady
+  - id: powered
+    text: Keep the PC switched on so it is grounded
+  - id: gloves
+    text: Wear wool gloves
+correct: esd
+explanation: |-
+  **Electrostatic discharge** can damage chips with a shock too small to feel. Power off and unplug the PC, then use an **ESD strap** and mat, and handle modules by their edges. Store parts in **antistatic bags**.
+
+  Carpets and wool build up static, and working on a powered PC is unsafe.
+references:
+  - title: Electrostatic discharge
+    url: https://en.wikipedia.org/wiki/Electrostatic_discharge
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

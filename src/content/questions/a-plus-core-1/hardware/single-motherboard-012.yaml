@@ -1,0 +1,33 @@
+id: ap1-hw-012
+exam: a-plus-core-1
+domain: hardware
+objective: Motherboard form factors
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - motherboard
+  - form-factor
+prompt: Someone wants to build a very small media PC that fits under a TV and needs no expansion cards beyond one slot. Which motherboard form factor is the smallest of these?
+options:
+  - id: itx
+    text: Mini-ITX
+  - id: matx
+    text: microATX
+  - id: atx
+    text: ATX
+  - id: eatx
+    text: Extended ATX
+correct: itx
+explanation: |-
+  **Mini-ITX** boards are about 17 × 17 cm and usually have a single expansion slot, which suits compact, single-purpose PCs.
+
+  - **microATX** is larger, with a few slots.
+  - **ATX** is the full-size standard desktop board.
+  - **Extended ATX** is even bigger, for workstations and servers.
+references:
+  - title: Mini-ITX
+    url: https://en.wikipedia.org/wiki/Mini-ITX
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

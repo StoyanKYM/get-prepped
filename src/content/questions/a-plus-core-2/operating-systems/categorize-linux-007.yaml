@@ -1,0 +1,51 @@
+id: ap2-os-007
+exam: a-plus-core-2
+domain: operating-systems
+objective: Linux commands
+difficulty: medium
+type: categorize
+status: published
+set: 1
+tags:
+  - linux
+  - commands
+prompt: Sort each Linux command by what it is used for.
+categories:
+  - id: perm
+    text: Permissions and ownership
+  - id: proc
+    text: Processes
+  - id: disk
+    text: Disk space
+items:
+  - id: chmod
+    text: chmod
+    category: perm
+  - id: chown
+    text: chown
+    category: perm
+  - id: ps
+    text: ps
+    category: proc
+  - id: top
+    text: top
+    category: proc
+  - id: df
+    text: df
+    category: disk
+  - id: du
+    text: du
+    category: disk
+explanation: |-
+  - **chmod** changes a file's permissions (read, write, execute), and **chown** changes its owner and group.
+  - **ps** lists processes once (a snapshot), and **top** shows them live, sorted by CPU or memory use.
+  - **df** shows free and used space per mounted file system, and **du** shows how much space files and folders take up.
+references:
+  - title: chmod(1)
+    url: https://man7.org/linux/man-pages/man1/chmod.1.html
+  - title: ps(1)
+    url: https://man7.org/linux/man-pages/man1/ps.1.html
+  - title: df(1)
+    url: https://man7.org/linux/man-pages/man1/df.1.html
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

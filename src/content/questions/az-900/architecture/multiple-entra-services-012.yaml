@@ -1,0 +1,31 @@
+id: az900-arch-012
+exam: az-900
+domain: architecture
+objective: Describe directory services in Azure
+difficulty: medium
+type: multiple
+status: published
+selectCount: 3
+tags: [identity, entra-id]
+prompt: Which **three** services does Microsoft Entra ID provide?
+options:
+  - { id: sso, text: "Single sign-on to many applications" }
+  - { id: mfa, text: "Authentication, including multifactor authentication and self-service password reset" }
+  - { id: devices, text: "Registration and management of devices" }
+  - { id: blobs, text: "Storage for unstructured files such as images" }
+  - { id: lb, text: "Distributing network traffic across virtual machines" }
+correct: [sso, mfa, devices]
+explanation: |-
+  **Microsoft Entra ID** (formerly Azure Active Directory) is Microsoft's cloud-based
+  identity and access management service. It provides:
+
+  - **Authentication**: verifying identity, plus self-service password reset, MFA,
+    banned password lists and smart lockout.
+  - **Single sign-on**: one identity to access many applications.
+  - **Application management** for cloud and on-premises apps.
+  - **Device management**: registering devices so they can be managed, for example with
+    Microsoft Intune, and used in Conditional Access.
+
+  Blob storage and load balancing are other Azure services.
+references:
+  - { title: "What is Microsoft Entra ID?", url: "https://learn.microsoft.com/en-us/entra/fundamentals/whatis" }

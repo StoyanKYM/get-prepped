@@ -1,0 +1,38 @@
+id: az900-gov-match-002
+exam: az-900
+domain: governance
+objective: Describe tools for interacting with Azure
+difficulty: medium
+type: matching
+status: published
+tags: [portal, cloud-shell, cli, powershell, arm]
+prompt: Match each tool to its description.
+left:
+  - { id: portal, text: "Azure portal" }
+  - { id: shell, text: "Azure Cloud Shell" }
+  - { id: cli, text: "Azure CLI" }
+  - { id: ps, text: "Azure PowerShell" }
+  - { id: arm, text: "ARM templates" }
+right:
+  - { id: r-portal, text: "Web-based, unified console with a graphical interface" }
+  - { id: r-shell, text: "Browser-based shell with Bash or PowerShell; nothing to install" }
+  - { id: r-cli, text: "Command-line tool that uses Bash-style commands" }
+  - { id: r-ps, text: "Shell that runs commands called cmdlets" }
+  - { id: r-arm, text: "Declarative JSON files that describe the resources to deploy" }
+pairs:
+  - [portal, r-portal]
+  - [shell, r-shell]
+  - [cli, r-cli]
+  - [ps, r-ps]
+  - [arm, r-arm]
+explanation: |-
+  - **Azure portal**: a web-based console, an alternative to command-line tools.
+  - **Azure Cloud Shell**: a browser-based shell that supports both Azure PowerShell and
+    the Azure CLI (Bash), with no local installation.
+  - **Azure CLI**: functionally equivalent to Azure PowerShell; the main difference is the
+    command syntax (Bash).
+  - **Azure PowerShell**: runs **cmdlets** that call the Azure REST API.
+  - **ARM templates**: infrastructure as code in **declarative JSON**. **Bicep** is a
+    simpler language that deploys through the same Azure Resource Manager.
+references:
+  - { title: "Describe features and tools for managing and deploying Azure resources", url: "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-manage-deploy-azure-resources/" }

@@ -1,0 +1,24 @@
+id: az900-con-008
+exam: az-900
+domain: concepts
+objective: Define cloud models
+difficulty: easy
+type: single
+status: published
+tags: [cloud-models]
+prompt: >-
+  A company runs some workloads with one public cloud provider and others with a
+  different public cloud provider, and manages security in both. What is this
+  scenario called?
+options:
+  - { id: multi, text: "Multi-cloud" }
+  - { id: hybrid, text: "Hybrid cloud" }
+  - { id: private, text: "Private cloud" }
+  - { id: sovereign, text: "Sovereign cloud" }
+correct: multi
+explanation: >-
+  In a **multi-cloud** environment you use two or more public cloud providers,
+  for example to use different features from each, or while migrating from one
+  provider to another. You manage resources and security in every environment.
+references:
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

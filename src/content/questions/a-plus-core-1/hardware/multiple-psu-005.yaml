@@ -1,0 +1,38 @@
+id: ap1-hw-005
+exam: a-plus-core-1
+domain: hardware
+objective: Power supply units
+difficulty: medium
+type: multiple
+status: published
+set: 1
+tags:
+  - psu
+  - voltage
+prompt: Which **three** DC voltages does a standard ATX power supply provide to the components inside a PC?
+options:
+  - id: v33
+    text: 3.3 V
+  - id: v5
+    text: 5 V
+  - id: v12
+    text: 12 V
+  - id: v24
+    text: 24 V
+  - id: v120
+    text: 120 V
+correct:
+  - v33
+  - v5
+  - v12
+selectCount: 3
+explanation: |-
+  The power supply turns **AC** from the wall (about 120 V or 230 V) into low-voltage **DC**: **3.3 V, 5 V and 12 V**. The 12 V rail feeds the hungriest parts, such as the CPU and graphics card.
+
+  - **24** is the number of **pins** on the main motherboard connector (older boards used 20), not a voltage.
+  - **120 V** is AC wall power, the PSU's input.
+references:
+  - title: Power supply unit (computer)
+    url: https://en.wikipedia.org/wiki/Power_supply_unit_(computer)
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,24 @@
+id: az900-arch-ord-003
+exam: az-900
+domain: architecture
+objective: Describe storage access tiers
+difficulty: hard
+type: ordering
+status: published
+tags: [storage, access-tiers]
+prompt: >-
+  Order the Blob Storage access tiers from the one meant for the **most frequently**
+  accessed data to the one for the **most rarely** accessed data.
+steps: # file order = correct order
+  - { id: hot, text: "Hot" }
+  - { id: cool, text: "Cool" }
+  - { id: cold, text: "Cold" }
+  - { id: archive, text: "Archive" }
+explanation: |-
+  - **Hot**: frequently accessed data.
+  - **Cool**: infrequently accessed data, stored for **at least 30 days**.
+  - **Cold**: infrequently accessed data, stored for **at least 90 days**.
+  - **Archive**: rarely accessed data, stored for **at least 180 days**, with flexible
+    latency (the blob must be rehydrated before it can be read).
+references:
+  - { title: "Access tiers for blob data", url: "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview" }

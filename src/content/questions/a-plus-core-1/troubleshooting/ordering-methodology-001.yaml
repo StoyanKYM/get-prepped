@@ -1,0 +1,34 @@
+id: ap1-ts-001
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting methodology
+difficulty: easy
+type: ordering
+status: published
+set: 1
+tags:
+  - methodology
+prompt: Put the six steps of the troubleshooting methodology in order.
+steps:
+  - id: identify
+    text: Identify the problem
+  - id: theory
+    text: Establish a theory of probable cause
+  - id: test
+    text: Test the theory to determine the cause
+  - id: plan
+    text: Establish a plan of action and implement the solution
+  - id: verify
+    text: Verify full system functionality and implement preventive measures
+  - id: document
+    text: Document findings, actions and outcomes
+explanation: |-
+  **Identify → theory → test → plan and implement → verify → document.**
+
+  - If testing does **not** confirm the theory, go back and form a new one, or **escalate** if the problem is beyond your skills or authority.
+  - Documenting comes last but matters a lot. The ticket or knowledge-base entry saves the next technician from starting over.
+references:
+  - title: Troubleshooting
+    url: https://en.wikipedia.org/wiki/Troubleshooting
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

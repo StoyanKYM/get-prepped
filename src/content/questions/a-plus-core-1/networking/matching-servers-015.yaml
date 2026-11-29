@@ -1,0 +1,60 @@
+id: ap1-net-015
+exam: a-plus-core-1
+domain: networking
+objective: Services provided by networked hosts
+difficulty: medium
+type: matching
+status: published
+set: 2
+tags:
+  - servers
+  - services
+prompt: Match each server role with what it does.
+left:
+  - id: syslog
+    text: Syslog server
+  - id: ntp
+    text: NTP server
+  - id: proxy
+    text: Proxy server
+  - id: lb
+    text: Load balancer
+  - id: aaa
+    text: AAA server (e.g. RADIUS)
+right:
+  - id: logs
+    text: Collects log messages from switches, routers and servers in one place
+  - id: time
+    text: Keeps the clocks of clients in sync
+  - id: onbehalf
+    text: Makes web requests for clients and can filter and cache them
+  - id: spread
+    text: Spreads incoming requests across several servers and skips failed ones
+  - id: auth
+    text: Checks users' credentials for Wi-Fi or VPN access
+pairs:
+  - - syslog
+    - logs
+  - - ntp
+    - time
+  - - proxy
+    - onbehalf
+  - - lb
+    - spread
+  - - aaa
+    - auth
+explanation: |-
+  - **Syslog**: one central place to read device logs, which makes troubleshooting much easier.
+  - **NTP**: correct time matters. Logs must line up, and in Active Directory a clock that is more than about 5 minutes off makes sign-in (Kerberos) fail.
+  - **Proxy**: sits between clients and the web; it can filter URLs, scan content and cache pages to save bandwidth.
+  - **Load balancer**: keeps a service available by sharing the load and taking failed servers out of rotation.
+  - **AAA** (authentication, authorization, accounting): RADIUS is common for Wi-Fi and VPN users; TACACS+ is common for admins managing network devices.
+references:
+  - title: Syslog
+    url: https://en.wikipedia.org/wiki/Syslog
+  - title: "RFC 5905: Network Time Protocol v4"
+    url: https://www.rfc-editor.org/rfc/rfc5905
+  - title: RADIUS
+    url: https://en.wikipedia.org/wiki/RADIUS
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

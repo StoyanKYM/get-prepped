@@ -1,0 +1,56 @@
+id: ap2-os-002
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows management consoles
+difficulty: medium
+type: matching
+status: published
+set: 1
+tags:
+  - mmc
+  - consoles
+prompt: Match each console you can type in the Run box (Win + R) with what you would use it for.
+left:
+  - id: services
+    text: services.msc
+  - id: devmgmt
+    text: devmgmt.msc
+  - id: diskmgmt
+    text: diskmgmt.msc
+  - id: eventvwr
+    text: eventvwr.msc
+  - id: perfmon
+    text: perfmon.msc
+right:
+  - id: svc
+    text: Start, stop or set the startup type of background services
+  - id: drivers
+    text: Update, disable or roll back a device driver
+  - id: volumes
+    text: Initialize a new disk and create, format or extend volumes
+  - id: logs
+    text: Read system, application and security logs
+  - id: counters
+    text: Record performance counters over time and set alerts
+pairs:
+  - - services
+    - svc
+  - - devmgmt
+    - drivers
+  - - diskmgmt
+    - volumes
+  - - eventvwr
+    - logs
+  - - perfmon
+    - counters
+explanation: |-
+  - **services.msc**: Services console (startup type Automatic, Manual or Disabled, and dependencies).
+  - **devmgmt.msc**: Device Manager, where you manage hardware and drivers, including **Roll Back Driver**.
+  - **diskmgmt.msc**: Disk Management, for partitions and volumes.
+  - **eventvwr.msc**: Event Viewer, the first place to look after a crash or a failed service.
+  - **perfmon.msc**: Performance Monitor, for long-term data collector sets and alerts (Task Manager only shows what is happening right now).
+references:
+  - title: Microsoft Management Console (MMC)
+    url: https://en.wikipedia.org/wiki/Microsoft_Management_Console
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

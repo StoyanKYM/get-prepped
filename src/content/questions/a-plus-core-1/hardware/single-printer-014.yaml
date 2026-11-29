@@ -1,0 +1,32 @@
+id: ap1-hw-014
+exam: a-plus-core-1
+domain: hardware
+objective: "Printer maintenance: inkjet"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - printer
+  - inkjet
+  - maintenance
+prompt: An inkjet printer that has not been used for several weeks prints with missing lines and gaps, even with new cartridges. What should be done first?
+options:
+  - id: clean
+    text: Run the printer's print-head cleaning routine
+  - id: fuser
+    text: Replace the fuser
+  - id: drum
+    text: Replace the imaging drum
+  - id: ribbon
+    text: Replace the ribbon
+correct: clean
+explanation: |-
+  Ink dries in the tiny print-head nozzles when a printer sits unused, which leaves gaps and missing lines. The built-in **cleaning** routine pushes ink through to clear them; afterwards, print a test page and run alignment if needed.
+
+  The fuser and drum are **laser** printer parts, and a ribbon belongs to **impact** printers.
+references:
+  - title: Inkjet printing
+    url: https://en.wikipedia.org/wiki/Inkjet_printing
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

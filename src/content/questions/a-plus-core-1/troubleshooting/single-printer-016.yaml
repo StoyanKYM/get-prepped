@@ -1,0 +1,32 @@
+id: ap1-ts-016
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting printers: print jobs"
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - printer
+  - spooler
+  - queue
+prompt: Nothing prints from a Windows PC. The printer is online, and the queue shows several jobs, but the first one has been stuck on "Printing" for an hour. What should be tried first?
+options:
+  - id: spooler
+    text: Clear the queue and restart the Print Spooler service
+  - id: toner
+    text: Replace the toner
+  - id: fuser
+    text: Replace the fuser
+  - id: router
+    text: Restart the router
+correct: spooler
+explanation: |-
+  The **print spooler** takes jobs from the **queue** and sends them to the printer one at a time. A corrupted job can freeze the whole queue. Clear the queue and **restart the spooler**; if it keeps happening, update the printer driver.
+
+  Toner and fuser problems show up on the printed page, not in the queue.
+references:
+  - title: Restart the Print Spooler service
+    url: https://support.microsoft.com/en-us/windows/fix-printer-connection-and-printing-problems-in-windows-fb830bff-7702-6349-33cd-9443fe987f73
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

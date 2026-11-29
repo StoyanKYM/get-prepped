@@ -1,0 +1,47 @@
+id: ap1-hw-002
+exam: a-plus-core-1
+domain: hardware
+objective: RAID levels
+difficulty: medium
+type: categorize
+status: published
+set: 1
+tags:
+  - raid
+  - fault-tolerance
+prompt: Does each configuration keep the data available after one drive fails?
+categories:
+  - id: survives
+    text: Survives one drive failure
+  - id: lost
+    text: Data is lost
+items:
+  - id: r1
+    text: RAID 1 (mirroring)
+    category: survives
+  - id: r5
+    text: RAID 5 (striping with parity)
+    category: survives
+  - id: r6
+    text: RAID 6 (striping with double parity)
+    category: survives
+  - id: r10
+    text: RAID 10 (mirrors that are striped)
+    category: survives
+  - id: r0
+    text: RAID 0 (striping)
+    category: lost
+  - id: span
+    text: Spanned volume (JBOD)
+    category: lost
+explanation: |-
+  - **RAID 1** keeps a full copy on a second drive.
+  - **RAID 5** rebuilds the missing data from parity.
+  - **RAID 6** has two sets of parity and survives even **two** failed drives.
+  - **RAID 10** survives one failure (and more, if they hit different mirror pairs).
+  - **RAID 0** and a **spanned volume** have no redundancy: the data that lived on the failed drive is gone, and with RAID 0 the whole volume is lost.
+references:
+  - title: Standard RAID levels
+    url: https://en.wikipedia.org/wiki/Standard_RAID_levels
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

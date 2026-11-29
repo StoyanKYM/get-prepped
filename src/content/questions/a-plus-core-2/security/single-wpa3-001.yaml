@@ -1,0 +1,33 @@
+id: ap2-sec-001
+exam: a-plus-core-2
+domain: security
+objective: Wireless security protocols
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - wpa3
+  - sae
+  - wireless
+prompt: A small office replaces its router. It wants the strongest current Wi-Fi security with a shared password, so that an attacker who captures the handshake **cannot crack the password offline**. Which option should it choose?
+options:
+  - id: wpa3
+    text: WPA3-Personal (SAE)
+  - id: wpa2
+    text: WPA2-Personal (PSK)
+  - id: wpa
+    text: WPA with TKIP
+  - id: wep
+    text: WEP
+correct: wpa3
+explanation: |-
+  **WPA3-Personal** replaces the pre-shared key handshake with **SAE** (Simultaneous Authentication of Equals), which resists offline dictionary attacks on captured traffic.
+
+  - **WPA2-Personal** (AES-CCMP) is still common, but a captured handshake can be brute-forced if the password is weak.
+  - **WPA/TKIP** and **WEP** (RC4) are broken and should never be used.
+references:
+  - title: Wi-Fi Protected Access
+    url: https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

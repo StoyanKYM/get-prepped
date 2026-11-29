@@ -1,0 +1,30 @@
+id: az900-con-024
+exam: az-900
+domain: concepts
+objective: Describe cloud service types
+difficulty: easy
+type: categorize
+status: published
+tags: [iaas, paas, saas]
+prompt: Sort the services by cloud service type.
+categories:
+  - { id: iaas, text: "IaaS" }
+  - { id: paas, text: "PaaS" }
+  - { id: saas, text: "SaaS" }
+items:
+  - { id: vm, text: "Azure Virtual Machines", category: iaas }
+  - { id: appservice, text: "Azure App Service", category: paas }
+  - { id: cosmos, text: "Azure Cosmos DB", category: paas }
+  - { id: m365, text: "Microsoft 365", category: saas }
+explanation: |-
+  - **Azure Virtual Machines** are **IaaS**: you get a virtualized server and still
+    configure, update and maintain its operating system and software.
+  - **Azure App Service** is a fully managed **PaaS** for web apps and APIs: you deploy
+    code, the platform runs it.
+  - **Azure Cosmos DB** is a fully managed database service, also **PaaS**.
+  - **Microsoft 365** is a finished application you simply use: **SaaS**.
+
+  A simple way to remember it: IaaS is an empty flat you rent, PaaS is a furnished
+  flat, and SaaS is a hotel room.
+references:
+  - { title: "Describe cloud service types", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/" }

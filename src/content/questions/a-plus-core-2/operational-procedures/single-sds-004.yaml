@@ -1,0 +1,28 @@
+id: ap2-ops-004
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Environmental and safety procedures
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - sds
+  - disposal
+prompt: A technician wants to know how to store and dispose of a spray can of electronics cleaner safely. Where should they look?
+options:
+  - id: sds
+    text: The product's Safety Data Sheet (SDS)
+  - id: eula
+    text: The EULA
+  - id: sla
+    text: The SLA
+  - id: kb
+    text: The help desk's ticket history
+correct: sds
+explanation: The **Safety Data Sheet** (formerly MSDS) describes a product's hazards, handling, storage, first aid and **disposal**. Follow it, together with local rules. Batteries, toner and old CRTs also need proper recycling, never ordinary rubbish.
+references:
+  - title: Safety data sheet
+    url: https://en.wikipedia.org/wiki/Safety_data_sheet
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

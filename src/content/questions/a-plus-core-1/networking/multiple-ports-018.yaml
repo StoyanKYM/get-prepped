@@ -1,0 +1,44 @@
+id: ap1-net-018
+exam: a-plus-core-1
+domain: networking
+objective: "TCP and UDP ports: email"
+difficulty: medium
+type: multiple
+status: published
+set: 2
+tags:
+  - ports
+  - email
+  - imap
+  - pop3
+prompt: A firewall allows an email app to **download** mail from the server without encryption. Which **two** ports could the app be using?
+options:
+  - id: p110
+    text: "110"
+  - id: p143
+    text: "143"
+  - id: p25
+    text: "25"
+  - id: p53
+    text: "53"
+  - id: p389
+    text: "389"
+correct:
+  - p110
+  - p143
+selectCount: 2
+explanation: |-
+  Mail is **retrieved** with:
+
+  - **POP3, port 110**: downloads messages, usually removing them from the server.
+  - **IMAP, port 143**: keeps messages on the server and syncs folders across devices.
+
+  Their encrypted versions use 995 and 993.
+
+  - **25** is **SMTP**, used to **send** mail and relay it between servers.
+  - **53** is DNS, and **389** is LDAP.
+references:
+  - title: IANA service name and port number registry
+    url: https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,33 @@
+id: ap1-net-014
+exam: a-plus-core-1
+domain: networking
+objective: "Networking hardware: PoE"
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - poe
+  - access-point
+prompt: A wireless access point has to be mounted on a ceiling with no power outlet nearby. Only one network cable can be run to it. What makes this work?
+options:
+  - id: poe
+    text: A PoE switch or PoE injector
+  - id: powerline
+    text: A powerline adapter
+  - id: repeater
+    text: A Wi-Fi repeater
+  - id: crossover
+    text: A crossover cable
+correct: poe
+explanation: |-
+  **Power over Ethernet (PoE)** sends power and data over the same twisted-pair cable. A PoE switch, or an injector between a normal switch and the cable, powers the access point.
+
+  - A **powerline adapter** sends network data over the building's electrical wiring and needs an outlet at each end.
+  - A **repeater** still needs power.
+  - A **crossover cable** changes the wire pairs, not the power.
+references:
+  - title: Power over Ethernet
+    url: https://en.wikipedia.org/wiki/Power_over_Ethernet
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

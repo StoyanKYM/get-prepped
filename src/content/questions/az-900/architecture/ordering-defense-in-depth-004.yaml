@@ -1,0 +1,31 @@
+id: az900-arch-ord-004
+exam: az-900
+domain: architecture
+objective: Describe the purpose of the defense-in-depth model
+difficulty: hard
+type: ordering
+status: published
+tags: [security, defense-in-depth]
+prompt: >-
+  Order the layers of the **defense-in-depth** model from the **outermost** layer to the
+  layer that protects the **data** itself.
+steps: # file order = correct order
+  - { id: physical, text: "Physical security" }
+  - { id: identity, text: "Identity and access" }
+  - { id: perimeter, text: "Perimeter" }
+  - { id: network, text: "Network" }
+  - { id: compute, text: "Compute" }
+  - { id: application, text: "Application" }
+  - { id: data, text: "Data" }
+explanation: |-
+  Defense in depth uses a series of layers to slow down an attack aimed at the data:
+
+  1. **Physical security**: protects the hardware in the datacenter.
+  2. **Identity and access**: controls access to infrastructure and change control.
+  3. **Perimeter**: DDoS protection filters large-scale attacks.
+  4. **Network**: segmentation and access controls limit communication between resources.
+  5. **Compute**: secures access to virtual machines.
+  6. **Application**: keeps applications free of security vulnerabilities.
+  7. **Data**: controls access to business and customer data.
+references:
+  - { title: "Describe Azure identity, access and security", url: "https://learn.microsoft.com/en-us/training/modules/describe-azure-identity-access-security/" }

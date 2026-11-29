@@ -1,0 +1,33 @@
+id: ap2-ops-013
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Remote access technologies
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - vnc
+  - remote-access
+prompt: A help desk supports Windows, macOS and Linux desktops and wants one open, cross-platform tool to see and control a user's graphical desktop. Which protocol fits?
+options:
+  - id: vnc
+    text: VNC (port 5900)
+  - id: ssh
+    text: SSH (port 22)
+  - id: smtp
+    text: SMTP (port 25)
+  - id: rdp-home
+    text: RDP into a Windows Home PC
+correct: vnc
+explanation: |-
+  **VNC** shares a graphical desktop and has clients and servers for every major OS. Protect it with strong passwords and encryption, or tunnel it through SSH or a VPN.
+
+  - **SSH** is a secure **command line**, not a desktop.
+  - **SMTP** sends mail.
+  - **Windows Home** cannot host RDP sessions.
+references:
+  - title: Virtual Network Computing
+    url: https://en.wikipedia.org/wiki/Virtual_Network_Computing
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

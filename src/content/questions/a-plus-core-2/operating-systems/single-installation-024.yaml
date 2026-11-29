@@ -1,0 +1,33 @@
+id: ap2-os-024
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows installation methods
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - installation
+  - in-place-upgrade
+prompt: A user wants to move from Windows 10 to Windows 11 on the same PC and **keep all files, apps and settings**. What kind of installation is this?
+options:
+  - id: inplace
+    text: In-place upgrade
+  - id: clean
+    text: Clean install
+  - id: image
+    text: Image deployment
+  - id: dualboot
+    text: Dual boot
+correct: inplace
+explanation: |-
+  An **in-place upgrade** runs the new Windows setup from inside the current Windows and keeps files, apps and settings. Back up first anyway.
+
+  - A **clean install** wipes the partition and starts fresh.
+  - **Image deployment** copies a prepared image, usually to many PCs.
+  - **Dual boot** keeps two operating systems side by side.
+references:
+  - title: Windows 11 requirements
+    url: https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

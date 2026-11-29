@@ -1,0 +1,31 @@
+id: ap2-sw-016
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: "Troubleshooting Windows: updates"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - windows-update
+  - bsod
+prompt: Since last night's monthly Windows update, several PCs crash with a blue screen shortly after sign-in. The vendor has confirmed a bad update. What should the technician do?
+options:
+  - id: uninstall
+    text: Uninstall the latest quality update (from Settings, Safe Mode or WinRE) and pause updates until a fix is released
+  - id: disable
+    text: Turn off Windows Update permanently
+  - id: ram
+    text: Replace the RAM in each PC
+  - id: reinstall
+    text: Reinstall every application
+correct: uninstall
+explanation: |-
+  When an update is the confirmed cause, **remove that update**. Use Settings > Windows Update > Update history > Uninstall updates, or WinRE's **Uninstall Updates** if Windows will not start. Then **pause** updates until the vendor releases a fix.
+
+  Turning off updates **permanently** leaves the PCs open to known vulnerabilities.
+references:
+  - title: Recovery options in Windows
+    url: https://support.microsoft.com/en-us/windows/recovery-options-in-windows-31ce2444-7de3-818c-d626-e3b5a3024da5
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

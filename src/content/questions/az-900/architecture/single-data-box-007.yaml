@@ -1,0 +1,27 @@
+id: az900-arch-007
+exam: az-900
+domain: architecture
+objective: Identify options for moving files and data
+difficulty: easy
+type: single
+status: published
+tags: [migration, data-box]
+prompt: >-
+  A company must move **70 TB** of archive data into Azure. Its internet connection is
+  slow and the transfer would take months. Which service fits best?
+options:
+  - { id: databox, text: "Azure Data Box" }
+  - { id: azcopy, text: "AzCopy" }
+  - { id: explorer, text: "Azure Storage Explorer" }
+  - { id: filesync, text: "Azure File Sync" }
+correct: databox
+explanation: |-
+  **Azure Data Box** is a physical migration service: Microsoft ships you a rugged storage
+  device that holds tens to hundreds of terabytes (depending on the model), you copy the data
+  onto it locally, and send it back. The data is then uploaded into Azure. It is designed for **large amounts of
+  offline data**.
+
+  AzCopy and Storage Explorer copy files **over the network**, and Azure File Sync keeps a
+  Windows file server in sync with Azure Files.
+references:
+  - { title: "What is Azure Data Box?", url: "https://learn.microsoft.com/en-us/azure/databox/data-box-overview" }

@@ -1,0 +1,32 @@
+id: ap1-hw-020
+exam: a-plus-core-1
+domain: hardware
+objective: "Printer types: impact"
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - printer
+  - impact
+  - dot-matrix
+prompt: A warehouse prints delivery notes on multipart forms, and each copy must appear on the sheets underneath (carbonless copies). Which printer type is needed?
+options:
+  - id: impact
+    text: Impact (dot-matrix) printer
+  - id: laser
+    text: Laser printer
+  - id: inkjet
+    text: Inkjet printer
+  - id: thermal
+    text: Thermal printer
+correct: impact
+explanation: |-
+  An **impact** printer physically strikes the paper through an inked ribbon, so the pressure also marks the copies underneath. It often uses continuous **tractor-feed** paper. The ribbon and print head are its wear parts.
+
+  Laser, inkjet and thermal printers do not press on the paper, so they cannot make carbon copies.
+references:
+  - title: Dot matrix printing
+    url: https://en.wikipedia.org/wiki/Dot_matrix_printing
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

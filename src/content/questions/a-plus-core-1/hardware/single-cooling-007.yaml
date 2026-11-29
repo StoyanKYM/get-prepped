@@ -1,0 +1,31 @@
+id: ap1-hw-007
+exam: a-plus-core-1
+domain: hardware
+objective: Cooling
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - cooling
+  - thermal-paste
+prompt: When installing a new CPU cooler, why is a thin layer of thermal paste applied between the CPU and the heat sink?
+options:
+  - id: gaps
+    text: It fills tiny air gaps so heat moves into the heat sink efficiently
+  - id: glue
+    text: It glues the cooler to the CPU permanently
+  - id: insulate
+    text: It insulates the CPU so the motherboard stays cool
+  - id: power
+    text: It conducts power from the cooler to the CPU
+correct: gaps
+explanation: |-
+  Even smooth metal surfaces have microscopic gaps, and air conducts heat badly. **Thermal paste** (or a thermal pad) fills those gaps so heat flows from the CPU into the **heat sink**, where the fan carries it away: CPU → paste → heat sink → fan.
+
+  It is not a glue (the cooler is held on by its mounting bracket) and it carries no power.
+references:
+  - title: Thermal paste
+    url: https://en.wikipedia.org/wiki/Thermal_paste
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

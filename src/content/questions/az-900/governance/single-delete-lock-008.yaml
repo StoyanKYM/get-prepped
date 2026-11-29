@@ -1,0 +1,29 @@
+id: az900-gov-008
+exam: az-900
+domain: governance
+objective: Describe the purpose of resource locks
+difficulty: medium
+type: single
+status: published
+tags: [locks]
+prompt: >-
+  Administrators must still be able to **change the settings** of a production storage
+  account, but **nobody** should be able to delete it by accident. Which lock fits?
+options:
+  - { id: delete, text: "A Delete (CanNotDelete) lock" }
+  - { id: readonly, text: "A ReadOnly lock" }
+  - { id: reader, text: "The Reader role" }
+  - { id: none, text: "No lock: assigning the Owner role is enough" }
+correct: delete
+explanation: |-
+  There are two lock types:
+
+  - **Delete** (CanNotDelete): authorized users can still **read and modify** the
+    resource, but can't **delete** it.
+  - **ReadOnly**: authorized users can **read** the resource, but can't delete or update it.
+
+  Locks apply regardless of RBAC permissions: even an **Owner** must remove the lock
+  before deleting the resource. Locks are inherited by resources in a locked resource
+  group or subscription.
+references:
+  - { title: "Lock your resources", url: "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources" }

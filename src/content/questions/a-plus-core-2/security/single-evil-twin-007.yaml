@@ -1,0 +1,31 @@
+id: ap2-sec-007
+exam: a-plus-core-2
+domain: security
+objective: Wireless attacks
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - evil-twin
+  - wireless
+prompt: In a hotel lobby, two networks appear with the same name, "Hotel_Guest". One belongs to an attacker who is reading the traffic of everyone who connects to it. What is this attack called?
+options:
+  - id: eviltwin
+    text: Evil twin
+  - id: ddos
+    text: DDoS
+  - id: sqli
+    text: SQL injection
+  - id: zeroday
+    text: Zero-day
+correct: eviltwin
+explanation: |-
+  An **evil twin** is a rogue access point that copies a real network's **SSID** to trick people into connecting. The attacker can then watch or change the traffic (an on-path attack).
+
+  To protect yourself, use a VPN on public Wi-Fi, stick to HTTPS sites, and do not ignore certificate warnings.
+references:
+  - title: Evil twin (wireless networks)
+    url: https://en.wikipedia.org/wiki/Evil_twin_(wireless_networks)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,31 @@
+id: ap2-os-013
+exam: a-plus-core-2
+domain: operating-systems
+objective: Workgroups and domains
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - domain
+  - active-directory
+prompt: A growing company wants staff to sign in to any office PC with the same account, and wants IT to manage passwords and settings from one place. What should the PCs be part of?
+options:
+  - id: domain
+    text: An Active Directory domain
+  - id: workgroup
+    text: A workgroup
+  - id: homegroup
+    text: A shared local account on each PC
+  - id: vpn
+    text: A VPN
+correct: domain
+explanation: |-
+  In a **domain**, accounts live on a **domain controller** (Active Directory), so users can sign in on any joined PC. Admins manage everyone centrally with **Group Policy**.
+
+  In a **workgroup**, each PC keeps its own local accounts, which only works for a handful of machines. Shared accounts break accountability, and a VPN only provides a secure connection.
+references:
+  - title: Active Directory Domain Services overview
+    url: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

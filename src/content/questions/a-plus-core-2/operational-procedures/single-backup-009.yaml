@@ -1,0 +1,31 @@
+id: ap2-ops-009
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Backup and recovery
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - backup
+  - 3-2-1
+prompt: Which plan follows the **3-2-1** backup rule?
+options:
+  - id: rule
+    text: Three copies of the data, on two different types of media, with one copy off-site
+  - id: three-days
+    text: Backups every three days, kept for two weeks, on one drive
+  - id: one-cloud
+    text: One copy in the cloud only
+  - id: raid
+    text: Two copies on the same RAID 1 array in the server room
+correct: rule
+explanation: |-
+  **3-2-1**: **3** copies (the original plus two backups), on **2** different kinds of media, with **1** copy **off-site** (or in the cloud, ideally offline or immutable). It protects against drive failure, theft, fire and ransomware.
+
+  RAID is **not** a backup: deletions and encryption are mirrored instantly. Also test restores regularly.
+references:
+  - title: Backup
+    url: https://en.wikipedia.org/wiki/Backup
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

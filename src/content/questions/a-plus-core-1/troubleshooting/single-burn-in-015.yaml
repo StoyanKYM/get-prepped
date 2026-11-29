@@ -1,0 +1,31 @@
+id: ap1-ts-015
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting displays
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - burn-in
+  - oled
+prompt: A reception desk's OLED monitor now always shows a faint outline of the booking app's toolbar, even when other content is on screen. What is this, and how could it have been avoided?
+options:
+  - id: burnin
+    text: Burn-in; use a screen saver or turn the display off when idle
+  - id: deadpixel
+    text: Dead pixels; increase the refresh rate
+  - id: resolution
+    text: Wrong resolution; set the native resolution
+  - id: cable
+    text: A loose video cable; reseat the cable
+correct: burnin
+explanation: |-
+  **Burn-in** (image retention) is a lasting ghost of content that stayed on screen for a long time, a known risk on **OLED** (and old plasma) panels. Avoid it by hiding static content: use a screen saver, turn the display off when idle, or let the elements move.
+
+  Severe burn-in usually means replacing the panel. **Dead pixels** are single dots that stay dark, and a loose cable causes flicker or signal loss.
+references:
+  - title: Screen burn-in
+    url: https://en.wikipedia.org/wiki/Screen_burn-in
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,33 @@
+id: ap2-sec-024
+exam: a-plus-core-2
+domain: security
+objective: Data loss prevention
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - dlp
+  - pci
+prompt: A company wants outgoing emails that contain credit card numbers to be **blocked automatically** before they leave the network. What should it deploy?
+options:
+  - id: dlp
+    text: Data loss prevention (DLP)
+  - id: ids
+    text: An intrusion detection system
+  - id: vpn
+    text: A VPN
+  - id: mdm
+    text: Mobile device management
+correct: dlp
+explanation: |-
+  **DLP** inspects content, such as patterns like card numbers or national ID numbers, and can block, encrypt or flag it on email, web uploads and USB copies.
+
+  - An **IDS** watches for attacks coming **in**.
+  - A **VPN** encrypts the connection, whatever data is in it.
+  - **MDM** manages mobile devices.
+references:
+  - title: Data loss prevention software
+    url: https://en.wikipedia.org/wiki/Data_loss_prevention_software
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

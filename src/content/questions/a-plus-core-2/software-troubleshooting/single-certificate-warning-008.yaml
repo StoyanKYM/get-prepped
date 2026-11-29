@@ -1,0 +1,31 @@
+id: ap2-sw-008
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: Troubleshooting browser issues
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - certificate-warning
+  - time
+prompt: On one PC, **every** HTTPS website suddenly shows a certificate error. The technician notices the clock in the taskbar shows a date three years in the past. What is the most likely fix?
+options:
+  - id: time
+    text: Correct the date and time (and check the motherboard battery and time sync)
+  - id: dns
+    text: Change the DNS server
+  - id: browser
+    text: Install a different browser
+  - id: firewall
+    text: Turn off the firewall
+correct: time
+explanation: |-
+  Certificates are valid only between set dates. If the PC's clock is wrong, **every** certificate looks expired or not yet valid. Fix the time and turn on automatic time sync (NTP). If the clock keeps drifting after a power-off, the **RTC battery** may be flat.
+
+  If the time is correct and warnings appear on a few sites only, consider malware or an on-path attack instead.
+references:
+  - title: Public key certificate
+    url: https://en.wikipedia.org/wiki/Public_key_certificate
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

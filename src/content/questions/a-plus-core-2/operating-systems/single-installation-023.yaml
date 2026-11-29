@@ -1,0 +1,34 @@
+id: ap2-os-023
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows installation methods
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - installation
+  - image-deployment
+  - pxe
+prompt: A school must set up 60 identical PCs with Windows, the same apps and the same settings, without visiting each one with a USB stick. Which approach fits best?
+options:
+  - id: image
+    text: Deploy a prepared image over the network, with the PCs booting from the network (PXE)
+  - id: inplace
+    text: Run an in-place upgrade on each PC
+  - id: repair
+    text: Run a repair installation on each PC
+  - id: restore
+    text: Use System Restore on each PC
+correct: image
+explanation: |-
+  **Image deployment** captures one configured reference PC and copies that image to many machines. With **network boot (PXE)**, the PCs load the installer from a server, so no media is needed.
+
+  - An **in-place upgrade** updates the existing OS on one PC, keeping its files and apps.
+  - A **repair installation** fixes a broken install.
+  - **System Restore** rolls back settings on a single PC.
+references:
+  - title: Preboot Execution Environment (PXE)
+    url: https://en.wikipedia.org/wiki/Preboot_Execution_Environment
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

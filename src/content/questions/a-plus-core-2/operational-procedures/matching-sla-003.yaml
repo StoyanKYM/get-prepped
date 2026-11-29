@@ -1,0 +1,61 @@
+id: ap2-ops-003
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Documentation and agreements
+difficulty: medium
+type: matching
+status: published
+set: 1
+tags:
+  - sla
+  - nda
+  - eula
+  - aup
+  - sop
+prompt: Match each document with what it defines.
+left:
+  - id: sla
+    text: SLA
+  - id: nda
+    text: NDA
+  - id: eula
+    text: EULA
+  - id: aup
+    text: AUP
+  - id: sop
+    text: SOP
+right:
+  - id: uptime
+    text: Guaranteed uptime and response times from a service provider
+  - id: secret
+    text: A duty to keep confidential information secret
+  - id: software
+    text: How a user may legally use a piece of software
+  - id: staff
+    text: What employees may and may not do with company systems
+  - id: steps
+    text: Step-by-step instructions for a routine task, so everyone does it the same way
+pairs:
+  - - sla
+    - uptime
+  - - nda
+    - secret
+  - - eula
+    - software
+  - - aup
+    - staff
+  - - sop
+    - steps
+explanation: |-
+  - **SLA** (service level agreement): measurable service levels and what happens if they are missed.
+  - **NDA** (non-disclosure agreement): keeps trade secrets and customer data confidential.
+  - **EULA** (end-user licence agreement): licence terms, accepted at installation.
+  - **AUP** (acceptable use policy): signed by staff, for example banning personal file sharing on work laptops.
+  - **SOP** (standard operating procedure): internal how-to steps, such as onboarding a new user.
+references:
+  - title: Service-level agreement
+    url: https://en.wikipedia.org/wiki/Service-level_agreement
+  - title: Acceptable use policy
+    url: https://en.wikipedia.org/wiki/Acceptable_use_policy
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

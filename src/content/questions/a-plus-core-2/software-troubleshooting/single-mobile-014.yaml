@@ -1,0 +1,32 @@
+id: ap2-sw-014
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: Troubleshooting mobile apps
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - mobile
+  - app
+  - force-stop
+prompt: A note-taking app on a phone freezes and will not close when the user swipes it away. What should be tried first?
+options:
+  - id: force
+    text: Force stop (force quit) the app, then reopen it
+  - id: reset
+    text: Factory-reset the phone
+  - id: sim
+    text: Remove the SIM card
+  - id: mdm
+    text: Remove the phone from MDM
+correct: force
+explanation: |-
+  For an app that will not close, **force stop** it from the app settings, or restart the phone. If it keeps happening, clear the app's cache, update it, or reinstall it. Also check whether MDM restrictions apply.
+
+  A factory reset wipes the whole phone and is a last resort.
+references:
+  - title: Mobile app
+    url: https://en.wikipedia.org/wiki/Mobile_app
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

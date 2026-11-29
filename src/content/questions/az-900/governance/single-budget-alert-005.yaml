@@ -1,0 +1,25 @@
+id: az900-gov-005
+exam: az-900
+domain: governance
+objective: Describe cost management capabilities in Azure
+difficulty: easy
+type: single
+status: published
+tags: [cost, budgets]
+prompt: >-
+  You want an email when a subscription's spending reaches **80%** of a monthly limit you
+  set. What should you configure?
+options:
+  - { id: budget, text: "A budget with a budget alert in Cost Management" }
+  - { id: advisor, text: "An Azure Advisor recommendation" }
+  - { id: lock, text: "A ReadOnly resource lock" }
+  - { id: status, text: "The Azure Status page" }
+correct: budget
+explanation: |-
+  In **Cost Management** you can create a **budget** for a subscription, resource group or
+  other scope and set **alert thresholds**. When spending reaches a threshold, a budget
+  alert appears in cost alerts and, if configured, an email is sent.
+
+  Cost Management also provides cost analysis and recommendations to reduce spending.
+references:
+  - { title: "Create and manage budgets", url: "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets" }

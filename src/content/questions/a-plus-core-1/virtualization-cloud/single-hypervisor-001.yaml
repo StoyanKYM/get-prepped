@@ -1,0 +1,33 @@
+id: ap1-vc-001
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: Hypervisor types
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - hypervisor
+  - type-2
+prompt: A student installs VirtualBox on their Windows laptop to try Linux in a window. What type of hypervisor is this?
+options:
+  - id: t2
+    text: Type 2 (hosted)
+  - id: t1
+    text: Type 1 (bare metal)
+  - id: container
+    text: A container engine
+  - id: emulator
+    text: A console emulator
+correct: t2
+explanation: |-
+  A **Type 2** hypervisor runs as an application **on top of** a normal operating system, such as VirtualBox on Windows, macOS or Linux.
+
+  A **Type 1** (bare-metal) hypervisor runs **directly on the hardware** and acts as the OS itself. Examples are Hyper-V, ESXi and Xen, mostly used on servers.
+
+  A hypervisor is **software** that shares the host's CPU, memory and storage among the virtual machines.
+references:
+  - title: Hypervisor
+    url: https://en.wikipedia.org/wiki/Hypervisor
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,42 @@
+---
+import { visibleExams } from '@/lib/exams';
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { ReviewApp } from '@/components/quiz/ReviewApp';
+import type { ExamInfo } from '@/lib/types';
+import { withBase } from '@/lib/url';
+import { examCode } from '@/lib/exam-code';
+import { t } from '@/i18n';
+
+export const getStaticPaths = (async () => {
+  const exams = await visibleExams();
+  return exams.map((exam) => ({ params: { exam: exam.id }, props: { exam } }));
+}) satisfies GetStaticPaths;
+
+const { exam } = Astro.props;
+const code = examCode(exam.data);
+const info: ExamInfo = {
+  id: exam.data.id,
+  code,
+  title: exam.data.title,
+  scoreMax: exam.data.scoreMax,
+  domains: exam.data.domains.map(({ id, title }) => ({ id, title })),
+};
+---
+
+<!-- Personal page (content comes from this browser's storage): not indexed. -->
+<BaseLayout title={`${t('review.title')} · ${code}`} noindex blur>
+  <div class="mx-auto max-w-[760px] px-5 pt-12">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted">
+      <a href={withBase(`/${info.id}/`)} class="text-muted hover:text-text">{code}</a>
+      <span aria-hidden="true"> / </span>
+      <span>{t('review.title')}</span>
+    </nav>
+    <h1 class="mt-3 text-[2.25rem] sm:text-[2.75rem]">{t('review.title')}: {code}</h1>
+
+    <div class="sheet mt-8 min-h-[70vh] p-5 sm:p-8">
+      <ReviewApp client:load exam={info} dataUrl={withBase(`/${info.id}/questions.json`)} />
+      <noscript><p class="text-muted">{t('practice.noscript')}</p></noscript>
+    </div>
+  </div>
+</BaseLayout>

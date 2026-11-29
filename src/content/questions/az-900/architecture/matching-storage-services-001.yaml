@@ -1,0 +1,39 @@
+id: az900-arch-match-001
+exam: az-900
+domain: architecture
+objective: Compare Azure Storage services
+difficulty: medium
+type: matching
+status: published
+tags: [storage]
+prompt: Match each Azure Storage service to what it is designed for.
+left:
+  - { id: blob, text: "Blob Storage" }
+  - { id: files, text: "Azure Files" }
+  - { id: queue, text: "Queue Storage" }
+  - { id: table, text: "Table Storage" }
+  - { id: disks, text: "Azure Disks" }
+right:
+  - { id: r-blob, text: "Massive amounts of unstructured data, such as images, video and documents" }
+  - { id: r-files, text: "Managed file shares accessed over SMB or NFS" }
+  - { id: r-queue, text: "Asynchronous messages between application components" }
+  - { id: r-table, text: "NoSQL key/value storage for structured data" }
+  - { id: r-disks, text: "Virtualized disks for virtual machines" }
+pairs:
+  - [blob, r-blob]
+  - [files, r-files]
+  - [queue, r-queue]
+  - [table, r-table]
+  - [disks, r-disks]
+explanation: |-
+  All of these services live inside a **storage account**, which gives your data a
+  unique namespace reachable over HTTP or HTTPS.
+
+  - **Blob Storage**: object storage for unstructured text or binary data.
+  - **Azure Files**: fully managed file shares that cloud or on-premises machines can
+    mount at the same time, using SMB or NFS.
+  - **Queue Storage**: message queues for asynchronous communication between app components.
+  - **Table Storage**: NoSQL storage for large amounts of structured key/value data.
+  - **Azure Disks**: virtual disks for VMs, conceptually the same as physical disks.
+references:
+  - { title: "Introduction to Azure Storage", url: "https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction" }

@@ -1,0 +1,31 @@
+id: ap2-ops-007
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Incident response
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - chain-of-custody
+  - forensics
+prompt: A laptop suspected of holding stolen company data is collected for investigation. Every person who handles it signs a log with the date, time and reason. What is this record called?
+options:
+  - id: coc
+    text: Chain of custody
+  - id: aup
+    text: Acceptable use policy
+  - id: rfc
+    text: Request for change
+  - id: sla
+    text: Service level agreement
+correct: coc
+explanation: |-
+  The **chain of custody** documents who had the evidence, when, and what they did with it. Without it, evidence may not hold up in court.
+
+  Other good practice: preserve the evidence (do not boot the device or browse its files), collect the most **volatile** data first, and report through the proper channels.
+references:
+  - title: Chain of custody
+    url: https://en.wikipedia.org/wiki/Chain_of_custody
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

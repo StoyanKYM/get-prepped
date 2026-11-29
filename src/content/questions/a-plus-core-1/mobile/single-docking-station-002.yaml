@@ -1,0 +1,35 @@
+id: ap1-mob-002
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile device accessories and docking
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - docking-station
+  - port-replicator
+prompt: An accountant works from the office three days a week. At the desk the laptop must connect to two monitors, a wired network and a **dedicated sound card** that sits in an expansion slot. Which device fits best?
+options:
+  - id: dock
+    text: Docking station
+  - id: replicator
+    text: Port replicator
+  - id: hub
+    text: USB hub
+  - id: kvm
+    text: KVM switch
+correct: dock
+explanation: |-
+  A **docking station** gives the laptop extra ports **and** room for expansion cards, which is what the sound card needs. It usually has its own power supply.
+
+  - A **port replicator** only copies ports (USB, video, Ethernet). It is lighter, but has no expansion slots.
+  - A **USB hub** only adds USB ports.
+  - A **KVM switch** shares one keyboard, monitor and mouse between several computers.
+
+  A simple way to remember it: docking station = expansion, port replicator = convenience.
+references:
+  - title: Docking station
+    url: https://en.wikipedia.org/wiki/Docking_station
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

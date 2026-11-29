@@ -1,0 +1,33 @@
+id: ap1-net-008
+exam: a-plus-core-1
+domain: networking
+objective: Networking tools
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - tools
+  - toner-probe
+prompt: Dozens of unlabelled cables run from offices into a patch panel. A technician needs to find which cable comes from office 12. Which tool fits?
+options:
+  - id: toner
+    text: Toner probe (tone generator and probe)
+  - id: crimper
+    text: Crimper
+  - id: punch
+    text: Punchdown tool
+  - id: loopback
+    text: Loopback plug
+correct: toner
+explanation: |-
+  A **toner probe** sends a tone down the cable from the office end; at the patch panel, the probe beeps when it is near the right cable.
+
+  - A **crimper** attaches RJ45 connectors to a cable.
+  - A **punchdown tool** presses wires into a punchdown block or keystone jack.
+  - A **loopback plug** tests whether a network port can send and receive.
+references:
+  - title: Tone generator and probe kit (Fluke Networks Pro3000)
+    url: https://www.fluke.com/en-id/product/network-cable-testers/copper/pro3000kit
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

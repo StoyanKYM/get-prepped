@@ -1,0 +1,32 @@
+id: ap1-ts-023
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting hardware: overheating"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - overheating
+  - cooling
+  - shutdown
+prompt: A gaming PC shuts down by itself a few minutes into a game. The fans run at full speed just before it happens, and the case is very warm. What is the most likely cause?
+options:
+  - id: thermal
+    text: Overheating; clean the dust and check the heat sink and thermal paste
+  - id: cmos
+    text: A flat coin-cell battery
+  - id: dns
+    text: A DNS misconfiguration
+  - id: driver
+    text: A missing printer driver
+correct: thermal
+explanation: |-
+  Shutdowns or reboots **under load**, together with loud fans and a hot case, point to **thermal** problems. Dust blocking the vents, a loose heat sink, dried-out thermal paste or a failed fan let the CPU or GPU overheat, and the system shuts down to protect itself.
+
+  Check the temperatures in the firmware or a monitoring tool, and also look at the room's temperature and airflow.
+references:
+  - title: Computer cooling
+    url: https://en.wikipedia.org/wiki/Computer_cooling
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

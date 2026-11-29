@@ -1,0 +1,32 @@
+id: ap2-ops-001
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Change management
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - change-management
+  - rfc
+  - cab
+prompt: A technician wants to replace the core switch next weekend. They have filled in a **request for change (RFC)** with the purpose, scope, risk and rollback plan. Who normally approves it?
+options:
+  - id: cab
+    text: The change advisory board (CAB)
+  - id: user
+    text: The first user who reports a problem
+  - id: vendor
+    text: The switch vendor
+  - id: helpdesk
+    text: Any help desk technician
+correct: cab
+explanation: |-
+  In **change management**, the **CAB** reviews each RFC (risk, impact, timing, backout plan) and approves or rejects it. After approval, the change is scheduled, tested where possible (for example, in a sandbox), carried out with end-user acceptance, and documented.
+
+  Skipping this process is how unplanned outages happen.
+references:
+  - title: Change management (ITSM)
+    url: https://en.wikipedia.org/wiki/Change_management_(ITSM)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,33 @@
+id: ap2-os-001
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows editions and features
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - windows-editions
+  - bitlocker
+prompt: A small accounting firm buys laptops for staff. Each laptop must join the company's Active Directory domain, use BitLocker drive encryption and be managed with Group Policy. Which is the lowest Windows edition that supports all three?
+options:
+  - id: pro
+    text: Windows 11 Pro
+  - id: home
+    text: Windows 11 Home
+  - id: s
+    text: Windows 11 Home in S mode
+  - id: any
+    text: Any edition, these features are in all of them
+correct: pro
+explanation: |-
+  **Windows Pro** adds the business features that **Home** lacks: joining an AD **domain**, **BitLocker** management, the **Group Policy** editor (gpedit.msc) and hosting incoming **Remote Desktop** sessions. Enterprise and Education include them too, but Pro is the lowest edition that does.
+
+  Home (including S mode) can only join a workgroup and offers at most basic device encryption on supported hardware.
+references:
+  - title: Compare Windows 11 editions
+    url: https://www.microsoft.com/en-us/windows/business/compare-windows-11
+  - title: BitLocker overview
+    url: https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

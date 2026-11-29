@@ -1,0 +1,32 @@
+id: ap2-sec-017
+exam: a-plus-core-2
+domain: security
+objective: Workstation hardening
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - autorun
+  - autoplay
+  - usb
+prompt: After an incident where an infected USB stick launched malware as soon as it was plugged in, what Windows setting should be changed on all office PCs?
+options:
+  - id: autoplay
+    text: Turn off AutoRun/AutoPlay for removable media
+  - id: restore
+    text: Turn off System Restore
+  - id: dhcp
+    text: Use static IP addresses
+  - id: screen
+    text: Shorten the screen timeout
+correct: autoplay
+explanation: |-
+  **AutoRun/AutoPlay** can start software, or prompt the user to, as soon as a disc or drive is inserted. Turning it off, usually by Group Policy, removes that path. Combine this with antivirus scanning of removable media and training users not to plug in unknown drives.
+
+  System Restore, static IPs and the screen timeout do not affect what runs when a drive is connected.
+references:
+  - title: AutoRun
+    url: https://en.wikipedia.org/wiki/AutoRun
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

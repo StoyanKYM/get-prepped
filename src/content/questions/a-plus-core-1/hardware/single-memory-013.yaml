@@ -1,0 +1,31 @@
+id: ap1-hw-013
+exam: a-plus-core-1
+domain: hardware
+objective: "RAM: multichannel"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - memory
+  - dual-channel
+prompt: A user installs two identical memory modules to get **dual-channel** performance, but the system reports single-channel. What is the most likely cause?
+options:
+  - id: slots
+    text: The modules are not in the matching slot pair shown in the motherboard manual
+  - id: ecc
+    text: The modules are not ECC
+  - id: bios
+    text: Dual-channel only works with a BIOS password set
+  - id: count
+    text: Dual-channel needs at least four modules
+correct: slots
+explanation: |-
+  Dual-channel memory needs matched modules in the **right pair of slots**, often colour-coded; the manual shows which. Two modules side by side on the same channel run in single-channel mode.
+
+  ECC is about error correction, not channels. A BIOS password has no effect, and two modules are enough for dual-channel.
+references:
+  - title: Multi-channel memory architecture
+    url: https://en.wikipedia.org/wiki/Multi-channel_memory_architecture
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

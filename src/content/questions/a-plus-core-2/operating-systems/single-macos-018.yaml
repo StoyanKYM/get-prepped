@@ -1,0 +1,32 @@
+id: ap2-os-018
+exam: a-plus-core-2
+domain: operating-systems
+objective: macOS features
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - macos
+  - filevault
+  - encryption
+prompt: Company policy says every laptop's startup disk must be fully encrypted. Which built-in macOS feature meets this for the MacBooks?
+options:
+  - id: filevault
+    text: FileVault
+  - id: timemachine
+    text: Time Machine
+  - id: gatekeeper
+    text: Spotlight
+  - id: bitlocker
+    text: BitLocker
+correct: filevault
+explanation: |-
+  **FileVault** is macOS full-disk encryption. Keep the recovery key somewhere safe, or escrow it with MDM.
+
+  **BitLocker** is the Windows equivalent. **Time Machine** makes backups, and **Spotlight** is search.
+references:
+  - title: Protect data on your Mac with FileVault
+    url: https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

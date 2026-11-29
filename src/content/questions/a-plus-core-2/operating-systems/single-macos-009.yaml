@@ -1,0 +1,32 @@
+id: ap2-os-009
+exam: a-plus-core-2
+domain: operating-systems
+objective: macOS features
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - macos
+  - keychain
+  - passwords
+prompt: Where does macOS securely store saved Wi-Fi passwords, website passwords and certificates for a user?
+options:
+  - id: keychain
+    text: Keychain
+  - id: filevault
+    text: FileVault
+  - id: finder
+    text: Finder
+  - id: dock
+    text: The Dock
+correct: keychain
+explanation: |-
+  **Keychain** (Keychain Access, with iCloud Keychain for syncing) is the macOS password and certificate store.
+
+  **FileVault** encrypts the whole startup disk. **Finder** is the file manager, and the **Dock** is the app bar.
+references:
+  - title: What is Keychain Access on Mac?
+    url: https://support.apple.com/guide/keychain-access/what-is-keychain-access-kyca1083/mac
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

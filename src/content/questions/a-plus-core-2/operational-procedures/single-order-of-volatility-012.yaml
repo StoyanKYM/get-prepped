@@ -1,0 +1,31 @@
+id: ap2-ops-012
+exam: a-plus-core-2
+domain: operational-procedures
+objective: "Incident response: evidence collection"
+difficulty: hard
+type: single
+status: published
+set: 2
+tags:
+  - order-of-volatility
+  - forensics
+prompt: A responder is collecting evidence from a compromised server that is still running. Following the **order of volatility**, what should be captured first?
+options:
+  - id: ram
+    text: The contents of RAM and running processes
+  - id: disk
+    text: The files on the hard drive
+  - id: backup
+    text: Last month's backup tapes
+  - id: paper
+    text: Printed network diagrams
+correct: ram
+explanation: |-
+  Collect the **most volatile** data first, because it disappears soonest: CPU registers and cache, then **RAM** and running processes and connections, then temporary files, disk, remote logs, and finally backups and archived media.
+
+  Switching the server off first would destroy the memory evidence.
+references:
+  - title: "RFC 3227: Guidelines for Evidence Collection"
+    url: https://www.rfc-editor.org/rfc/rfc3227
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

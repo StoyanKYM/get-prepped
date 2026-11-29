@@ -1,0 +1,52 @@
+id: ap1-mob-010
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile device accessories
+difficulty: medium
+type: matching
+status: published
+set: 2
+tags:
+  - accessories
+  - stylus
+  - headset
+prompt: Match each accessory with what it does.
+left:
+  - id: stylus
+    text: Stylus
+  - id: pad
+    text: Drawing pad
+  - id: trrs
+    text: TRRS headset
+  - id: replicator
+    text: Port replicator
+right:
+  - id: pen
+    text: Pen-shaped tool for precise input on a touchscreen
+  - id: external
+    text: Separate digitizer surface for very precise pen input
+  - id: audio
+    text: Stereo sound and a microphone through one 3.5 mm plug
+  - id: ports
+    text: Gives a laptop extra ports through one connection, without expansion slots
+pairs:
+  - - stylus
+    - pen
+  - - pad
+    - external
+  - - trrs
+    - audio
+  - - replicator
+    - ports
+explanation: |-
+  - **Stylus**: a pen for the touchscreen itself; active styluses often connect over Bluetooth.
+  - **Drawing pad**: a separate surface with its own digitizer, used with an active pen for detailed work.
+  - **TRRS** (tip-ring-ring-sleeve): the extra ring on the plug carries the microphone, so one jack handles sound in and out.
+  - **Port replicator**: extra USB, video and network ports through one cable, but no expansion slots (that is a docking station).
+references:
+  - title: Stylus (computing)
+    url: https://en.wikipedia.org/wiki/Stylus_(computing)
+  - title: Phone connector (audio)
+    url: https://en.wikipedia.org/wiki/Phone_connector_(audio)
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

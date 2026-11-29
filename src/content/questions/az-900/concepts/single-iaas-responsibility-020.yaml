@@ -1,0 +1,26 @@
+id: az900-con-020
+exam: az-900
+domain: concepts
+objective: Describe cloud service types
+difficulty: easy
+type: single
+status: published
+tags: [iaas, shared-responsibility]
+prompt: Which cloud service type places the **most** responsibility on the customer?
+options:
+  - { id: iaas, text: "Infrastructure as a Service (IaaS)" }
+  - { id: paas, text: "Platform as a Service (PaaS)" }
+  - { id: saas, text: "Software as a Service (SaaS)" }
+  - { id: same, text: "All three place the same responsibility on the customer" }
+correct: iaas
+explanation: >-
+  **IaaS** gives you the most control and therefore the most responsibility: the
+  provider maintains the hardware, internet connectivity and physical security,
+  and you are responsible for the operating system, network configuration,
+  databases, storage configuration, patching and security.
+
+
+  **SaaS** places most responsibility on the provider, and **PaaS** sits in
+  between.
+references:
+  - { title: "Describe cloud service types", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/" }

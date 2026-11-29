@@ -1,0 +1,40 @@
+id: ap2-sec-008
+exam: a-plus-core-2
+domain: security
+objective: SOHO router security
+difficulty: medium
+type: multiple
+status: published
+set: 1
+tags:
+  - soho
+  - router
+  - hardening
+prompt: A family installs a new home router. Which **three** steps improve its security?
+options:
+  - id: password
+    text: Change the default admin password
+  - id: firmware
+    text: Update the router's firmware
+  - id: wps
+    text: Turn off WPS
+  - id: upnp
+    text: Turn on UPnP so any device can open ports
+  - id: wep
+    text: Use WEP so older devices can connect
+correct:
+  - password
+  - firmware
+  - wps
+selectCount: 3
+explanation: |-
+  - **Default passwords** are published online, so change the admin password first.
+  - **Firmware updates** fix known vulnerabilities.
+  - **WPS** PINs can be brute-forced, so turn it off.
+
+  **UPnP** lets any device, including infected ones, open ports in the firewall without asking. **WEP** is broken; use WPA3 or WPA2 with AES.
+references:
+  - title: Wi-Fi Protected Setup
+    url: https://en.wikipedia.org/wiki/Wi-Fi_Protected_Setup
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

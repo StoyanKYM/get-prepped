@@ -1,0 +1,33 @@
+id: ap1-hw-021
+exam: a-plus-core-1
+domain: hardware
+objective: Expansion cards
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - expansion-card
+  - capture-card
+prompt: A streamer wants to record the HDMI output of a games console on a desktop PC. Which expansion card is needed?
+options:
+  - id: capture
+    text: Video capture card
+  - id: sound
+    text: Sound card
+  - id: nic
+    text: Network interface card
+  - id: raid
+    text: RAID controller
+correct: capture
+explanation: |-
+  A **video capture card** takes in an external video signal (such as HDMI) so the PC can record or stream it.
+
+  - A **sound card** improves audio input and output.
+  - A **NIC** adds network ports (copper or fibre).
+  - A **RAID controller** manages drive arrays.
+references:
+  - title: Video capture
+    url: https://en.wikipedia.org/wiki/Video_capture
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,28 @@
+id: az900-con-014
+exam: az-900
+domain: concepts
+objective: Describe the benefits of scalability and elasticity
+difficulty: medium
+type: single
+status: published
+tags: [agility]
+prompt: >-
+  A product team can set up, test and launch a new environment in minutes
+  whenever business requirements change, instead of waiting weeks for hardware.
+  Which cloud benefit is this?
+options:
+  - { id: agility, text: "Agility" }
+  - { id: elasticity, text: "Elasticity" }
+  - { id: durability, text: "Durability" }
+  - { id: ha, text: "High availability" }
+correct: agility
+explanation: >-
+  **Agility** means you can deploy and configure cloud resources *quickly* as
+  application or business requirements change, so apps can be developed, tested
+  and launched rapidly.
+
+
+  **Elasticity** is automatic scaling with demand, and **durability** is about
+  data surviving failures.
+references:
+  - { title: "Describe the benefits of using cloud services", url: "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/" }

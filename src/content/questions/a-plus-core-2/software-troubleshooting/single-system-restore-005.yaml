@@ -1,0 +1,30 @@
+id: ap2-sw-005
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: "Troubleshooting Windows: System Restore"
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - system-restore
+prompt: A PC became unstable after an accounting add-on was installed yesterday. The user worries about their documents. What does **System Restore** to yesterday's restore point do?
+options:
+  - id: settings
+    text: It rolls back system files, the registry, drivers and installed programs, and keeps personal documents
+  - id: everything
+    text: It erases everything and reinstalls Windows
+  - id: docs
+    text: It restores yesterday's versions of the user's documents
+  - id: nothing
+    text: It only restarts the PC
+correct: settings
+explanation: |-
+  **System Restore** returns the system configuration (system files, registry, drivers and programs installed since the restore point) to an earlier state. It **does not touch personal files**, so it is not a backup.
+
+  It only works if restore points exist, so create one before risky changes. **Reset this PC** is the option that reinstalls Windows.
+references:
+  - title: Recovery options in Windows
+    url: https://support.microsoft.com/en-us/windows/recovery-options-in-windows-31ce2444-7de3-818c-d626-e3b5a3024da5
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

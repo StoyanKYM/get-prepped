@@ -1,0 +1,33 @@
+id: az900-gov-cat-001
+exam: az-900
+domain: governance
+objective: Describe features and tools for governance and compliance
+difficulty: medium
+type: categorize
+status: published
+tags: [rbac, policy, locks]
+prompt: Which feature should you use for each requirement?
+categories:
+  - { id: rbac, text: "Azure role-based access control (RBAC)" }
+  - { id: policy, text: "Azure Policy" }
+  - { id: lock, text: "Resource lock" }
+items:
+  - { id: vmsizes, text: "Allow only specific virtual machine sizes to be created", category: policy }
+  - { id: encryption, text: "Require encryption on every storage account", category: policy }
+  - { id: devs, text: "Give the developers group the Contributor role on a resource group", category: rbac }
+  - { id: auditors, text: "Let auditors view resources in a subscription without changing them", category: rbac }
+  - { id: nodelete, text: "Make sure nobody, not even an Owner, deletes a production database by accident", category: lock }
+explanation: |-
+  - **RBAC** answers *who* can do something: you assign roles such as **Owner**,
+    **Contributor** or **Reader** to users or, preferably, to groups.
+  - **Azure Policy** answers *what is allowed* in the environment. It evaluates the
+    **configuration of resources**, not the identity of the user. Examples: allowed VM
+    sizes, required tags, required encryption.
+  - A **resource lock** (Delete / CanNotDelete or ReadOnly) prevents accidental deletion
+    or changes. Even a user with the Owner role must remove the lock first.
+
+  Policies and locks are both inherited by everything below the scope where you apply them.
+references:
+  - { title: "What is Azure role-based access control?", url: "https://learn.microsoft.com/en-us/azure/role-based-access-control/overview" }
+  - { title: "What is Azure Policy?", url: "https://learn.microsoft.com/en-us/azure/governance/policy/overview" }
+  - { title: "Lock your resources", url: "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/lock-resources" }

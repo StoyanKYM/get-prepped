@@ -1,0 +1,33 @@
+id: ap1-net-007
+exam: a-plus-core-1
+domain: networking
+objective: VLANs
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - vlan
+  - switch
+prompt: A clinic has one switch. Guest devices in the waiting room must not reach the staff network, but the clinic does not want to buy a second switch. What should it set up?
+options:
+  - id: vlan
+    text: Separate VLANs on the switch
+  - id: vpn
+    text: A site-to-site VPN
+  - id: hub
+    text: A hub for the guests
+  - id: dns
+    text: A second DNS server
+correct: vlan
+explanation: |-
+  **VLANs** split one physical switch into several **logical** networks, each its own broadcast domain. Traffic between them has to go through a router or firewall, where it can be blocked.
+
+  - A **site-to-site VPN** links two distant locations over the internet.
+  - A **hub** would share all traffic, the opposite of separation.
+  - A second **DNS server** does not separate networks.
+references:
+  - title: VLAN
+    url: https://en.wikipedia.org/wiki/VLAN
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

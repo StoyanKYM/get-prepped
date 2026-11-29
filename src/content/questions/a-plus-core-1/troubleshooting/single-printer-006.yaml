@@ -1,0 +1,34 @@
+id: ap1-ts-006
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting printers: print quality"
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - printer
+  - laser
+  - fuser
+prompt: Pages from a laser printer look fine, but the toner smears and rubs off when someone runs a finger over them. Which part is most likely failing?
+options:
+  - id: fuser
+    text: Fuser
+  - id: pickup
+    text: Pickup roller
+  - id: drum
+    text: Imaging drum
+  - id: laser
+    text: Laser scanner
+correct: fuser
+explanation: |-
+  The **fuser** melts the toner into the paper with heat and pressure. If it does not get hot enough, the toner just sits on top and **smears**.
+
+  - A worn **pickup roller** causes feed problems.
+  - A damaged **drum** causes repeating marks or ghost images.
+  - A **laser** fault causes blank or missing areas.
+references:
+  - title: Laser printing
+    url: https://en.wikipedia.org/wiki/Laser_printing
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,23 @@
+id: az900-arch-ord-001
+exam: az-900
+domain: architecture
+objective: Describe the hierarchy of resource groups, subscriptions and management groups
+difficulty: easy
+type: ordering
+status: published
+tags: [management-groups, subscriptions, resource-groups]
+prompt: Order the Azure management scopes from the **broadest** to the **narrowest**.
+steps: # file order = correct order
+  - { id: mg, text: "Management group" }
+  - { id: sub, text: "Subscription" }
+  - { id: rg, text: "Resource group" }
+  - { id: res, text: "Resource" }
+explanation: |-
+  Resources are gathered into **resource groups**, resource groups into **subscriptions**,
+  and subscriptions into **management groups**. Management groups can also be nested.
+
+  Settings such as policies and role assignments applied at a higher scope are
+  **inherited** by everything below it, so one assignment on a management group can
+  cover many subscriptions.
+references:
+  - { title: "What are Azure management groups?", url: "https://learn.microsoft.com/en-us/azure/governance/management-groups/overview" }

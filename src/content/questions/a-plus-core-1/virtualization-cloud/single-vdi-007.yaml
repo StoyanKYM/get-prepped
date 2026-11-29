@@ -1,0 +1,31 @@
+id: ap1-vc-007
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: Virtual desktop infrastructure
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - vdi
+  - non-persistent
+prompt: A call centre gives agents low-cost thin clients. Each agent's desktop runs on central servers and is **reset to a clean image at every logoff**. What is this?
+options:
+  - id: vdi
+    text: Non-persistent virtual desktop infrastructure (VDI)
+  - id: type2
+    text: A Type 2 hypervisor on each thin client
+  - id: container
+    text: An application container on each thin client
+  - id: dualboot
+    text: Dual-boot workstations
+correct: vdi
+explanation: |-
+  With **VDI**, desktops run as VMs on central servers (or as **desktop as a service** from a provider), and users connect from almost any device. **Non-persistent** desktops reset at logoff, which keeps them clean and secure.
+
+  The client needs little local power. The catch is that a network or server outage stops everyone at once.
+references:
+  - title: Desktop virtualization
+    url: https://en.wikipedia.org/wiki/Desktop_virtualization
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

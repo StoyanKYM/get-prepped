@@ -1,0 +1,32 @@
+id: ap2-os-025
+exam: a-plus-core-2
+domain: operating-systems
+objective: Partition styles
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - gpt
+  - mbr
+  - uefi
+prompt: A new **8 TB** data drive is added to a UEFI-based workstation. Which partition style should be used so all of its capacity is available?
+options:
+  - id: gpt
+    text: GPT
+  - id: mbr
+    text: MBR
+  - id: fat32
+    text: FAT32
+  - id: dynamic
+    text: It does not matter for large drives
+correct: gpt
+explanation: |-
+  **MBR** can address only about **2 TB** and allows four primary partitions. **GPT** supports far larger drives and up to 128 partitions in Windows, and it is the standard for **UEFI** systems.
+
+  FAT32 is a file system, not a partition style.
+references:
+  - title: Windows and GPT FAQ
+    url: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-and-gpt-faq
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

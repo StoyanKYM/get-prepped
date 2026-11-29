@@ -1,0 +1,31 @@
+id: ap1-net-020
+exam: a-plus-core-1
+domain: networking
+objective: Internet connection types
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - wisp
+  - rural
+prompt: A farm far from town has no cable or phone lines. A local provider offers internet through an antenna on the barn roof pointed at the provider's tower 8 km away. What kind of connection is this?
+options:
+  - id: wisp
+    text: WISP (fixed wireless)
+  - id: dsl
+    text: DSL
+  - id: hfc
+    text: Hybrid fibre-coax
+  - id: ftth
+    text: Fibre to the home
+correct: wisp
+explanation: |-
+  A **wireless internet service provider (WISP)** links fixed antennas to a tower by radio. It suits rural areas without cables, but it needs a clear **line of sight** between the antenna and the tower.
+
+  DSL needs phone lines, hybrid fibre-coax needs a cable TV network, and fibre to the home needs fibre laid to the building.
+references:
+  - title: Wireless internet service provider
+    url: https://en.wikipedia.org/wiki/Wireless_Internet_service_provider
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

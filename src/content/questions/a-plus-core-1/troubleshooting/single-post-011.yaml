@@ -1,0 +1,31 @@
+id: ap1-ts-011
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting motherboards, RAM and CPUs: POST"
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - post
+  - beep-codes
+prompt: After a memory upgrade, a PC powers on and its fans spin, but nothing appears on the screen and the PC gives a repeating pattern of beeps. What should the technician do first?
+options:
+  - id: reseat
+    text: Look up the beep pattern for that motherboard, then reseat or check the new memory
+  - id: os
+    text: Reinstall the operating system
+  - id: monitor
+    text: Replace the monitor
+  - id: cmos
+    text: Replace the coin-cell battery
+correct: reseat
+explanation: |-
+  **Beep codes** come from **POST**, the firmware's self-test before the OS loads. The patterns differ between manufacturers, so look them up. A repeating pattern right after a RAM change very often means the memory is unseated, incompatible or faulty.
+
+  The OS has not even started yet, so reinstalling it would not help.
+references:
+  - title: Power-on self-test
+    url: https://en.wikipedia.org/wiki/Power-on_self-test
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

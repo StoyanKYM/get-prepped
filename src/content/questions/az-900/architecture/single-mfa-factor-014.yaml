@@ -1,0 +1,23 @@
+id: az900-arch-014
+exam: az-900
+domain: architecture
+objective: Describe Azure authentication methods
+difficulty: easy
+type: single
+status: published
+tags: [identity, mfa]
+prompt: In multifactor authentication, a **fingerprint scan** is an example of which factor?
+options:
+  - { id: are, text: "Something the user is" }
+  - { id: have, text: "Something the user has" }
+  - { id: know, text: "Something the user knows" }
+  - { id: where, text: "Somewhere the user is" }
+correct: are
+explanation: |-
+  MFA requires two or more elements from these categories:
+
+  - **Something the user knows**: a password or a challenge question.
+  - **Something the user has**: a code sent to a phone, or an authenticator app.
+  - **Something the user is**: a biometric property, such as a **fingerprint** or face scan.
+references:
+  - { title: "How Microsoft Entra multifactor authentication works", url: "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-howitworks" }

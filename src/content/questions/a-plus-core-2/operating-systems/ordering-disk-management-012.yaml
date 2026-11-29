@@ -1,0 +1,28 @@
+id: ap2-os-012
+exam: a-plus-core-2
+domain: operating-systems
+objective: Disk management
+difficulty: medium
+type: ordering
+status: published
+set: 1
+tags:
+  - disk-management
+  - partitions
+prompt: A new, empty SSD has been fitted to a Windows PC. Put the steps in Disk Management in order so files can be stored on it.
+steps:
+  - id: init
+    text: Initialize the disk with a partition style (GPT or MBR)
+  - id: part
+    text: Create a partition (volume)
+  - id: format
+    text: Format the volume with a file system such as NTFS
+explanation: |-
+  **Initialize** writes the partition table (**GPT** on UEFI systems, **MBR** on legacy ones). Then you **create a partition** (volume) and **format** it with a file system such as NTFS or exFAT. Only a formatted volume can hold files.
+
+  The New Simple Volume wizard also asks for a **drive letter** (or a folder mount point), so the volume shows up in File Explorer.
+references:
+  - title: Initialize new disks
+    url: https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

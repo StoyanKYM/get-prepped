@@ -1,0 +1,33 @@
+id: ap1-hw-017
+exam: a-plus-core-1
+domain: hardware
+objective: BIOS/UEFI passwords
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - uefi
+  - password
+prompt: Lab PCs must start normally for students, but students must **not** be able to change firmware settings such as the boot order. Which password should be set?
+options:
+  - id: supervisor
+    text: A supervisor (administrator) password for the firmware setup
+  - id: user
+    text: A user (boot) password
+  - id: windows
+    text: A Windows account password
+  - id: bitlocker
+    text: A drive encryption PIN
+correct: supervisor
+explanation: |-
+  A **supervisor** or administrator password protects the **setup screens**, so settings can only be changed by someone who knows it, while the PC still boots without one.
+
+  A **user (boot) password** would stop students from starting the PC at all. Windows and encryption passwords do not protect firmware settings.
+
+  Keep these passwords safe: a forgotten firmware password is hard to recover.
+references:
+  - title: BIOS
+    url: https://en.wikipedia.org/wiki/BIOS
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

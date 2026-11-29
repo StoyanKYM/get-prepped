@@ -1,0 +1,31 @@
+id: ap2-ops-015
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Asset management
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - asset-management
+  - inventory
+prompt: An auditor asks who has laptop serial number 5CG1234, when it was bought and when its warranty ends. What should the IT team keep to answer such questions?
+options:
+  - id: asset
+    text: An asset management inventory (with asset tags)
+  - id: kb
+    text: A knowledge base article
+  - id: sop
+    text: An SOP
+  - id: syslog
+    text: A syslog server
+correct: asset
+explanation: |-
+  **Asset management** keeps a record of every device: its asset tag, serial number, assigned user, location, purchase date, warranty and licences. It supports audits, budgeting and lifecycle planning, and it helps spot missing devices.
+
+  The other options do not track hardware ownership.
+references:
+  - title: IT asset management
+    url: https://en.wikipedia.org/wiki/IT_asset_management
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

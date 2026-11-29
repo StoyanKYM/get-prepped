@@ -1,0 +1,26 @@
+id: az900-gov-003
+exam: az-900
+domain: governance
+objective: Explore the pricing calculator
+difficulty: easy
+type: single
+status: published
+tags: [cost, pricing-calculator]
+prompt: >-
+  Before creating anything, you want an **estimate** of what two VMs and a storage account
+  would cost per month in a given region. Which tool should you use?
+options:
+  - { id: pricing, text: "The Pricing calculator" }
+  - { id: advisor, text: "Azure Advisor" }
+  - { id: health, text: "Azure Service Health" }
+  - { id: monitor, text: "Azure Monitor" }
+correct: pricing
+explanation: |-
+  The **Pricing calculator** estimates the cost of Azure services **before** you deploy
+  them: you pick the services, region, tier and expected usage, and it shows an estimate.
+  It is only an estimate; you pay for what you actually use.
+
+  Azure Advisor gives recommendations for resources that **already exist**, Service Health
+  reports outages and maintenance, and Azure Monitor collects metrics and logs.
+references:
+  - { title: "Describe cost management in Azure", url: "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/" }

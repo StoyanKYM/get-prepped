@@ -1,0 +1,48 @@
+id: ap1-mob-005
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile device connection methods
+difficulty: easy
+type: categorize
+status: published
+set: 1
+tags:
+  - connectivity
+  - usb-c
+  - nfc
+  - bluetooth
+prompt: Sort each connection method into the right group.
+categories:
+  - id: wired
+    text: Wired
+  - id: wireless
+    text: Wireless
+items:
+  - id: usbc
+    text: USB-C
+    category: wired
+  - id: lightning
+    text: Lightning
+    category: wired
+  - id: microusb
+    text: Micro-USB
+    category: wired
+  - id: nfc
+    text: NFC
+    category: wireless
+  - id: bt
+    text: Bluetooth
+    category: wireless
+  - id: hotspot
+    text: Wi-Fi hotspot
+    category: wireless
+explanation: |-
+  - **Wired**: USB-C (24 pins, carries data, video and power), Lightning (Apple's older proprietary connector) and Micro-USB (an older connector for phones).
+  - **Wireless**: NFC (a few centimetres, for payments and pairing), Bluetooth (short-range personal area network for headsets, speakers and other peripherals) and a Wi-Fi hotspot (the phone shares its cellular data over Wi-Fi).
+references:
+  - title: USB-C
+    url: https://en.wikipedia.org/wiki/USB-C
+  - title: Near-field communication
+    url: https://en.wikipedia.org/wiki/Near-field_communication
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

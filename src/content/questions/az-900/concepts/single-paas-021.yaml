@@ -1,0 +1,29 @@
+id: az900-con-021
+exam: az-900
+domain: concepts
+objective: Describe cloud service types
+difficulty: medium
+type: single
+status: published
+tags: [paas]
+prompt: >-
+  A development team wants to deploy its code and database without licensing or
+  patching operating systems and database software. The provider should also
+  maintain the development tools. Which service type fits?
+options:
+  - { id: paas, text: "Platform as a Service (PaaS)" }
+  - { id: iaas, text: "Infrastructure as a Service (IaaS)" }
+  - { id: saas, text: "Software as a Service (SaaS)" }
+  - { id: onprem, text: "On-premises" }
+correct: paas
+explanation: >-
+  With **PaaS** the provider maintains the physical infrastructure as well as the
+  **operating systems, middleware, databases and development tools**. You don't
+  have to worry about licensing or patching them, so you can focus on your
+  application.
+
+
+  With IaaS you would still manage the operating system yourself. SaaS gives you a
+  finished application, not a platform for your own code.
+references:
+  - { title: "Describe cloud service types", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/" }

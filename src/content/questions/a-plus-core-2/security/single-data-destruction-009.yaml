@@ -1,0 +1,31 @@
+id: ap2-sec-009
+exam: a-plus-core-2
+domain: security
+objective: Data destruction
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - data-destruction
+  - certificate-of-destruction
+prompt: A clinic is retiring 40 hard drives that held patient records. The drives will leave the building, and the clinic needs **proof** that the data was destroyed. What should it do?
+options:
+  - id: shred
+    text: Use a certified destruction service that shreds the drives and issues a certificate of destruction
+  - id: quick
+    text: Quick-format the drives and recycle them
+  - id: delete
+    text: Delete the patient folders and empty the Recycle Bin
+  - id: repartition
+    text: Delete the partitions and create new ones
+correct: shred
+explanation: |-
+  Deleting, quick formatting and repartitioning leave the data **recoverable**. For sensitive data leaving the organization, use **physical destruction** (shredding, drilling, crushing or incineration), or degaussing for magnetic HDDs. A **third-party vendor** can then issue a **certificate of destruction** as proof.
+
+  If the drives are to be reused, a secure wipe that overwrites every sector is the right choice instead.
+references:
+  - title: "NIST SP 800-88: Guidelines for Media Sanitization"
+    url: https://csrc.nist.gov/pubs/sp/800/88/r1/final
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

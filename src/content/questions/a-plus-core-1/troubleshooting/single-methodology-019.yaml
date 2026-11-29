@@ -1,0 +1,31 @@
+id: ap1-ts-019
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting methodology
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - methodology
+  - escalation
+prompt: A technician tested their theory, and it was **not** confirmed. They have no other ideas, and the fix probably needs access they do not have. What should they do next?
+options:
+  - id: escalate
+    text: Escalate the issue to the next support tier
+  - id: document
+    text: Close the ticket and document it as resolved
+  - id: replace
+    text: Replace parts at random until it works
+  - id: verify
+    text: Move on to verifying full system functionality
+correct: escalate
+explanation: |-
+  When a theory is not confirmed, form a **new theory**. If you run out of ideas, or the fix is beyond your **skills or authority**, **escalate**, for example from tier 1 to tier 2 or 3. Include everything you have tried so far.
+
+  Closing the ticket, guessing with parts, or skipping to verification would all break the methodology.
+references:
+  - title: Troubleshooting
+    url: https://en.wikipedia.org/wiki/Troubleshooting
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

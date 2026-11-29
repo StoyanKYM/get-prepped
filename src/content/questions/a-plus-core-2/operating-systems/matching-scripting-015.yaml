@@ -1,0 +1,58 @@
+id: ap2-os-015
+exam: a-plus-core-2
+domain: operating-systems
+objective: Scripting file types
+difficulty: medium
+type: matching
+status: published
+set: 2
+tags:
+  - scripting
+  - file-types
+prompt: Match each script file extension with the language it holds.
+left:
+  - id: bat
+    text: .bat
+  - id: ps1
+    text: .ps1
+  - id: sh
+    text: .sh
+  - id: py
+    text: .py
+  - id: vbs
+    text: .vbs
+right:
+  - id: batch
+    text: Windows batch commands (cmd.exe)
+  - id: powershell
+    text: PowerShell
+  - id: bash
+    text: Linux/Unix shell script
+  - id: python
+    text: Python
+  - id: vbscript
+    text: VBScript
+pairs:
+  - - bat
+    - batch
+  - - ps1
+    - powershell
+  - - sh
+    - bash
+  - - py
+    - python
+  - - vbs
+    - vbscript
+explanation: |-
+  - **.bat**: batch file run by cmd.exe.
+  - **.ps1**: PowerShell script. The execution policy may block unsigned scripts.
+  - **.sh**: shell script for Bash and similar shells. It needs the execute permission.
+  - **.py**: Python, which runs on any OS with the interpreter installed.
+  - **.vbs**: VBScript, a legacy Windows scripting language.
+
+  **.js** (JavaScript) is the other script type to know. Scripts help automate routine work, but be careful: a mistake in a script can change many machines at once.
+references:
+  - title: about_Execution_Policies (PowerShell)
+    url: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

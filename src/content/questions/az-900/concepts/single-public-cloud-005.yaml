@@ -1,0 +1,23 @@
+id: az900-con-005
+exam: az-900
+domain: concepts
+objective: Define cloud models
+difficulty: easy
+type: single
+status: published
+tags: [cloud-models]
+prompt: >-
+  Which cloud model is built, controlled and maintained by a third-party
+  provider, and lets anyone who buys its services use the resources?
+options:
+  - { id: public, text: "Public cloud" }
+  - { id: private, text: "Private cloud" }
+  - { id: hybrid, text: "Hybrid cloud" }
+  - { id: community, text: "Community cloud" }
+correct: public
+explanation: >-
+  A **public cloud** is run by a cloud provider and is available to anyone who
+  wants to buy cloud services. General public availability is the key difference
+  between public and private clouds.
+references:
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

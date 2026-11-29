@@ -1,0 +1,27 @@
+id: az900-con-011
+exam: az-900
+domain: concepts
+objective: Describe the benefits of scalability and elasticity
+difficulty: easy
+type: single
+status: published
+tags: [scalability]
+prompt: >-
+  A developer's virtual machine runs out of processing power, so they change it
+  from 2 CPU cores to 8 CPU cores and add more RAM. What kind of scaling is this?
+options:
+  - { id: vertical, text: "Vertical scaling (scaling up)" }
+  - { id: horizontal, text: "Horizontal scaling (scaling out)" }
+  - { id: in, text: "Scaling in" }
+  - { id: failover, text: "Regional failover" }
+correct: vertical
+explanation: >-
+  **Vertical scaling** increases or decreases the *capabilities* of a resource,
+  such as adding CPUs or RAM to a VM (scaling **up**) or lowering them (scaling
+  **down**).
+
+
+  **Horizontal scaling** changes the *number* of resources instead, for example
+  adding more VMs.
+references:
+  - { title: "Describe the benefits of using cloud services", url: "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/" }

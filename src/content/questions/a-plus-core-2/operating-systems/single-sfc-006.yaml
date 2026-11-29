@@ -1,0 +1,33 @@
+id: ap2-os-006
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows command-line tools
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - sfc
+  - system-files
+prompt: Several built-in Windows tools crash, and the technician suspects that protected system files are corrupted. Which command checks those files and replaces damaged ones?
+options:
+  - id: sfc
+    text: sfc /scannow
+  - id: chkdsk
+    text: chkdsk /f
+  - id: format
+    text: "format c:"
+  - id: diskpart
+    text: diskpart
+correct: sfc
+explanation: |-
+  The **System File Checker** (`sfc /scannow`, run as administrator) compares protected Windows files with known good copies and repairs them.
+
+  - **chkdsk** checks the **file system and disk** for errors, not the integrity of Windows files.
+  - **format** erases a volume.
+  - **diskpart** manages disks and partitions.
+references:
+  - title: sfc
+    url: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sfc
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

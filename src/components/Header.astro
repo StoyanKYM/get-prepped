@@ -1,0 +1,116 @@
+---
+import { GraduationCap, Menu, X } from 'lucide-react';
+import { visibleExams } from '@/lib/exams';
+import { SITE } from '@/config/site';
+import { t } from '@/i18n';
+import { withBase } from '@/lib/url';
+import { examCode } from '@/lib/exam-code';
+
+const exams = await visibleExams();
+const current = Astro.url.pathname;
+const links = exams.map((exam) => {
+  const href = withBase(`/${exam.id}/`);
+  return { href, label: examCode({ id: exam.id, code: exam.data.code }), title: exam.data.title, active: current.startsWith(href) };
+});
+
+/** More exams than this and the links move into a burger menu (phones / all screens). */
+const MAX_INLINE_MOBILE = 3;
+const MAX_INLINE_DESKTOP = 6;
+const menuOnMobile = links.length > MAX_INLINE_MOBILE;
+const menuOnDesktop = links.length > MAX_INLINE_DESKTOP;
+---
+
+<!-- Floating pill navbar, 16px from the top. -->
+<header class="sticky top-4 z-40 mt-4 px-3 sm:px-5">
+  <div
+    class="glass-strong mx-auto flex h-14 max-w-[1120px] items-center justify-between gap-3 rounded-full py-2 pr-2 pl-3 sm:gap-6"
+  >
+    <a
+      href={withBase('/')}
+      class="flex shrink-0 items-center gap-2 text-[15px] font-semibold tracking-tight whitespace-nowrap text-text no-underline hover:text-text sm:gap-2.5"
+    >
+      <span class="grid size-8 place-items-center rounded-[6px] bg-logo text-white" aria-hidden="true">
+        <GraduationCap size={20} strokeWidth={2} />
+      </span>
+      <span class:list={[!menuOnMobile && 'max-[379px]:sr-only']}>{SITE.name}</span>
+    </a>
+    <nav aria-label={t('nav.exams')}>
+      {/* Inline links (hidden on phones once there are too many exams to fit). */}
+      <ul
+        class:list={[
+          'items-center gap-0.5 text-[13px] sm:gap-1 sm:text-sm',
+          menuOnDesktop ? 'hidden' : menuOnMobile ? 'hidden sm:flex' : 'flex',
+        ]}
+      >
+        {
+          links.map(({ href, label, active }) => (
+            <li>
+              <a
+                href={href}
+                aria-current={active ? 'page' : undefined}
+                class:list={[
+                  'rounded-full px-2.5 py-1.5 whitespace-nowrap no-underline transition-colors duration-150 sm:px-3.5',
+                  active
+                    ? 'bg-white/80 text-primary-hover shadow-[var(--glass-highlight),var(--shadow-rest)]'
+                    : 'text-muted hover:bg-white/55 hover:text-text',
+                ]}
+              >
+                {label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+
+      {/* Burger menu: all exams behind one button. Native <details>, so it also works without JavaScript. */}
+      {
+        menuOnMobile && (
+          <details class:list={['group relative', !menuOnDesktop && 'sm:hidden']} data-nav-menu>
+            <summary
+              class="flex size-10 cursor-pointer list-none items-center justify-center rounded-full border border-white/70 bg-white/50 text-text transition-colors duration-150 hover:bg-white/80 [&::-webkit-details-marker]:hidden"
+              aria-label={t('nav.menu')}
+            >
+              <Menu size={20} strokeWidth={1.75} aria-hidden="true" className="group-open:hidden" />
+              <X size={20} strokeWidth={1.75} aria-hidden="true" className="hidden group-open:block" />
+            </summary>
+            <ul class="glass-solid absolute top-full right-0 z-50 mt-3 flex w-60 flex-col gap-0.5 rounded-card p-1.5 text-[15px] shadow-[var(--glass-highlight),var(--shadow-float)]">
+              {
+                links.map(({ href, label, title, active }) => (
+                  <li>
+                    <a
+                      href={href}
+                      aria-current={active ? 'page' : undefined}
+                      class:list={[
+                        'flex flex-col rounded-control px-3 py-2 no-underline transition-colors duration-150',
+                        active ? 'bg-primary-soft text-primary-hover' : 'text-text hover:bg-mist-100',
+                      ]}
+                    >
+                      <span class="font-medium">{label}</span>
+                      <span class="text-xs text-muted">{title}</span>
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </details>
+        )
+      }
+    </nav>
+  </div>
+</header>
+
+<script>
+  // Close the burger menu on Escape or a click outside it.
+  const menu = document.querySelector<HTMLDetailsElement>('details[data-nav-menu]');
+  if (menu) {
+    document.addEventListener('click', (e) => {
+      if (menu.open && !menu.contains(e.target as Node)) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary')?.focus();
+      }
+    });
+  }
+</script>

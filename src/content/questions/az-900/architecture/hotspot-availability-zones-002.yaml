@@ -1,0 +1,33 @@
+id: az900-arch-hot-002
+exam: az-900
+domain: architecture
+objective: Describe availability zones
+difficulty: medium
+type: hotspot
+status: published
+tags: [availability-zones]
+prompt: >-
+  In the **Dublin** region, select **all** the elements that represent
+  **availability zones**.
+svg: diagrams/az-900/physical-infrastructure.svg
+image: { src: diagrams/az-900/physical-infrastructure.svg, alt: "Two large boxes, Dublin and Amsterdam, inside a dashed boundary labelled Europe. Each large box holds three blue boxes with server racks. A double line marked at least 300 miles joins the two large boxes." }
+zones:
+  - { id: geo, label: "Outer dashed boundary labelled Europe", shape: rect, coords: [1.25, 2.2, 97.5, 9.8] }
+  - { id: region-left, label: "Header of the large box labelled Dublin", shape: rect, coords: [5, 13, 40, 8.7] }
+  - { id: region-right, label: "Header of the large box labelled Amsterdam", shape: rect, coords: [55, 13, 40, 8.7] }
+  - { id: az1, label: "Blue box 1 inside the Dublin box", shape: rect, coords: [6.875, 26.1, 11.25, 60.9] }
+  - { id: az2, label: "Blue box 2 inside the Dublin box", shape: rect, coords: [19.375, 26.1, 11.25, 60.9] }
+  - { id: az3, label: "Blue box 3 inside the Dublin box", shape: rect, coords: [31.875, 26.1, 11.25, 60.9] }
+  - { id: rack, label: "Server rack icon at the top of blue box 1", shape: rect, coords: [10, 32.6, 5, 13] }
+  - { id: pair, label: "Double line between the Dublin and Amsterdam boxes", shape: rect, coords: [45, 46, 10, 9] }
+correct: [az1, az2, az3]
+explanation: |-
+  Each **blue box** is an **availability zone**: a physically separate group of one or
+  more datacenters (the racks) inside a region, with **independent power, cooling and
+  networking**. If one zone goes down, the others keep working.
+
+  Regions that support availability zones have **at least three** of them, connected by
+  high-speed private fiber. A single rack icon is a datacenter, not a zone, and the large
+  box header is the region itself.
+references:
+  - { title: "What are availability zones?", url: "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview" }

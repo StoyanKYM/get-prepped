@@ -1,0 +1,31 @@
+id: ap2-sec-016
+exam: a-plus-core-2
+domain: security
+objective: Social engineering
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - shoulder-surfing
+  - privacy-filter
+prompt: A bank teller's monitor faces the customer queue, and people waiting in line can read account details on the screen. What is the simplest control?
+options:
+  - id: filter
+    text: Fit a privacy screen filter and turn the monitor away from the queue
+  - id: mfa
+    text: Turn on multifactor authentication
+  - id: bitlocker
+    text: Encrypt the drive with BitLocker
+  - id: firewall
+    text: Add a firewall rule
+correct: filter
+explanation: |-
+  Reading a screen over someone's shoulder is **shoulder surfing**. A **privacy filter**, which narrows the viewing angle, and sensible desk placement stop it. Locking the screen when away from the desk helps too.
+
+  MFA, encryption and firewalls protect accounts, stored data and the network, not what a passer-by can see.
+references:
+  - title: Shoulder surfing (computer security)
+    url: https://en.wikipedia.org/wiki/Shoulder_surfing_(computer_security)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

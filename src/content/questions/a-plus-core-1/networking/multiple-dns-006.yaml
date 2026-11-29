@@ -1,0 +1,48 @@
+id: ap1-net-006
+exam: a-plus-core-1
+domain: networking
+objective: "DNS: email authentication records"
+difficulty: medium
+type: multiple
+status: published
+set: 1
+tags:
+  - dns
+  - spf
+  - dkim
+  - dmarc
+  - spam
+prompt: Receiving mail servers report that someone is sending fake email that pretends to come from your domain. Which **three** DNS-based mechanisms help other servers detect and reject it?
+options:
+  - id: spf
+    text: SPF
+  - id: dkim
+    text: DKIM
+  - id: dmarc
+    text: DMARC
+  - id: cname
+    text: CNAME
+  - id: aaaa
+    text: AAAA
+correct:
+  - spf
+  - dkim
+  - dmarc
+selectCount: 3
+explanation: |-
+  All three are published as **TXT records** in your DNS zone:
+
+  - **SPF** lists the servers allowed to send mail for your domain.
+  - **DKIM** publishes a public key so receivers can check the digital signature on your outgoing mail.
+  - **DMARC** builds on SPF and DKIM and tells receivers what to do with mail that fails them (deliver, send to spam or reject) and where to send reports.
+
+  **CNAME** (alias) and **AAAA** (IPv6 address) do not authenticate email.
+references:
+  - title: "RFC 7208: SPF"
+    url: https://www.rfc-editor.org/rfc/rfc7208
+  - title: "RFC 6376: DKIM"
+    url: https://www.rfc-editor.org/rfc/rfc6376
+  - title: "RFC 7489: DMARC"
+    url: https://www.rfc-editor.org/rfc/rfc7489
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

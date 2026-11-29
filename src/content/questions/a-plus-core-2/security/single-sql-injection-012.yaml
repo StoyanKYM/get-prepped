@@ -1,0 +1,33 @@
+id: ap2-sec-012
+exam: a-plus-core-2
+domain: security
+objective: Threats and vulnerabilities
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - sql-injection
+  - web
+prompt: An attacker types `' OR '1'='1` into a website's login box and gets in without a valid password. What kind of attack is this?
+options:
+  - id: sqli
+    text: SQL injection
+  - id: xss
+    text: Cross-site scripting (XSS)
+  - id: ddos
+    text: DDoS
+  - id: brute
+    text: Brute force
+correct: sqli
+explanation: |-
+  In **SQL injection**, input is pasted straight into a database query, so the attacker's text changes the query's logic. Here the condition becomes always true. The fix belongs in the app: parameterized queries and input validation.
+
+  - **XSS** injects **scripts** that run in other users' browsers.
+  - **DDoS** floods a service with traffic.
+  - **Brute force** tries many passwords.
+references:
+  - title: SQL Injection (OWASP)
+    url: https://owasp.org/www-community/attacks/SQL_Injection
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

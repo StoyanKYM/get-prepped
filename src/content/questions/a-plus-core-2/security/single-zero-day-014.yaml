@@ -1,0 +1,32 @@
+id: ap2-sec-014
+exam: a-plus-core-2
+domain: security
+objective: Threats and vulnerabilities
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - zero-day
+prompt: Attackers are exploiting a flaw in a popular PDF reader that the vendor did not know about until today, so no patch exists yet. What is this called?
+options:
+  - id: zeroday
+    text: A zero-day attack
+  - id: insider
+    text: An insider threat
+  - id: supplychain
+    text: A supply chain attack
+  - id: dos
+    text: A denial-of-service attack
+correct: zeroday
+explanation: |-
+  A **zero-day** is a vulnerability that is exploited before the vendor has a fix: the defenders have had "zero days" to prepare. Until a patch arrives, rely on other layers such as least privilege, endpoint protection, application control and disabling the vulnerable feature.
+
+  - An **insider threat** comes from someone inside the organization.
+  - A **supply chain attack** compromises a supplier or its software.
+  - A **DoS** attack aims to make a service unavailable.
+references:
+  - title: Zero-day vulnerability
+    url: https://en.wikipedia.org/wiki/Zero-day_vulnerability
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

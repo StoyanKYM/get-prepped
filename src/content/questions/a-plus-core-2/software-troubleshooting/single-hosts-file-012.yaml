@@ -1,0 +1,31 @@
+id: ap2-sw-012
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: Troubleshooting PC security issues
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - hosts-file
+  - redirect
+prompt: Typing the bank's address on one PC opens a convincing fake site, but the same address works on every other PC on the network, which use the same DNS server. Which file on the affected PC should be checked?
+options:
+  - id: hosts
+    text: C:\Windows\System32\drivers\etc\hosts
+  - id: boot
+    text: C:\boot.ini
+  - id: pagefile
+    text: C:\pagefile.sys
+  - id: ntuser
+    text: NTUSER.DAT
+correct: hosts
+explanation: |-
+  The **hosts** file maps names to IP addresses and is checked **before DNS**. Malware often adds lines that point banking or update sites at the attacker, which is why only this PC is affected. Remove the entries, run a full malware scan, and change any passwords that may have been entered on the fake site.
+
+  The other files have nothing to do with name resolution.
+references:
+  - title: Hosts (file)
+    url: https://en.wikipedia.org/wiki/Hosts_(file)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

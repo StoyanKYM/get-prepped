@@ -1,0 +1,31 @@
+id: ap2-sec-022
+exam: a-plus-core-2
+domain: security
+objective: Single sign-on
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - sso
+  - saml
+prompt: Staff sign in once with their company account and can then open several third-party web apps without signing in again. The company's identity provider sends each app a signed assertion. What standard is typically behind this?
+options:
+  - id: saml
+    text: SAML, used for single sign-on
+  - id: smb
+    text: SMB
+  - id: ntp
+    text: NTP
+  - id: wps
+    text: WPS
+correct: saml
+explanation: |-
+  **SAML** carries signed authentication assertions from an **identity provider** (IdP) to a **service provider**, the web app. This enables **SSO**: one strong, MFA-protected sign-in, and passwords stay with the IdP instead of every app.
+
+  SMB is file sharing, NTP is time, and WPS is a Wi-Fi setup feature.
+references:
+  - title: Security Assertion Markup Language
+    url: https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

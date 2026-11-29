@@ -1,0 +1,31 @@
+id: ap2-sw-003
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: "Troubleshooting Windows: boot problems"
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - startup-repair
+  - winre
+prompt: After a power cut during an update, a laptop fails to start twice and then opens the blue **Choose an option** recovery screen. Which tool should be run first?
+options:
+  - id: startup
+    text: Startup Repair
+  - id: reset
+    text: Reset this PC
+  - id: image
+    text: System Image Recovery
+  - id: format
+    text: Format the drive from Command Prompt
+correct: startup
+explanation: |-
+  After failed boots, Windows opens the **Windows Recovery Environment** (WinRE). **Startup Repair** is the automated first step: it scans and fixes boot configuration and missing or damaged system files.
+
+  If it fails, the next options are **System Restore**, **Uninstall Updates** or manual commands (bootrec, sfc, chkdsk). **Reset this PC** reinstalls Windows, and **System Image Recovery** overwrites the drive with a backup image, so both come much later. Formatting the drive destroys the data.
+references:
+  - title: Windows Recovery Environment (Windows RE)
+    url: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

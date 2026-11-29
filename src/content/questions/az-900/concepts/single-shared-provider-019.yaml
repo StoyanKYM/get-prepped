@@ -1,0 +1,23 @@
+id: az900-con-019
+exam: az-900
+domain: concepts
+objective: Describe the shared responsibility model
+difficulty: easy
+type: single
+status: published
+tags: [shared-responsibility]
+prompt: >-
+  A company runs a workload on a cloud virtual machine (IaaS). Who is
+  responsible for the security of the **physical datacenter**?
+options:
+  - { id: provider, text: "The cloud provider" }
+  - { id: customer, text: "The customer" }
+  - { id: shared, text: "Shared equally between the customer and the provider" }
+  - { id: depends, text: "Whoever created the virtual machine" }
+correct: provider
+explanation: >-
+  The physical datacenter, physical network and physical hosts are **always** the
+  cloud provider's responsibility, even with IaaS, which is the service type
+  that places the most responsibility on the customer.
+references:
+  - { title: "Shared responsibility in the cloud", url: "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility" }

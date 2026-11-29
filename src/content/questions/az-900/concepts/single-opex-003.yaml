@@ -1,0 +1,23 @@
+id: az900-con-003
+exam: az-900
+domain: concepts
+objective: Compare CapEx and OpEx
+difficulty: medium
+type: single
+status: published
+tags: [capex, opex]
+prompt: Why is cloud computing generally classified as an operational expenditure (OpEx)?
+options:
+  - { id: a, text: "You pay for IT resources as you use them, with no upfront purchase of infrastructure" }
+  - { id: b, text: "You buy the physical servers, but the provider maintains them" }
+  - { id: c, text: "You pay once when you create an account and then use resources for free" }
+  - { id: d, text: "The provider bills you for the electricity and cooling of your own datacenter" }
+correct: a
+explanation: |-
+  In the cloud you don't buy servers, power, cooling or building security yourself.
+  The provider owns all of that, and you are billed for the IT resources you actually
+  use, month by month. Use nothing, and you pay nothing for resources. Ongoing spending
+  like this is **operational expenditure (OpEx)**, the opposite of buying equipment up
+  front (CapEx).
+references:
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

@@ -1,0 +1,37 @@
+id: ap2-os-020
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows editions and features
+difficulty: medium
+type: multiple
+status: published
+set: 2
+tags:
+  - windows-editions
+  - home
+  - rdp
+prompt: A user moves from a laptop running Windows **Pro** to a new laptop running Windows **Home**. Which **two** things can they no longer do on the new laptop?
+options:
+  - id: domain
+    text: Join the laptop to an Active Directory domain
+  - id: rdp
+    text: Accept incoming Remote Desktop connections to the laptop
+  - id: defender
+    text: Use Microsoft Defender Antivirus
+  - id: local
+    text: Create local user accounts
+  - id: update
+    text: Install Windows updates
+correct:
+  - domain
+  - rdp
+selectCount: 2
+explanation: |-
+  Windows **Home** cannot **join a domain** and cannot **host Remote Desktop** sessions. It can still connect **out** to other PCs with the Remote Desktop client.
+
+  Defender, local accounts and Windows Update work on every edition. To get the business features, upgrade to Pro with a Pro product key.
+references:
+  - title: Compare Windows 11 editions
+    url: https://www.microsoft.com/en-us/windows/business/compare-windows-11
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

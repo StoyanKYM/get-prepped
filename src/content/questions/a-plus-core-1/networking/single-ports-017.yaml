@@ -1,0 +1,33 @@
+id: ap1-net-017
+exam: a-plus-core-1
+domain: networking
+objective: TCP and UDP ports
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - ports
+  - well-known
+prompt: Which range holds the **well-known** ports used by standard services such as HTTP, HTTPS and SSH?
+options:
+  - id: wk
+    text: 0–1023
+  - id: reg
+    text: 1024–49151
+  - id: dyn
+    text: 49152–65535
+  - id: all
+    text: 1–65535, any port
+correct: wk
+explanation: |-
+  Ports are split into three ranges:
+
+  - **0–1023: well-known** (for example HTTP 80, HTTPS 443, SSH 22).
+  - **1024–49151: registered**, used by specific applications (for example RDP 3389).
+  - **49152–65535: dynamic or private**, picked for a short time by a client when it opens a connection.
+references:
+  - title: "RFC 6335: Port number ranges"
+    url: https://www.rfc-editor.org/rfc/rfc6335
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

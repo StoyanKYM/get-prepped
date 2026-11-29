@@ -1,0 +1,28 @@
+id: az900-con-004
+exam: az-900
+domain: concepts
+objective: Describe the consumption-based model
+difficulty: medium
+type: multiple
+status: published
+selectCount: 3
+tags: [consumption]
+prompt: Which **three** statements are benefits of a consumption-based model?
+options:
+  - { id: a, text: "No upfront costs" }
+  - { id: b, text: "You can pay for more resources when you need them" }
+  - { id: c, text: "You can stop paying for resources you no longer need" }
+  - { id: d, text: "Your monthly bill is the same every month, regardless of usage" }
+  - { id: e, text: "You must estimate and buy peak capacity in advance" }
+correct: [a, b, c]
+explanation: >-
+  A consumption-based model means **no upfront costs**, no need to buy and manage
+  infrastructure you might not fully use, the ability to **add resources when
+  needed** and to **stop paying** for resources you remove.
+
+
+  A bill that stays the same regardless of usage is the opposite of consumption-based
+  pricing, and estimating peak capacity in advance is a problem of the
+  traditional datacenter that the cloud removes.
+references:
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

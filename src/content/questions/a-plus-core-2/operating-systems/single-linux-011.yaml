@@ -1,0 +1,33 @@
+id: ap2-os-011
+exam: a-plus-core-2
+domain: operating-systems
+objective: Linux commands
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - linux
+  - sudo
+prompt: On an Ubuntu workstation, a user needs to run **one** command with root privileges and then carry on as their normal account. What should they put in front of the command?
+options:
+  - id: sudo
+    text: sudo
+  - id: su
+    text: su
+  - id: chmod
+    text: chmod
+  - id: man
+    text: man
+correct: sudo
+explanation: |-
+  **sudo** runs a single command as root (or another user), if the user is allowed to in the sudoers configuration, and logs it.
+
+  - **su** switches the whole session to another user (root by default) until you exit.
+  - **chmod** changes permissions.
+  - **man** opens the manual page for a command.
+references:
+  - title: sudo manual
+    url: https://www.sudo.ws/docs/man/sudo.man/
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,36 @@
+id: ap2-sw-009
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: Troubleshooting mobile OS issues
+difficulty: easy
+type: multiple
+status: published
+set: 1
+tags:
+  - mobile-update
+  - os-update
+prompt: A phone's OS update keeps failing to install. Which **two** are common causes to check?
+options:
+  - id: storage
+    text: Not enough free storage space
+  - id: battery
+    text: Battery too low and not charging
+  - id: ringtone
+    text: A custom ringtone
+  - id: brightness
+    text: Screen brightness set too high
+  - id: wallpaper
+    text: A dark wallpaper
+correct:
+  - storage
+  - battery
+selectCount: 2
+explanation: |-
+  Updates need **free space** to download and unpack, and enough **battery** (or a charger), because the phone refuses to install on low power. Other causes are a weak network (use Wi-Fi), a device that is no longer supported, and busy update servers on release day.
+
+  Ringtones, brightness and wallpaper do not affect updates.
+references:
+  - title: Over-the-air update
+    url: https://en.wikipedia.org/wiki/Over-the-air_update
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

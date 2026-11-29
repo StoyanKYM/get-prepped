@@ -1,0 +1,31 @@
+id: ap1-ts-012
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting wired networks
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - port-flapping
+  - cabling
+prompt: A switch log shows one port going up and down dozens of times an hour, and the connected PC keeps losing its network connection. What is the most likely cause?
+options:
+  - id: cable
+    text: A bad cable or a faulty network card (port flapping)
+  - id: dns
+    text: A wrong DNS server
+  - id: apipa
+    text: An APIPA address
+  - id: browser
+    text: An outdated web browser
+correct: cable
+explanation: |-
+  A link that keeps going **up and down** is **port flapping**. It usually comes from a damaged cable, a loose connector, a failing NIC, or interference from nearby power lines or motors. Swap the cable first.
+
+  Also check the length: twisted-pair runs should stay within about **100 m**.
+references:
+  - title: Link flap
+    url: https://en.wikipedia.org/wiki/Link_flap
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

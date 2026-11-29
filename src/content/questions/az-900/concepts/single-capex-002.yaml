@@ -1,0 +1,24 @@
+id: az900-con-002
+exam: az-900
+domain: concepts
+objective: Compare CapEx and OpEx
+difficulty: easy
+type: single
+status: published
+tags: [capex, opex]
+prompt: >-
+  A company buys servers, storage and network equipment up front so it can run
+  services in its own datacenter. Which type of expense is this?
+options:
+  - { id: capex, text: "Capital expenditure (CapEx)" }
+  - { id: opex, text: "Operational expenditure (OpEx)" }
+  - { id: payg, text: "Pay-as-you-go consumption" }
+  - { id: none, text: "No expense, because the company owns the equipment" }
+correct: capex
+explanation: >-
+  **CapEx** is money spent up front on physical assets, such as servers or network
+  equipment, that you then own. It is typical of an on-premises datacenter.
+  **OpEx** is spending on services or products as you use them, with no upfront
+  purchase, which is how cloud services are billed.
+references:
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

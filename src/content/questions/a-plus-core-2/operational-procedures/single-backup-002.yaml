@@ -1,0 +1,32 @@
+id: ap2-ops-002
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Backup types
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - backup
+  - incremental
+  - differential
+prompt: A server takes a **full** backup every Sunday night and an **incremental** backup every night from Monday to Saturday. It fails on Thursday morning. What is needed to restore it to its state on Wednesday night?
+options:
+  - id: full-all
+    text: Sunday's full backup plus the incrementals from Monday, Tuesday and Wednesday
+  - id: full-last
+    text: Sunday's full backup plus Wednesday's incremental only
+  - id: wed
+    text: Only Wednesday's incremental
+  - id: full
+    text: Only Sunday's full backup
+correct: full-all
+explanation: |-
+  Each **incremental** backup holds only the changes since the **last backup of any kind**, so the restore needs the full backup plus **every** incremental, in order. Incrementals are fast to make but slow to restore.
+
+  A **differential** holds all changes since the last **full** backup. With differentials you would need only Sunday's full backup and Wednesday's differential.
+references:
+  - title: Incremental backup
+    url: https://en.wikipedia.org/wiki/Incremental_backup
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

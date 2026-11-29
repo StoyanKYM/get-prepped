@@ -1,0 +1,33 @@
+id: ap2-os-021
+exam: a-plus-core-2
+domain: operating-systems
+objective: "Windows tools: monitoring"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - performance-monitor
+  - baseline
+prompt: A server feels slow only on some afternoons. The admin wants to record CPU, memory and disk counters for a whole week and get an alert if free disk space drops below 10%. Which tool fits?
+options:
+  - id: perfmon
+    text: Performance Monitor
+  - id: taskmgr
+    text: Task Manager
+  - id: resmon
+    text: Resource Monitor
+  - id: msinfo
+    text: System Information
+correct: perfmon
+explanation: |-
+  **Performance Monitor** (perfmon.msc) can log counters over days with **data collector sets**, build a **baseline** of normal behaviour, and raise **alerts**.
+
+  - **Task Manager** shows what is happening **right now** and can end a frozen task.
+  - **Resource Monitor** gives live detail, such as which files or connections a process uses.
+  - **System Information** lists hardware and software details.
+references:
+  - title: Performance Monitor
+    url: https://en.wikipedia.org/wiki/Performance_Monitor
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,33 @@
+id: ap1-net-011
+exam: a-plus-core-1
+domain: networking
+objective: Copper cable categories
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - cat6a
+  - cabling
+prompt: A new office needs **10 Gbps** over copper on runs of up to **100 m**. Which is the lowest cable category that supports this?
+options:
+  - id: cat6a
+    text: Cat 6a
+  - id: cat5e
+    text: Cat 5e
+  - id: cat6
+    text: Cat 6
+  - id: cat5
+    text: Cat 5
+correct: cat6a
+explanation: |-
+  **Cat 6a** (augmented) supports 10 Gbps over the full **100 m**.
+
+  - **Cat 6** also does 10 Gbps, but only up to about **37–55 m**.
+  - **Cat 5e** tops out at 1 Gbps.
+  - **Cat 5** is limited to 100 Mbps and is obsolete.
+references:
+  - title: Category 6 cable
+    url: https://en.wikipedia.org/wiki/Category_6_cable
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

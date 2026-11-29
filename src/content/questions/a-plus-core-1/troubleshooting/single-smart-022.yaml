@@ -1,0 +1,31 @@
+id: ap1-ts-022
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting storage drives
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - smart
+  - drive-failure
+prompt: "The OS shows a **S.M.A.R.T.** warning: the drive's reallocated sector count is rising quickly. What does this mean?"
+options:
+  - id: failing
+    text: The drive is predicting its own failure; back up and replace it
+  - id: healthy
+    text: The drive repaired itself and is now healthy
+  - id: fragmented
+    text: The drive only needs defragmenting
+  - id: smart-fix
+    text: S.M.A.R.T. will keep the drive healthy automatically
+correct: failing
+explanation: |-
+  **S.M.A.R.T.** monitors drive health indicators such as reallocated sectors, read and seek error rates, spin-up time, power-on hours and temperature. A quickly rising count means sectors keep failing, an early sign that the whole drive will fail. Back up now and replace the drive.
+
+  S.M.A.R.T. **reports** problems; it does not fix them.
+references:
+  - title: S.M.A.R.T.
+    url: https://en.wikipedia.org/wiki/Self-Monitoring,_Analysis_and_Reporting_Technology
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

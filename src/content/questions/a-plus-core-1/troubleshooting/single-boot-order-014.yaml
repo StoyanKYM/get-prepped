@@ -1,0 +1,31 @@
+id: ap1-ts-014
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting storage: boot issues"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - boot-order
+  - boot
+prompt: A PC that worked yesterday now shows "No bootable device" at startup. A USB flash drive with photos was left plugged in overnight. What should be checked first?
+options:
+  - id: order
+    text: The boot order in UEFI/BIOS, and remove the USB drive
+  - id: format
+    text: Format the internal SSD
+  - id: psu
+    text: The power supply voltages
+  - id: gpt
+    text: Convert the disk from GPT to MBR
+correct: order
+explanation: |-
+  If **removable media** comes before the internal drive in the **boot order**, the firmware tries the USB stick first, finds no boot loader and stops. Remove it or move the internal drive to the top of the list.
+
+  If that is not the cause, check the drive's cables and connection. After that, look for a damaged boot sector (MBR or GPT).
+references:
+  - title: Booting
+    url: https://en.wikipedia.org/wiki/Booting
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

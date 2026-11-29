@@ -1,0 +1,33 @@
+id: ap2-sec-018
+exam: a-plus-core-2
+domain: security
+objective: Authentication protocols
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - kerberos
+  - active-directory
+prompt: Which protocol does Active Directory use by default to authenticate users who sign in to domain-joined PCs, issuing them tickets?
+options:
+  - id: kerberos
+    text: Kerberos (port 88)
+  - id: tacacs
+    text: TACACS+ (port 49)
+  - id: ldap
+    text: LDAP (port 389)
+  - id: rdp
+    text: RDP (port 3389)
+correct: kerberos
+explanation: |-
+  **Kerberos** is AD's default authentication protocol. The domain controller issues **tickets** that prove who you are to other services, so passwords are not sent over the network. It depends on synchronized clocks.
+
+  - **LDAP** is used to **query** the directory, not to sign in with tickets.
+  - **TACACS+** is mostly used for admins logging in to network devices.
+  - **RDP** is for remote desktop sessions.
+references:
+  - title: Kerberos authentication overview
+    url: https://learn.microsoft.com/en-us/windows-server/security/kerberos/kerberos-authentication-overview
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

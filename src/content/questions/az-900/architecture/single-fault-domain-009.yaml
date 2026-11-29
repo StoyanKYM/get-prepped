@@ -1,0 +1,28 @@
+id: az900-arch-009
+exam: az-900
+domain: architecture
+objective: Describe virtual machine options
+difficulty: medium
+type: single
+status: published
+tags: [compute, vm, availability-sets]
+prompt: >-
+  In an availability set, which grouping places VMs by **common power source and network
+  switch**, so a single hardware failure doesn't take all of them down?
+options:
+  - { id: fault, text: "Fault domain" }
+  - { id: update, text: "Update domain" }
+  - { id: zone, text: "Availability zone" }
+  - { id: pair, text: "Region pair" }
+correct: fault
+explanation: |-
+  An availability set groups VMs in two ways:
+
+  - **Fault domain**: VMs that share a power source and network switch. By default an
+    availability set spreads VMs across up to **three** fault domains.
+  - **Update domain**: VMs that can be rebooted at the same time during maintenance; only
+    one update domain is updated at a time, with 30 minutes to recover before the next.
+
+  Availability sets cost nothing extra; you pay only for the VMs.
+references:
+  - { title: "Availability sets overview", url: "https://learn.microsoft.com/en-us/azure/virtual-machines/availability-set-overview" }

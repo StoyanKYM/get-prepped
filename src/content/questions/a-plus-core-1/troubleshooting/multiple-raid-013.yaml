@@ -1,0 +1,37 @@
+id: ap1-ts-013
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting RAID arrays
+difficulty: medium
+type: multiple
+status: published
+set: 1
+tags:
+  - raid
+  - degraded
+  - rebuild
+prompt: A server's RAID 5 array reports that one drive has failed. The data is still available. Which **two** statements are correct?
+options:
+  - id: replace
+    text: Replace the failed drive so the array can rebuild onto it
+  - id: slow
+    text: Expect slower performance while the array rebuilds
+  - id: reinit
+    text: Re-initialize the array to clear the error
+  - id: raid0
+    text: Convert the array to RAID 0 to get the capacity back
+  - id: safe
+    text: No action is needed, because RAID 5 can lose any number of drives
+correct:
+  - replace
+  - slow
+selectCount: 2
+explanation: |-
+  The array is **degraded**: it still works, but one more failure would lose data. **Replace** the failed drive (check for a current backup first). During the **rebuild**, performance drops because parity has to be recalculated.
+
+  Re-initializing or converting to RAID 0 would **wipe** the array. RAID 5 survives only **one** failed drive; RAID 6 survives two.
+references:
+  - title: Standard RAID levels
+    url: https://en.wikipedia.org/wiki/Standard_RAID_levels
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

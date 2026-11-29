@@ -1,0 +1,31 @@
+id: ap2-ops-018
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Personal safety
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - safety
+  - lifting
+prompt: A technician needs to move a heavy UPS battery unit to a lower rack shelf. How should it be lifted?
+options:
+  - id: legs
+    text: Bend the knees, keep the back straight and the load close, and get help or a lift if it is too heavy
+  - id: back
+    text: Bend at the waist and lift with the back
+  - id: twist
+    text: Lift and twist quickly to save time
+  - id: arms
+    text: Hold it at arm's length
+correct: legs
+explanation: |-
+  Lift with your **legs**, not your back: bend your knees, keep your back straight, hold the load close and do not twist. Use a cart or a second person for heavy items such as UPS units, servers and printers.
+
+  Other personal safety basics: remove jewellery before working on electrical equipment, and use safety glasses and a mask when cleaning out toner or dust.
+references:
+  - title: Manual handling of loads
+    url: https://en.wikipedia.org/wiki/Manual_handling_of_loads
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

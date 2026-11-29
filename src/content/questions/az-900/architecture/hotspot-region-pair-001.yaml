@@ -1,0 +1,34 @@
+id: az900-arch-hot-001
+exam: az-900
+domain: architecture
+objective: Describe Azure regions, region pairs and sovereign regions
+difficulty: medium
+type: hotspot
+status: published
+tags: [regions, region-pairs]
+prompt: >-
+  The diagram shows part of the Azure physical infrastructure. Select the element
+  that represents a **region pair**.
+svg: diagrams/az-900/physical-infrastructure.svg
+image: { src: diagrams/az-900/physical-infrastructure.svg, alt: "Two large boxes, Dublin and Amsterdam, inside a dashed boundary labelled Europe. Each large box holds three blue boxes with server racks. A double line marked at least 300 miles joins the two large boxes." }
+zones:
+  - { id: geo, label: "Outer dashed boundary labelled Europe", shape: rect, coords: [1.25, 2.2, 97.5, 9.8] }
+  - { id: region-left, label: "Header of the large box labelled Dublin", shape: rect, coords: [5, 13, 40, 8.7] }
+  - { id: region-right, label: "Header of the large box labelled Amsterdam", shape: rect, coords: [55, 13, 40, 8.7] }
+  - { id: az1, label: "Blue box 1 inside the Dublin box", shape: rect, coords: [6.875, 26.1, 11.25, 60.9] }
+  - { id: az2, label: "Blue box 2 inside the Dublin box", shape: rect, coords: [19.375, 26.1, 11.25, 60.9] }
+  - { id: az3, label: "Blue box 3 inside the Dublin box", shape: rect, coords: [31.875, 26.1, 11.25, 60.9] }
+  - { id: rack, label: "Server rack icon at the top of blue box 1", shape: rect, coords: [10, 32.6, 5, 13] }
+  - { id: pair, label: "Double line between the Dublin and Amsterdam boxes", shape: rect, coords: [45, 46, 10, 9] }
+correct: [pair]
+explanation: |-
+  The two large boxes are **regions** in the same **geography** (Europe). The double line
+  joining them is the **region pair**: most regions are paired with another region in the
+  same geography, **at least 300 miles (about 483 km) apart**.
+
+  Region pairs help with disaster recovery: if a large event affects a whole region,
+  services can fail over to the paired region. Planned updates are rolled out to one
+  region of the pair at a time, and one region of every pair is prioritized for recovery.
+  Not every region has a pair: some newer regions are not paired.
+references:
+  - { title: "Azure cross-region replication (region pairs)", url: "https://learn.microsoft.com/en-us/azure/reliability/cross-region-replication-azure" }

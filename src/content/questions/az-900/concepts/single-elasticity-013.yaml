@@ -1,0 +1,29 @@
+id: az900-con-013
+exam: az-900
+domain: concepts
+objective: Describe the benefits of scalability and elasticity
+difficulty: medium
+type: single
+status: published
+tags: [elasticity, autoscale]
+prompt: >-
+  A news site configures its app so that instances are **automatically** added
+  when traffic rises and removed when traffic falls. Which cloud benefit does this
+  describe?
+options:
+  - { id: elasticity, text: "Elasticity" }
+  - { id: agility, text: "Agility" }
+  - { id: predictability, text: "Predictability" }
+  - { id: reliability, text: "Reliability" }
+correct: elasticity
+explanation: >-
+  **Elasticity** is the ability to *automatically* scale resources with demand:
+  more resources when demand is high, fewer when it is low, which optimizes both
+  performance and cost. Autoscaling is usually cheaper than keeping maximum
+  capacity running all the time, because that capacity often goes unused.
+
+
+  **Agility** is about how *quickly* you can deploy and configure resources when
+  requirements change.
+references:
+  - { title: "Describe the benefits of using cloud services", url: "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/" }

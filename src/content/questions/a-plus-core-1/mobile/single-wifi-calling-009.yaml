@@ -1,0 +1,33 @@
+id: ap1-mob-009
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile device network connectivity
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - wifi-calling
+  - cellular
+prompt: A shop is in a basement with almost no cellular signal, but it has good Wi-Fi. Staff miss calls on their phones. Which setting helps most?
+options:
+  - id: wifi-calling
+    text: Turn on Wi-Fi calling
+  - id: airplane
+    text: Turn on airplane mode
+  - id: bt
+    text: Turn on Bluetooth
+  - id: hotspot
+    text: Turn on the mobile hotspot
+correct: wifi-calling
+explanation: |-
+  With **Wi-Fi calling**, the phone sends calls as data over the internet through Wi-Fi instead of through the nearest cell tower, so a weak cellular signal no longer matters.
+
+  - **Airplane mode** switches the cellular radio off entirely.
+  - **Bluetooth** does not carry calls to the carrier.
+  - A **hotspot** shares the phone's (weak) cellular data with other devices, which makes things worse.
+references:
+  - title: Wi-Fi calling
+    url: https://en.wikipedia.org/wiki/Wi-Fi_calling
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

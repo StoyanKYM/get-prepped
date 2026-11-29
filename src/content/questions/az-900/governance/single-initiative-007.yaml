@@ -1,0 +1,25 @@
+id: az900-gov-007
+exam: az-900
+domain: governance
+objective: Describe the purpose of Azure Policy
+difficulty: medium
+type: single
+status: published
+tags: [policy]
+prompt: In Azure Policy, what is a **group of related policy definitions** called?
+options:
+  - { id: initiative, text: "An initiative" }
+  - { id: blueprint, text: "A management group" }
+  - { id: role, text: "A role definition" }
+  - { id: lock, text: "A resource lock" }
+correct: initiative
+explanation: |-
+  An **initiative** groups related policies so you can assign and track them together.
+  Azure Policy evaluates the **configuration of resources**, highlights noncompliant ones,
+  can **prevent** noncompliant resources from being created and, in some cases,
+  **remediate** them automatically.
+
+  Policies are **inherited**: a policy assigned to a management group or subscription
+  applies to everything beneath it.
+references:
+  - { title: "What is Azure Policy?", url: "https://learn.microsoft.com/en-us/azure/governance/policy/overview" }

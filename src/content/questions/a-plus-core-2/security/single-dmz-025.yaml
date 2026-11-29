@@ -1,0 +1,32 @@
+id: ap2-sec-025
+exam: a-plus-core-2
+domain: security
+objective: "Network security: screened subnet"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - dmz
+  - screened-subnet
+  - firewall
+prompt: A company hosts its public website on its own server. If the web server is hacked, the attacker must not be able to reach the internal file servers easily. Where should the web server go?
+options:
+  - id: dmz
+    text: In a screened subnet (DMZ) separated from the internal network by a firewall
+  - id: lan
+    text: On the internal LAN with the file servers
+  - id: guest
+    text: On the guest Wi-Fi
+  - id: noport
+    text: Anywhere, as long as it has a static IP
+correct: dmz
+explanation: |-
+  A **screened subnet** (DMZ) is a separate network zone for services the internet must reach. Firewall rules allow public traffic **to** it but strictly limit traffic **from** it into the internal LAN, so a compromised web server does not open the way to the internal servers.
+
+  On a home router, sending all traffic to one internal device (the "DMZ host" setting) is much less safe than a real screened subnet.
+references:
+  - title: DMZ (computing)
+    url: https://en.wikipedia.org/wiki/DMZ_(computing)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

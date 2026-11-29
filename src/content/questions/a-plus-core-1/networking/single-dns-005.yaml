@@ -1,0 +1,33 @@
+id: ap1-net-005
+exam: a-plus-core-1
+domain: networking
+objective: DNS record types
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - dns
+  - mx
+prompt: A small business moves its email to a new provider. Which DNS record tells other mail servers where to deliver messages for the domain?
+options:
+  - id: mx
+    text: MX
+  - id: a
+    text: A
+  - id: cname
+    text: CNAME
+  - id: aaaa
+    text: AAAA
+correct: mx
+explanation: |-
+  The **MX** (mail exchanger) record names the server that receives email for the domain.
+
+  - **A**: name → IPv4 address.
+  - **AAAA**: name → IPv6 address.
+  - **CNAME**: an alias that points one name at another name.
+references:
+  - title: MX record
+    url: https://en.wikipedia.org/wiki/MX_record
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

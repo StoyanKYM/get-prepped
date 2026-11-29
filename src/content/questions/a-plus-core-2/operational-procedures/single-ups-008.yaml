@@ -1,0 +1,31 @@
+id: ap2-ops-008
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Power protection
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - ups
+  - surge
+prompt: A small office's file server must keep running through short power cuts and shut down cleanly if the outage lasts longer. What should it be connected to?
+options:
+  - id: ups
+    text: An uninterruptible power supply (UPS)
+  - id: surge
+    text: A surge suppressor only
+  - id: strip
+    text: An ordinary power strip
+  - id: generator
+    text: A wall outlet with a longer cable
+correct: ups
+explanation: |-
+  A **UPS** has a battery that keeps the equipment running during outages. With its software or network card, it can trigger a **graceful shutdown** before the battery runs out. Many also condition the line and stop surges.
+
+  A **surge suppressor** only absorbs voltage spikes and does nothing during an outage. For long outages, a **generator** is added behind the UPS.
+references:
+  - title: Uninterruptible power supply
+    url: https://en.wikipedia.org/wiki/Uninterruptible_power_supply
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

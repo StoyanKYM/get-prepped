@@ -1,0 +1,14 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { buttonVariants } from '@/components/ui/button';
+import { withBase } from '@/lib/url';
+---
+
+<BaseLayout title="Page not found" noindex>
+  <div class="sheet mx-5 mt-20 p-10 text-center sm:mx-auto sm:max-w-[560px]">
+    <p class="font-mono text-sm text-muted">404</p>
+    <h1 class="mt-2">Page not found</h1>
+    <p class="mt-4 text-muted">The page you are looking for does not exist or has moved.</p>
+    <a href={withBase('/')} class:list={[buttonVariants({ variant: 'secondary' }), 'mt-8']}>Back to home</a>
+  </div>
+</BaseLayout>

@@ -1,0 +1,32 @@
+id: ap2-os-017
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows networking commands
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - net-use
+  - mapped-drive
+prompt: A login script must connect drive **S:** to the share `\\files01\sales` on every user's PC. Which command does this?
+options:
+  - id: netuse
+    text: "net use S: \\\\files01\\sales"
+  - id: netuser
+    text: "net user S: \\\\files01\\sales"
+  - id: ping
+    text: ping files01
+  - id: nslookup
+    text: nslookup files01
+correct: netuse
+explanation: |-
+  **net use** maps (and with `/delete` removes) network drives. Adding `/persistent:yes` keeps the mapping after a restart.
+
+  - **net user** manages user accounts.
+  - **ping** and **nslookup** only test reachability and name resolution.
+references:
+  - title: net use
+    url: https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/gg651155(v=ws.11)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,34 @@
+id: ap2-sec-010
+exam: a-plus-core-2
+domain: security
+objective: Authentication protocols
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - radius
+  - 802.1x
+  - wpa2-enterprise
+prompt: A company switches its Wi-Fi to WPA2-Enterprise so that each employee signs in with their own directory account instead of a shared password. Which server checks those credentials for the access points?
+options:
+  - id: radius
+    text: RADIUS
+  - id: dhcp
+    text: DHCP
+  - id: dns
+    text: DNS
+  - id: ntp
+    text: NTP
+correct: radius
+explanation: |-
+  **Enterprise** mode uses **802.1X**: the access point passes each login to an AAA server, usually **RADIUS**, which checks it against the directory. Each user has their own credentials, so leavers can be blocked individually.
+
+  DHCP hands out addresses, DNS resolves names, and NTP syncs clocks.
+references:
+  - title: RADIUS
+    url: https://en.wikipedia.org/wiki/RADIUS
+  - title: IEEE 802.1X
+    url: https://en.wikipedia.org/wiki/IEEE_802.1X
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

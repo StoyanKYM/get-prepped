@@ -1,0 +1,32 @@
+id: ap2-sw-004
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: Troubleshooting browser issues
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - browser
+  - redirect
+  - extension
+prompt: Since a user installed a free PDF converter, their browser opens an unfamiliar search engine and shows a new toolbar. What should be done?
+options:
+  - id: remove
+    text: Remove the unwanted extension and program, reset the browser's search settings and run a full anti-malware scan
+  - id: cache
+    text: Only clear the browser cache
+  - id: dns
+    text: Change the router's Wi-Fi password
+  - id: monitor
+    text: Change the screen resolution
+correct: remove
+explanation: |-
+  A changed home page or search engine and a new toolbar are signs of a **browser hijacker**, often bundled with free software (a PUP or PUA). Remove the program and the **extension**, reset the browser settings, and scan the whole PC.
+
+  Clearing the cache alone leaves the extension in place. Then teach the user to choose **Custom** install and untick bundled offers.
+references:
+  - title: Browser hijacking
+    url: https://en.wikipedia.org/wiki/Browser_hijacking
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

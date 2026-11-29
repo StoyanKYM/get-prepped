@@ -1,0 +1,32 @@
+id: ap1-mob-012
+exam: a-plus-core-1
+domain: mobile
+objective: "Mobile device security: multifactor authentication"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - mfa
+  - authenticator
+prompt: To sign in to company email on a phone, users type their password and then approve a prompt in an authenticator app on the same phone. Which authentication factor does the app add?
+options:
+  - id: have
+    text: Something you have
+  - id: know
+    text: Something you know
+  - id: are
+    text: Something you are
+  - id: where
+    text: Somewhere you are
+correct: have
+explanation: |-
+  The password is **something you know**. The authenticator app proves you hold a specific, registered device, which makes it **something you have**. Two different factor types make this **multifactor authentication (MFA)**.
+
+  - **Something you are** means biometrics such as a fingerprint or face.
+  - **Somewhere you are** uses location.
+references:
+  - title: How multifactor authentication works
+    url: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-howitworks
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

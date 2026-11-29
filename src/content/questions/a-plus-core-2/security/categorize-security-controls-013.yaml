@@ -1,0 +1,45 @@
+id: ap2-sec-013
+exam: a-plus-core-2
+domain: security
+objective: Physical and logical security
+difficulty: easy
+type: categorize
+status: published
+set: 1
+tags:
+  - security-controls
+prompt: Sort each security control into physical or logical.
+categories:
+  - id: physical
+    text: Physical
+  - id: logical
+    text: Logical
+items:
+  - id: badge
+    text: Badge reader on the server-room door
+    category: physical
+  - id: bollards
+    text: Bollards in front of the entrance
+    category: physical
+  - id: cctv
+    text: Video surveillance cameras
+    category: physical
+  - id: mfa
+    text: Multifactor authentication
+    category: logical
+  - id: firewall
+    text: Software firewall rules
+    category: logical
+  - id: dlp
+    text: Data loss prevention policy
+    category: logical
+explanation: |-
+  - **Physical** controls protect places and hardware: badge readers, locks, bollards, fences, cameras, guards and access control vestibules.
+  - **Logical** (technical) controls protect systems and data: MFA, firewalls, permissions, encryption and DLP.
+
+  A good design layers both kinds ("defense in depth").
+references:
+  - title: Access control
+    url: https://en.wikipedia.org/wiki/Access_control
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

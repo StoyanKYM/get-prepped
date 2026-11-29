@@ -1,0 +1,44 @@
+id: ap1-vc-010
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: Virtual machines vs containers
+difficulty: medium
+type: categorize
+status: published
+set: 2
+tags:
+  - vm
+  - containers
+prompt: Does each statement describe a virtual machine or a container?
+categories:
+  - id: vm
+    text: Virtual machine
+  - id: container
+    text: Container
+items:
+  - id: guestos
+    text: Runs its own complete guest operating system
+    category: vm
+  - id: othersos
+    text: Can run a different OS from the host, such as Windows on a Linux server
+    category: vm
+  - id: hypervisor
+    text: Needs a hypervisor
+    category: vm
+  - id: kernel
+    text: Shares the host's OS kernel
+    category: container
+  - id: seconds
+    text: Packages just an app and its dependencies and starts in seconds
+    category: container
+  - id: light
+    text: Uses less storage and CPU per instance
+    category: container
+explanation: |-
+  - A **VM** emulates a whole computer, with its own guest OS on top of a **hypervisor**. That is why it can run a different OS from the host.
+  - A **container** shares the **host kernel** and packages only the app and its dependencies, so it is lighter and faster to start. The trade-off is that it must use the same kind of OS as the host (for example, Linux containers on a Linux kernel).
+references:
+  - title: Containers vs. virtual machines
+    url: https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/containers-vs-vm
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

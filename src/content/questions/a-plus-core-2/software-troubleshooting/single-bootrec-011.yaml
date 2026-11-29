@@ -1,0 +1,33 @@
+id: ap2-sw-011
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: "Troubleshooting Windows: boot problems"
+difficulty: hard
+type: single
+status: published
+set: 2
+tags:
+  - bootrec
+  - bcd
+prompt: After a second operating system was installed on a PC, the boot menu no longer lists the existing Windows installation, although its files are still on the disk. From the recovery Command Prompt, which command adds the missing installation back to the boot configuration?
+options:
+  - id: rebuildbcd
+    text: bootrec /rebuildbcd
+  - id: fixmbr
+    text: bootrec /fixmbr
+  - id: chkdsk
+    text: chkdsk /r
+  - id: sfc
+    text: sfc /scannow
+correct: rebuildbcd
+explanation: |-
+  **bootrec /rebuildbcd** scans the disks for Windows installations and adds them to the **Boot Configuration Data** (BCD).
+
+  - **/fixmbr** rewrites the MBR boot code on legacy BIOS systems and is not used on UEFI/GPT systems.
+  - **chkdsk** repairs file system errors.
+  - **sfc** repairs system files inside a Windows installation that already starts.
+references:
+  - title: Windows Recovery Environment (Windows RE)
+    url: https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-recovery-environment--windows-re--technical-reference
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,38 @@
+id: ap1-hw-022
+exam: a-plus-core-1
+domain: hardware
+objective: Printer drivers and page description languages
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - printer
+  - pcl
+  - postscript
+prompt: A design studio needs a printer driver that uses the page description language created by **Adobe**. Which one is it?
+options:
+  - id: ps
+    text: PostScript
+  - id: pcl
+    text: PCL
+  - id: escp
+    text: ESC/P
+  - id: xps
+    text: XPS
+correct: ps
+explanation: |-
+  A **page description language** tells the printer how to draw the page.
+
+  - **PostScript** comes from **Adobe** and is popular in graphics and publishing.
+  - **PCL** (Printer Command Language) comes from **HP** and is common in office printers.
+  - **ESC/P** comes from Epson, and **XPS** is a Microsoft document format.
+
+  Install the driver that matches the language the printer supports; the wrong one can produce garbled output.
+references:
+  - title: PostScript
+    url: https://en.wikipedia.org/wiki/PostScript
+  - title: Printer Command Language
+    url: https://en.wikipedia.org/wiki/Printer_Command_Language
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

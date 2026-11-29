@@ -1,0 +1,33 @@
+id: ap2-sec-004
+exam: a-plus-core-2
+domain: security
+objective: Physical security
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - physical-security
+  - access-control-vestibule
+prompt: A data centre wants to stop tailgating at its entrance. Visitors must pass through a small room with two doors, and the second door opens only after the first has closed and the person's badge is checked. What is this called?
+options:
+  - id: vestibule
+    text: An access control vestibule
+  - id: bollards
+    text: Bollards
+  - id: fence
+    text: A perimeter fence
+  - id: cctv
+    text: Video surveillance
+correct: vestibule
+explanation: |-
+  An **access control vestibule** (formerly called a mantrap) lets only one person through at a time, which blocks tailgating.
+
+  - **Bollards** are posts that stop vehicles from ramming a building.
+  - A **fence** protects the perimeter.
+  - **Cameras** record and deter, but they do not physically stop anyone.
+references:
+  - title: Mantrap (access control)
+    url: https://en.wikipedia.org/wiki/Mantrap_(access_control)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

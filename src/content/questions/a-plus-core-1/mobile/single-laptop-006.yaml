@@ -1,0 +1,34 @@
+id: ap1-mob-006
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile display components
+difficulty: hard
+type: single
+status: published
+set: 1
+tags:
+  - laptop
+  - backlight
+  - inverter
+prompt: An older laptop with a fluorescent (CCFL) backlit screen shows a picture that is **just visible when a torch is shone on it**, but otherwise looks black. Which part should be checked first?
+options:
+  - id: inverter
+    text: The inverter that powers the backlight
+  - id: digitizer
+    text: The digitizer
+  - id: ram
+    text: The memory module
+  - id: wifi
+    text: The Wi-Fi antenna cable
+correct: inverter
+explanation: |-
+  A faint picture you can see with a torch means the LCD is drawing the image, but **nothing is lighting it from behind**. On screens with a fluorescent (CCFL) backlight, the **inverter** converts the laptop's DC power into the AC the lamp needs, and a failed inverter (or lamp) leaves the screen dark.
+
+  Modern LED-backlit screens run on DC and have no inverter.
+
+  The digitizer only handles touch, the memory would stop the laptop from starting properly, and the Wi-Fi antenna has nothing to do with the picture.
+references:
+  - title: Cold-cathode fluorescent lamp
+    url: https://en.wikipedia.org/wiki/Cold-cathode_fluorescent_lamp
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

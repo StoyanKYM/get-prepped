@@ -1,0 +1,32 @@
+id: ap1-hw-016
+exam: a-plus-core-1
+domain: hardware
+objective: Power connectors
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - psu
+  - molex
+prompt: While upgrading an old desktop, a technician finds a large **4-pin** white power connector feeding an old optical drive. What is this connector called?
+options:
+  - id: molex
+    text: Molex
+  - id: sata
+    text: SATA power
+  - id: eps
+    text: 8-pin EPS
+  - id: pcie
+    text: 6-pin PCIe
+correct: molex
+explanation: |-
+  The 4-pin **Molex** connector powered older drives and fans, supplying 5 V and 12 V. Modern drives use the flat, 15-pin **SATA power** connector.
+
+  - The **EPS** connector (4 or 8 pins) feeds the CPU.
+  - **6/8-pin PCIe** connectors feed graphics cards.
+references:
+  - title: Molex connector
+    url: https://en.wikipedia.org/wiki/Molex_connector
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,36 @@
+id: az900-arch-match-003
+exam: az-900
+domain: architecture
+objective: Identify options for moving files and migrating to Azure
+difficulty: medium
+type: matching
+status: published
+tags: [migration, azcopy, storage-explorer, file-sync]
+prompt: Match each tool to what it does.
+left:
+  - { id: azcopy, text: "AzCopy" }
+  - { id: explorer, text: "Azure Storage Explorer" }
+  - { id: filesync, text: "Azure File Sync" }
+  - { id: migrate, text: "Azure Migrate" }
+right:
+  - { id: r-azcopy, text: "Command-line utility to copy blobs or files to, from or between storage accounts" }
+  - { id: r-explorer, text: "Standalone graphical app to upload, download and manage files and blobs" }
+  - { id: r-filesync, text: "Keeps a Windows file server bi-directionally synced with Azure Files" }
+  - { id: r-migrate, text: "Central hub to discover, assess and migrate on-premises servers to Azure" }
+pairs:
+  - [azcopy, r-azcopy]
+  - [explorer, r-explorer]
+  - [filesync, r-filesync]
+  - [migrate, r-migrate]
+explanation: |-
+  - **AzCopy**: a command-line tool for copying and synchronizing blobs or files.
+  - **Azure Storage Explorer**: a graphical app for Windows, macOS and Linux; it uses
+    AzCopy behind the scenes.
+  - **Azure File Sync**: install it on a Windows server and it stays synced with Azure
+    Files in both directions, like a small content delivery network.
+  - **Azure Migrate**: a hub with tools to discover, assess and migrate on-premises
+    infrastructure. For large **offline** data transfers, use Azure Data Box instead.
+references:
+  - { title: "Azure Migrate overview", url: "https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview" }
+  - { title: "Introduction to Azure File Sync", url: "https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-introduction" }
+  - { title: "Get started with AzCopy", url: "https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10" }

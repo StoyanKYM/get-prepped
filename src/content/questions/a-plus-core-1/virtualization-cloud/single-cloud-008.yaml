@@ -1,0 +1,33 @@
+id: ap1-vc-008
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: Cloud deployment models
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - cloud
+  - community-cloud
+prompt: Several regional hospitals with the same compliance rules share one cloud environment and split its costs. Which deployment model is this?
+options:
+  - id: community
+    text: Community cloud
+  - id: public
+    text: Public cloud
+  - id: private
+    text: Private cloud
+  - id: hybrid
+    text: Hybrid cloud
+correct: community
+explanation: |-
+  A **community cloud** is shared by several organizations with a **common need**, such as the same regulations, and they share its costs.
+
+  - **Public** cloud is open to any customer.
+  - **Private** cloud serves a single organization.
+  - **Hybrid** cloud combines on-premises or private resources with public cloud.
+references:
+  - title: "NIST SP 800-145: The NIST Definition of Cloud Computing"
+    url: https://csrc.nist.gov/pubs/sp/800/145/final
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

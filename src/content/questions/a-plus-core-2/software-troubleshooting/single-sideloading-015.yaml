@@ -1,0 +1,31 @@
+id: ap2-sw-015
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: Troubleshooting mobile security
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - sideloading
+  - apk
+prompt: An employee installed a "free" version of a paid Android app from a website as an APK file. Soon after, the phone shows ads everywhere and the battery drains fast. What was the risky action?
+options:
+  - id: sideload
+    text: Sideloading an app from outside the official app store
+  - id: wifi
+    text: Joining the office Wi-Fi
+  - id: update
+    text: Installing an OS update
+  - id: bluetooth
+    text: Pairing Bluetooth headphones
+correct: sideload
+explanation: |-
+  Installing apps from outside the official store is **sideloading**. Apps from bootleg stores and pirated APKs skip the store's checks and often carry malware. Remove the app, scan the phone (or reset it), and use MDM policies to block installs from unknown sources.
+
+  Ads everywhere and fast battery drain are classic signs of mobile malware.
+references:
+  - title: Sideloading
+    url: https://en.wikipedia.org/wiki/Sideloading
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

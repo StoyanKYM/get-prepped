@@ -1,0 +1,35 @@
+id: ap1-hw-011
+exam: a-plus-core-1
+domain: hardware
+objective: "Printer types: thermal"
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - printer
+  - thermal
+prompt: A delivery company prints shipping labels that need no ink, toner or ribbon. The labels turn dark where the print head heats them. Which printer type is this?
+options:
+  - id: thermal
+    text: Direct thermal printer
+  - id: laser
+    text: Laser printer
+  - id: inkjet
+    text: Inkjet printer
+  - id: impact
+    text: Impact (dot-matrix) printer
+correct: thermal
+explanation: |-
+  A **direct thermal** printer heats special **heat-sensitive paper**, which turns black where it is heated. It is common for receipts and labels.
+
+  - **Laser** printers use toner and a fuser.
+  - **Inkjet** printers spray liquid ink.
+  - **Impact** printers strike an inked ribbon against the paper.
+
+  The prints fade over time, especially in heat or sunlight.
+references:
+  - title: Thermal printing
+    url: https://en.wikipedia.org/wiki/Thermal_printing
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

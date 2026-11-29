@@ -1,0 +1,30 @@
+id: az900-arch-013
+exam: az-900
+domain: architecture
+objective: Describe the Zero Trust model
+difficulty: medium
+type: single
+status: published
+tags: [security, zero-trust]
+prompt: >-
+  Limiting each user to **just-in-time** and **just-enough** access is part of which
+  Zero Trust principle?
+options:
+  - { id: least, text: "Use least privilege access" }
+  - { id: verify, text: "Verify explicitly" }
+  - { id: breach, text: "Assume breach" }
+  - { id: perimeter, text: "Trust the corporate network" }
+correct: least
+explanation: |-
+  Zero Trust starts from "never trust, always check". It rests on three principles:
+
+  - **Verify explicitly**: every request is checked using everything known about it
+    (who, which device, where from, how risky), not just a password.
+  - **Use least privilege access**: people get only the access they need, only for as long
+    as they need it. That is what **just-in-time (JIT)** and **just-enough access (JEA)** mean.
+  - **Assume breach**: design as if an attacker is already inside: split access into small
+    segments, encrypt traffic and watch for unusual activity.
+
+  "Trust the corporate network" describes the older perimeter approach that Zero Trust replaces.
+references:
+  - { title: "What is Zero Trust?", url: "https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview" }

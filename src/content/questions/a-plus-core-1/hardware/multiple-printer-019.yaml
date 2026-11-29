@@ -1,0 +1,37 @@
+id: ap1-hw-019
+exam: a-plus-core-1
+domain: hardware
+objective: "Printer maintenance: laser"
+difficulty: medium
+type: multiple
+status: published
+set: 2
+tags:
+  - printer
+  - laser
+  - maintenance-kit
+prompt: A laser printer shows "Perform maintenance" after 200,000 pages. Which **two** items does a typical maintenance kit contain?
+options:
+  - id: fuser
+    text: A fuser assembly
+  - id: rollers
+    text: Pickup and feed rollers
+  - id: toner
+    text: A toner cartridge
+  - id: printhead
+    text: An inkjet print head
+  - id: ribbon
+    text: An ink ribbon
+correct:
+  - fuser
+  - rollers
+selectCount: 2
+explanation: |-
+  A laser **maintenance kit** replaces the parts that wear out with use: the **fuser** and the **rollers** (pickup, feed, and often the separation pad and transfer roller). Power the printer off and let the fuser cool before working on it. Afterwards, reset the page counter.
+
+  **Toner** is a consumable sold separately. Print heads belong to inkjets, and ribbons to impact printers.
+references:
+  - title: Laser printing
+    url: https://en.wikipedia.org/wiki/Laser_printing
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

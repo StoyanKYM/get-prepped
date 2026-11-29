@@ -1,0 +1,34 @@
+id: ap1-net-002
+exam: a-plus-core-1
+domain: networking
+objective: TCP vs UDP
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - tcp
+  - udp
+prompt: A video-call app prefers to skip a lost packet rather than wait for it to be sent again, because a short glitch is better than a frozen picture. Which transport protocol suits it?
+options:
+  - id: udp
+    text: UDP
+  - id: tcp
+    text: TCP
+  - id: icmp
+    text: ICMP
+  - id: arp
+    text: ARP
+correct: udp
+explanation: |-
+  **UDP** is connectionless: no handshake, no acknowledgements, no re-sending. It is fast and suits real-time traffic such as voice, video and games, where late data is useless anyway.
+
+  - **TCP** guarantees delivery and order (three-way handshake, acknowledgements, retransmission), which adds delay. It suits web pages, email and file transfers.
+  - **ICMP** carries diagnostics such as ping, and **ARP** maps IP addresses to MAC addresses; neither carries app data.
+references:
+  - title: "RFC 768: User Datagram Protocol"
+    url: https://www.rfc-editor.org/rfc/rfc768
+  - title: "RFC 9293: Transmission Control Protocol"
+    url: https://www.rfc-editor.org/rfc/rfc9293
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

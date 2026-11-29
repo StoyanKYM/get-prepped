@@ -1,0 +1,25 @@
+id: az900-gov-006
+exam: az-900
+domain: governance
+objective: Describe factors that can affect costs in Azure
+difficulty: medium
+type: single
+status: published
+tags: [cost, reservations]
+prompt: >-
+  A set of virtual machines will run all year, every year. How can the company lower their
+  cost compared with pay-as-you-go prices?
+options:
+  - { id: reserve, text: "Buy Azure Reservations with a 1-year or 3-year commitment" }
+  - { id: lock, text: "Apply a Delete lock to the virtual machines" }
+  - { id: tags, text: "Add cost-center tags to the virtual machines" }
+  - { id: region, text: "Move them to a management group" }
+correct: reserve
+explanation: |-
+  **Azure Reservations** give a discount (up to **72%** compared with pay-as-you-go) when
+  you commit in advance to a **1-year or 3-year** term. They suit workloads with steady,
+  predictable usage that you know you will keep running.
+
+  Locks, tags and management groups help with control and organization, not price.
+references:
+  - { title: "What are Azure Reservations?", url: "https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/save-compute-costs-reservations" }

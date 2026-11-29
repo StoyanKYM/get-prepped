@@ -1,0 +1,28 @@
+id: az900-con-007
+exam: az-900
+domain: concepts
+objective: Define cloud models
+difficulty: medium
+type: single
+status: published
+tags: [cloud-models]
+prompt: >-
+  An online retailer keeps its customer database in its private cloud. During
+  short seasonal peaks it adds extra capacity from a public cloud provider,
+  connected to its private environment. Which cloud model is the retailer using?
+options:
+  - { id: hybrid, text: "Hybrid cloud" }
+  - { id: multi, text: "Multi-cloud" }
+  - { id: private, text: "Private cloud" }
+  - { id: public, text: "Public cloud" }
+correct: hybrid
+explanation: >-
+  A **hybrid cloud** uses public and private clouds in an interconnected
+  environment. A typical use is letting a private cloud handle temporary surges
+  in demand by deploying public cloud resources.
+
+
+  It is not **multi-cloud**: multi-cloud means using two or more *public*
+  cloud providers.
+references:
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

@@ -1,0 +1,24 @@
+id: az900-con-015
+exam: az-900
+domain: concepts
+objective: Describe the benefits of reliability and predictability
+difficulty: medium
+type: single
+status: published
+tags: [reliability]
+prompt: >-
+  Which cloud benefit describes a system's ability to recover from failures and
+  continue to function, helped by deploying resources in several regions?
+options:
+  - { id: reliability, text: "Reliability" }
+  - { id: scalability, text: "Scalability" }
+  - { id: agility, text: "Agility" }
+  - { id: manageability, text: "Manageability" }
+correct: reliability
+explanation: >-
+  **Reliability** is the ability of a system to recover from failures and keep
+  working. Because the cloud has a decentralized design, you can deploy resources
+  in regions around the world, so even if one region has a catastrophic event,
+  the others keep running.
+references:
+  - { title: "Describe the benefits of using cloud services", url: "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/" }

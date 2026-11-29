@@ -1,0 +1,60 @@
+id: ap1-hw-008
+exam: a-plus-core-1
+domain: hardware
+objective: Video cables and connectors
+difficulty: medium
+type: matching
+status: published
+set: 1
+tags:
+  - video
+  - hdmi
+  - vga
+  - dvi
+  - thunderbolt
+prompt: Match each video connection with its description.
+left:
+  - id: vga
+    text: VGA
+  - id: dvi
+    text: DVI-D
+  - id: hdmi
+    text: HDMI
+  - id: tb
+    text: Thunderbolt 3/4
+right:
+  - id: analog
+    text: Analog video only, 15-pin D-sub connector
+  - id: digital-only
+    text: Digital video only, no audio, found on older monitors
+  - id: tv
+    text: Digital audio and video, the usual choice for TVs and consumer devices
+  - id: all
+    text: Data, video and power over a USB-C shaped connector
+pairs:
+  - - vga
+    - analog
+  - - dvi
+    - digital-only
+  - - hdmi
+    - tv
+  - - tb
+    - all
+explanation: |-
+  - **VGA**: the oldest of these; analog only, so a worn cable gives a blurry or tinted picture rather than none.
+  - **DVI-D**: digital video without audio (DVI-A is analog, DVI-I carries both).
+  - **HDMI**: carries video and sound in one cable.
+  - **Thunderbolt 3/4**: uses the USB-C connector shape and carries data, video and power. It is marked with a lightning-bolt icon.
+
+  Like HDMI, **DisplayPort** carries both audio and video; neither VGA nor DVI carries sound.
+references:
+  - title: VGA connector
+    url: https://en.wikipedia.org/wiki/VGA_connector
+  - title: Digital Visual Interface
+    url: https://en.wikipedia.org/wiki/Digital_Visual_Interface
+  - title: HDMI
+    url: https://en.wikipedia.org/wiki/HDMI
+  - title: Thunderbolt (interface)
+    url: https://en.wikipedia.org/wiki/Thunderbolt_(interface)
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

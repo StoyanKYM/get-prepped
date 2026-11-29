@@ -1,0 +1,32 @@
+id: ap1-ts-024
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting printers: paper feed"
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - printer
+  - paper-feed
+  - rollers
+prompt: A printer often fails to pick up paper from a full tray, and the rollers look shiny and smooth. What is the most likely cause?
+options:
+  - id: rollers
+    text: Worn pickup rollers
+  - id: fuser
+    text: A cold fuser
+  - id: drum
+    text: A scratched drum
+  - id: driver
+    text: A corrupted print driver
+correct: rollers
+explanation: |-
+  **Pickup rollers** grip the top sheet. Over time the rubber goes smooth and stops gripping, so paper does not feed (and with a worn separation pad, several sheets may feed at once). Clean or replace the rollers; they are part of a maintenance kit.
+
+  Fuser, drum and driver problems show up on the printed page, not during paper pickup.
+references:
+  - title: Laser printing
+    url: https://en.wikipedia.org/wiki/Laser_printing
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

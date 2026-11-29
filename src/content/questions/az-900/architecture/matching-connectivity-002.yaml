@@ -1,0 +1,42 @@
+id: az900-arch-match-002
+exam: az-900
+domain: architecture
+objective: Describe virtual networking
+difficulty: hard
+type: matching
+status: published
+tags: [networking, vpn, expressroute, peering]
+prompt: >-
+  Match each networking option to its description. One description on the right
+  does not match any option.
+left:
+  - { id: p2s, text: "Point-to-site VPN" }
+  - { id: s2s, text: "Site-to-site VPN" }
+  - { id: er, text: "ExpressRoute" }
+  - { id: peering, text: "Virtual network peering" }
+right:
+  - { id: r-p2s, text: "An encrypted connection from a single client computer to an Azure virtual network" }
+  - { id: r-s2s, text: "An encrypted tunnel over the internet between an on-premises VPN device and an Azure VPN gateway" }
+  - { id: r-er, text: "A private connection through a connectivity provider that does not travel over the public internet" }
+  - { id: r-peering, text: "Direct connectivity between two Azure virtual networks, even in different regions" }
+  - { id: r-dns, text: "Name resolution for domains hosted on Azure infrastructure" }
+pairs:
+  - [p2s, r-p2s]
+  - [s2s, r-s2s]
+  - [er, r-er]
+  - [peering, r-peering]
+explanation: |-
+  - **Point-to-site VPN**: a client computer outside the organization starts an encrypted
+    VPN connection to the Azure virtual network.
+  - **Site-to-site VPN**: links an on-premises VPN device or gateway to the Azure VPN
+    gateway; the connection is encrypted and runs over the internet.
+  - **ExpressRoute**: a dedicated private connection (an ExpressRoute circuit, set up with
+    a connectivity provider) that doesn't go over the internet, for more bandwidth and security.
+  - **Virtual network peering**: lets resources in two VNets communicate as if they were
+    in the same network, also across regions (global peering).
+
+  The extra description, name resolution, is **Azure DNS**.
+references:
+  - { title: "What is VPN Gateway?", url: "https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways" }
+  - { title: "What is Azure ExpressRoute?", url: "https://learn.microsoft.com/en-us/azure/expressroute/expressroute-introduction" }
+  - { title: "Virtual network peering", url: "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-peering-overview" }

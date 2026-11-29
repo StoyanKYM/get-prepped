@@ -1,0 +1,32 @@
+id: ap1-ts-003
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting motherboards: date and time"
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - cmos
+  - rtc
+  - battery
+prompt: An office PC shows the wrong date and time every morning after being unplugged overnight, and certificate warnings appear in the browser until it syncs. What is the most likely fix?
+options:
+  - id: battery
+    text: Replace the coin-cell (CR2032) battery on the motherboard
+  - id: psu
+    text: Replace the power supply
+  - id: ram
+    text: Reseat the memory
+  - id: secureboot
+    text: Turn off Secure Boot
+correct: battery
+explanation: |-
+  The **real-time clock** keeps time while the PC is off, powered by a small **CR2032** coin cell on the motherboard. When the battery runs flat, the clock resets every time power is removed. A wrong clock also makes certificates look invalid, hence the browser warnings.
+
+  Modern firmware keeps its settings in non-volatile memory, but the clock still needs that battery.
+references:
+  - title: Nonvolatile BIOS memory
+    url: https://en.wikipedia.org/wiki/Nonvolatile_BIOS_memory
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

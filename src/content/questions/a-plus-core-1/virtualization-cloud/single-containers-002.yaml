@@ -1,0 +1,31 @@
+id: ap1-vc-002
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: Containers
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - containers
+  - kernel
+prompt: Why do containers usually start faster and use less disk space than virtual machines?
+options:
+  - id: kernel
+    text: Containers share the host's operating system kernel instead of each running a full guest OS
+  - id: hardware
+    text: Each container gets its own dedicated physical CPU
+  - id: type1
+    text: Containers can only run on Type 1 hypervisors
+  - id: nonet
+    text: Containers have no network access
+correct: kernel
+explanation: |-
+  Each VM carries a **complete guest operating system**, which takes storage, memory and boot time. **Containers** package only the app and its dependencies and **share the host OS kernel**, while each gets its own isolated user space. That makes them small and quick to start.
+
+  Containers do not need dedicated CPUs or a hypervisor, and they can use virtual networks. By default they do not know about each other.
+references:
+  - title: Containers vs. virtual machines
+    url: https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/containers-vs-vm
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,31 @@
+id: ap2-ops-016
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Backup types
+difficulty: hard
+type: single
+status: published
+set: 2
+tags:
+  - backup
+  - synthetic
+prompt: To avoid sending a huge full backup over the network every week, the backup server **combines** the last full backup with the week's incrementals to build a new full backup on its own. What is this called?
+options:
+  - id: synthetic
+    text: A synthetic full backup
+  - id: differential
+    text: A differential backup
+  - id: mirror
+    text: A mirror
+  - id: snapshot
+    text: A system restore point
+correct: synthetic
+explanation: |-
+  A **synthetic full** is assembled **on the backup server** from an earlier full backup and the incrementals that followed. The client only ever sends small changes, yet restores still come from a single complete backup.
+
+  A **differential** is made from the client itself and holds all changes since the last full backup.
+references:
+  - title: Incremental backup (includes synthetic full backups)
+    url: https://en.wikipedia.org/wiki/Incremental_backup
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

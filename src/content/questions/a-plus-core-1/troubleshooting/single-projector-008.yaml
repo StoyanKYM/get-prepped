@@ -1,0 +1,33 @@
+id: ap1-ts-008
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting projectors
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - projector
+  - overheating
+prompt: A meeting-room projector switches itself off after about 20 minutes, every time. The image is bright until then. What is the most likely cause?
+options:
+  - id: heat
+    text: Overheating from a clogged air filter or a failing fan
+  - id: bulb
+    text: The lamp has reached the end of its life
+  - id: cable
+    text: A loose HDMI cable
+  - id: resolution
+    text: The laptop's resolution is too high
+correct: heat
+explanation: |-
+  A projector that shuts down after running for a while is usually protecting itself from **heat**. Clean the filter and vents, and check that the fan works.
+
+  An old **lamp** makes the image **dim**, and a dead one gives no image. A loose cable makes the signal drop out rather than turning the projector off.
+
+  Let the projector cool for 15–30 minutes before touching the lamp.
+references:
+  - title: Video projector
+    url: https://en.wikipedia.org/wiki/Video_projector
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

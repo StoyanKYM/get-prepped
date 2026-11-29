@@ -1,0 +1,49 @@
+id: ap1-ts-026
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting printers: laser components"
+difficulty: hard
+type: categorize
+status: published
+set: 2
+tags:
+  - printer
+  - laser
+  - fuser
+  - drum
+prompt: Sort each laser printer symptom under the part that most likely causes it.
+categories:
+  - id: fuser
+    text: Fuser
+  - id: drum
+    text: Imaging drum
+  - id: rollers
+    text: Pickup rollers / separation pad
+items:
+  - id: smear
+    text: Toner smears or rubs off when touched
+    category: fuser
+  - id: wrinkle
+    text: Pages come out wrinkled and toner is not fused at all
+    category: fuser
+  - id: repeat
+    text: The same mark repeats at regular intervals down the page
+    category: drum
+  - id: ghost
+    text: A faint copy of earlier content appears lower on the page
+    category: drum
+  - id: nofeed
+    text: Paper is not picked up from a full tray
+    category: rollers
+  - id: multi
+    text: Several sheets are pulled in at once
+    category: rollers
+explanation: |-
+  - **Fuser**: it applies heat and pressure, so faults show up as toner that does not stick, or as pages that are creased or not fused.
+  - **Drum**: a scratch or spot on it prints again on every turn, at regular intervals, and poor cleaning leaves ghost images.
+  - **Pickup rollers and the separation pad**: worn parts fail to pick up paper or pull in several sheets at once.
+references:
+  - title: Laser printing
+    url: https://en.wikipedia.org/wiki/Laser_printing
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

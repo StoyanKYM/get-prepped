@@ -1,0 +1,33 @@
+id: ap2-os-026
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows networking commands
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - tracert
+  - routing
+prompt: A branch office can reach local servers but not a cloud app. The technician wants to see **at which router along the way** the packets stop. Which command shows this?
+options:
+  - id: tracert
+    text: tracert
+  - id: ipconfig
+    text: ipconfig
+  - id: nslookup
+    text: nslookup
+  - id: netstat
+    text: netstat
+correct: tracert
+explanation: |-
+  **tracert** (traceroute on Linux and macOS) lists every **hop** between you and the target, with response times, so you can see where the path breaks or slows. **pathping** combines this with packet-loss statistics.
+
+  - **ipconfig** shows the local IP settings.
+  - **nslookup** tests DNS.
+  - **netstat** shows the local connections.
+references:
+  - title: tracert
+    url: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tracert
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

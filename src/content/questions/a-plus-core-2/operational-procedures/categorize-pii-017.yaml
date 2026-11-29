@@ -1,0 +1,52 @@
+id: ap2-ops-017
+exam: a-plus-core-2
+domain: operational-procedures
+objective: Regulated data
+difficulty: medium
+type: categorize
+status: published
+set: 2
+tags:
+  - pii
+  - phi
+  - pci
+prompt: Sort each piece of data into the right category.
+categories:
+  - id: phi
+    text: Health information (PHI)
+  - id: card
+    text: Payment card data
+  - id: pii
+    text: Other personal data (PII)
+items:
+  - id: lab
+    text: A patient's blood test results
+    category: phi
+  - id: rx
+    text: A prescription linked to a named patient
+    category: phi
+  - id: pan
+    text: A 16-digit card number with expiry date
+    category: card
+  - id: cvv
+    text: The 3-digit security code on the back of a card
+    category: card
+  - id: passport
+    text: A passport number
+    category: pii
+  - id: address
+    text: Full name and home address
+    category: pii
+explanation: |-
+  - **PHI** is health data linked to a person, protected by HIPAA in the US. A privacy filter on reception screens helps keep it private.
+  - **Payment card data** falls under **PCI DSS**, and the security code must never be stored after authorization.
+  - **PII** is any data that identifies a person. It must be protected at rest and in transit, and under GDPR for EU residents.
+
+  PHI and card data are special kinds of personal data with extra rules.
+references:
+  - title: HIPAA Privacy Rule (HHS)
+    url: https://www.hhs.gov/hipaa/for-professionals/privacy/index.html
+  - title: Personal data
+    url: https://en.wikipedia.org/wiki/Personal_data
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

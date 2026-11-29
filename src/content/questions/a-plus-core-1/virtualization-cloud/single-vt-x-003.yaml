@@ -1,0 +1,32 @@
+id: ap1-vc-003
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: Virtualization resource requirements
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - vt-x
+  - amd-v
+  - firmware
+prompt: Virtual machines run very slowly on a new Intel desktop, and the hypervisor warns that hardware virtualization is unavailable. What should be checked first?
+options:
+  - id: vtx
+    text: That Intel VT-x is enabled in the UEFI/BIOS setup
+  - id: secureboot
+    text: That Secure Boot is turned off
+  - id: ecc
+    text: That the RAM is ECC
+  - id: raid
+    text: That the drives are in RAID 1
+correct: vtx
+explanation: |-
+  Hardware-assisted virtualization (**Intel VT-x**, **AMD-V** on AMD CPUs) is often **turned off in firmware** by default. Without it, VMs are very slow or will not start at all.
+
+  More cores, enough RAM for the host plus every guest, and fast storage also help, but the warning points straight at the firmware setting.
+references:
+  - title: x86 virtualization
+    url: https://en.wikipedia.org/wiki/X86_virtualization
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

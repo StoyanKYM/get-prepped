@@ -1,0 +1,34 @@
+id: ap2-sec-006
+exam: a-plus-core-2
+domain: security
+objective: Windows encryption
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - efs
+  - bitlocker
+  - encryption
+prompt: On a shared Windows Pro PC, one user wants a single folder of personal files encrypted so that **other users of the same PC** cannot open them, without encrypting the whole drive. Which feature fits?
+options:
+  - id: efs
+    text: Encrypting File System (EFS)
+  - id: bitlocker
+    text: BitLocker
+  - id: bitlockertogo
+    text: BitLocker To Go
+  - id: filevault
+    text: FileVault
+correct: efs
+explanation: |-
+  **EFS** encrypts individual files and folders on NTFS, tied to the **user's account**. Other users on the same PC cannot open them. Back up the EFS certificate, or the files may be lost.
+
+  - **BitLocker** encrypts the **whole volume**, which protects the drive if it is stolen, but anyone who can sign in to the PC can read the files.
+  - **BitLocker To Go** is for removable drives.
+  - **FileVault** is the macOS equivalent.
+references:
+  - title: File encryption (EFS)
+    url: https://learn.microsoft.com/en-us/windows/win32/fileio/file-encryption
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

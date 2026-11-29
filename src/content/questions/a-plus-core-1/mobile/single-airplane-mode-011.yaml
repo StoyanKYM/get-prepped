@@ -1,0 +1,30 @@
+id: ap1-mob-011
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile device network connectivity
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - airplane-mode
+prompt: A passenger turns on airplane mode at the start of a flight. Which statement describes what happens on a typical modern phone?
+options:
+  - id: radios
+    text: The cellular radio turns off; Wi-Fi and Bluetooth can be switched back on while airplane mode stays on
+  - id: cell-only
+    text: Only Wi-Fi turns off; cellular calls keep working
+  - id: gps
+    text: Only GPS turns off; everything else keeps working
+  - id: all-locked
+    text: Every radio turns off and none can be turned on until the phone restarts
+correct: radios
+explanation: |-
+  **Airplane mode** always turns off the **cellular** radio, so there are no calls or mobile data until it is switched off again. Most phones also turn Wi-Fi and Bluetooth off, but you can turn them back **on** while staying in airplane mode (for in-flight Wi-Fi or wireless headphones). Many phones even remember that choice for the next flight.
+
+  Nothing requires a restart, and GPS is not the only radio affected.
+references:
+  - title: Airplane mode
+    url: https://en.wikipedia.org/wiki/Airplane_mode
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

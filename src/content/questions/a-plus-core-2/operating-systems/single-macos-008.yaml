@@ -1,0 +1,34 @@
+id: ap2-os-008
+exam: a-plus-core-2
+domain: operating-systems
+objective: macOS features
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - macos
+  - time-machine
+  - backup
+prompt: A designer wants their MacBook backed up automatically every hour to an external drive, so older versions of files can be restored. Which built-in macOS feature does this?
+options:
+  - id: tm
+    text: Time Machine
+  - id: spotlight
+    text: Spotlight
+  - id: mission
+    text: Mission Control
+  - id: keychain
+    text: Keychain
+correct: tm
+explanation: |-
+  **Time Machine** makes automatic, incremental backups (hourly, then daily and weekly as they age) to an external or network drive, and lets you restore single files or the whole Mac.
+
+  - **Spotlight** is search.
+  - **Mission Control** shows open windows and desktops.
+  - **Keychain** stores passwords and certificates.
+references:
+  - title: Back up your Mac with Time Machine
+    url: https://support.apple.com/en-us/104984
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

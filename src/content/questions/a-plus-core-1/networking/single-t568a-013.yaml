@@ -1,0 +1,34 @@
+id: ap1-net-013
+exam: a-plus-core-1
+domain: networking
+objective: Twisted pair wiring standards
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - t568a
+  - t568b
+  - crossover
+prompt: A cable is wired to **T568A** on one end and **T568B** on the other. What kind of cable is it?
+options:
+  - id: crossover
+    text: A crossover cable
+  - id: straight
+    text: A straight-through cable
+  - id: rollover
+    text: A rollover (console) cable
+  - id: coax
+    text: A coaxial cable
+correct: crossover
+explanation: |-
+  Swapping the orange and green pairs between the two standards crosses the transmit and receive wires, which makes a **crossover** cable. It was used to connect two devices of the same kind directly (PC to PC, switch to switch).
+
+  A **straight-through** cable uses the same standard on both ends (usually T568B) and connects different devices, such as a PC to a switch. Most modern ports support **Auto-MDIX** and adapt to either cable.
+references:
+  - title: ANSI/TIA-568
+    url: https://en.wikipedia.org/wiki/ANSI/TIA-568
+  - title: Ethernet crossover cable
+    url: https://en.wikipedia.org/wiki/Ethernet_crossover_cable
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

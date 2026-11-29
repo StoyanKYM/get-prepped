@@ -1,0 +1,38 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# raw study notes — private, never published
+# (contain third-party practice-test scenarios; facts only are used for questions)
+notes/
+
+# PWA dev service worker output
+dev-dist/
+
+# test output
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# logs & env
+*.log
+npm-debug.log*
+.env
+.env.*
+*.tsbuildinfo
+
+# local AI assistant settings
+.claude/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/

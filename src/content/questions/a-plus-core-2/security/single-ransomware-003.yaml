@@ -1,0 +1,33 @@
+id: ap2-sec-003
+exam: a-plus-core-2
+domain: security
+objective: Malware types
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - ransomware
+  - malware
+prompt: Overnight, every document on a shared drive got a strange new extension and cannot be opened. A text file in each folder demands payment in cryptocurrency for a decryption key. What is this?
+options:
+  - id: ransomware
+    text: Ransomware
+  - id: spyware
+    text: Spyware
+  - id: adware
+    text: Adware
+  - id: keylogger
+    text: A keylogger
+correct: ransomware
+explanation: |-
+  **Ransomware** encrypts files and demands payment. The real protection is **offline or immutable backups** that the malware cannot reach, plus patching and user training. Paying gives no guarantee you will get the files back.
+
+  - **Spyware** secretly watches what the user does.
+  - **Adware** shows unwanted ads.
+  - A **keylogger** records keystrokes.
+references:
+  - title: Ransomware
+    url: https://en.wikipedia.org/wiki/Ransomware
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

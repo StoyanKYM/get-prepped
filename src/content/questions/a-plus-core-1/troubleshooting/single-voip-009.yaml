@@ -1,0 +1,36 @@
+id: ap1-ts-009
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting networks: VoIP quality"
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - voip
+  - jitter
+  - qos
+prompt: Office VoIP calls break up whenever large file uploads run. Ping shows that the delay between packets keeps changing a lot. What should the network admin configure?
+options:
+  - id: qos
+    text: Quality of service (QoS) to prioritize voice traffic
+  - id: dhcp
+    text: A shorter DHCP lease
+  - id: dns
+    text: A different DNS server
+  - id: vlan-off
+    text: Remove all VLANs
+correct: qos
+explanation: |-
+  A delay that keeps changing is **jitter**, and together with high **latency** it is what spoils VoIP. Keep latency under about 50–100 ms for good calls.
+
+  **QoS** gives voice packets priority over bulk traffic such as uploads, like an emergency lane on a busy road.
+
+  DHCP leases and DNS servers do not affect call quality. VLANs are often used **with** QoS to keep voice traffic separate.
+references:
+  - title: Quality of service
+    url: https://en.wikipedia.org/wiki/Quality_of_service
+  - title: Jitter
+    url: https://en.wikipedia.org/wiki/Jitter
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

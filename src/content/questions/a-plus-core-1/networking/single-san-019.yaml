@@ -1,0 +1,33 @@
+id: ap1-net-019
+exam: a-plus-core-1
+domain: networking
+objective: Network types
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - san
+  - storage
+prompt: A data centre wants its servers to use disks from a shared storage array **as if the disks were installed inside each server**. Which network type is built for this?
+options:
+  - id: san
+    text: SAN
+  - id: man
+    text: MAN
+  - id: pan
+    text: PAN
+  - id: wlan
+    text: WLAN
+correct: san
+explanation: |-
+  A **storage area network (SAN)** gives servers fast, block-level access to a shared storage array; to the server the storage looks and acts like a local disk.
+
+  - **MAN**: a network across a city, larger than a LAN and smaller than a WAN.
+  - **PAN**: a few metres around one person, such as Bluetooth devices.
+  - **WLAN**: a wireless local area network.
+references:
+  - title: Storage area network
+    url: https://en.wikipedia.org/wiki/Storage_area_network
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

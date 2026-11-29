@@ -1,0 +1,24 @@
+id: az900-gov-013
+exam: az-900
+domain: governance
+objective: Describe Azure Monitor, including Log Analytics, alerts and Application Insights
+difficulty: easy
+type: single
+status: published
+tags: [monitoring, alerts]
+prompt: >-
+  You want to be notified when the **CPU usage** of a virtual machine stays above **80%**.
+  What should you configure?
+options:
+  - { id: alert, text: "An Azure Monitor metric alert" }
+  - { id: budget, text: "A Cost Management budget" }
+  - { id: policy, text: "An Azure Policy assignment" }
+  - { id: trust, text: "The Service Trust Portal" }
+correct: alert
+explanation: |-
+  **Azure Monitor alerts** notify you when a condition you define is met. Alerts can be
+  based on **metrics** (numeric values such as CPU percentage, near real time) or on
+  **logs**. Action groups decide who is notified and how, and can be reused across Azure
+  Monitor, Service Health and Azure Advisor.
+references:
+  - { title: "Overview of Azure Monitor alerts", url: "https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview" }

@@ -1,0 +1,31 @@
+id: ap2-sw-020
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: "Troubleshooting Windows: services"
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - services
+  - startup
+prompt: After a restart, the print spooler is not running and users cannot print. Event Viewer shows the service failed to start. What should be tried first?
+options:
+  - id: start
+    text: Open services.msc, start the service manually and check its startup type and dependencies
+  - id: reinstall
+    text: Reinstall Windows
+  - id: printer
+    text: Buy a new printer
+  - id: bios
+    text: Update the BIOS
+correct: start
+explanation: |-
+  In the **Services** console, start the service, set its startup type (for example, Automatic), and check the **Dependencies** tab, because a required service may have failed first. Event Viewer often names the cause.
+
+  If core Windows services keep failing, run **sfc /scannow** to check for damaged system files.
+references:
+  - title: sc.exe query / Windows services
+    url: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sc-query
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

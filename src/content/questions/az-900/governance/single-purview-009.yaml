@@ -1,0 +1,27 @@
+id: az900-gov-009
+exam: az-900
+domain: governance
+objective: Describe the purpose of Microsoft Purview in Azure
+difficulty: medium
+type: single
+status: published
+tags: [purview, compliance]
+prompt: >-
+  Which family of solutions helps an organization **govern its data** and manage **risk
+  and compliance** across on-premises, multicloud and SaaS data?
+options:
+  - { id: purview, text: "Microsoft Purview" }
+  - { id: defender, text: "Microsoft Defender for Cloud" }
+  - { id: advisor, text: "Azure Advisor" }
+  - { id: arc, text: "Azure Arc" }
+correct: purview
+explanation: |-
+  **Microsoft Purview** is a family of **data governance, risk and compliance** solutions.
+  It has two main areas: **risk and compliance** (protecting sensitive data, managing
+  compliance) and **unified data governance** (discovering, classifying and mapping data
+  wherever it lives).
+
+  Defender for Cloud focuses on security posture and threat protection, Advisor on
+  recommendations, and Arc on managing resources outside Azure.
+references:
+  - { title: "Describe features and tools in Azure for governance and compliance", url: "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-azure-for-governance-compliance/" }

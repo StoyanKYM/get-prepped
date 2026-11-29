@@ -1,0 +1,49 @@
+id: ap1-hw-015
+exam: a-plus-core-1
+domain: hardware
+objective: Cables and connectors
+difficulty: medium
+type: categorize
+status: published
+set: 2
+tags:
+  - cables
+  - sata
+  - displayport
+prompt: Sort each interface by what it is used for.
+categories:
+  - id: storage
+    text: Storage
+  - id: video
+    text: Video
+items:
+  - id: sata
+    text: SATA
+    category: storage
+  - id: esata
+    text: eSATA
+    category: storage
+  - id: sas
+    text: SAS
+    category: storage
+  - id: hdmi
+    text: HDMI
+    category: video
+  - id: dp
+    text: DisplayPort
+    category: video
+  - id: vga
+    text: VGA
+    category: video
+explanation: |-
+  - **Storage**: SATA connects internal drives (separate data and power cables, L-shaped connectors). eSATA is the external version, with a different, sturdier connector. SAS (serial attached SCSI) is a faster interface used for server drives.
+  - **Video**: HDMI and DisplayPort carry digital audio and video. VGA carries analog video only.
+references:
+  - title: SATA
+    url: https://en.wikipedia.org/wiki/SATA
+  - title: Serial Attached SCSI
+    url: https://en.wikipedia.org/wiki/Serial_Attached_SCSI
+  - title: DisplayPort
+    url: https://en.wikipedia.org/wiki/DisplayPort
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

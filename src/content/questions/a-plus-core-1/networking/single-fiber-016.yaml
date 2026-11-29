@@ -1,0 +1,33 @@
+id: ap1-net-016
+exam: a-plus-core-1
+domain: networking
+objective: Fibre connectors
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - fiber
+  - lc
+prompt: A technician needs a **small** fibre connector with a push-and-latch design to fit many ports into a switch's transceiver modules. Which connector is it?
+options:
+  - id: lc
+    text: LC
+  - id: st
+    text: ST
+  - id: f
+    text: F-type
+  - id: rj11
+    text: RJ11
+correct: lc
+explanation: |-
+  **LC** (Lucent connector) is a small fibre connector that latches into place. Its small size lets switches fit many fibre ports into little space.
+
+  - **ST** (straight tip) is an older, larger fibre connector with a bayonet twist-lock.
+  - **F-type** is a threaded connector for **coaxial** cable (cable TV, cable modems).
+  - **RJ11** is a copper connector for phone lines and DSL.
+references:
+  - title: Optical fiber connector
+    url: https://en.wikipedia.org/wiki/Optical_fiber_connector
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

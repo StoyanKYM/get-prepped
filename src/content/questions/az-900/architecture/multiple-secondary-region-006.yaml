@@ -1,0 +1,25 @@
+id: az900-arch-006
+exam: az-900
+domain: architecture
+objective: Describe Azure Storage redundancy options
+difficulty: medium
+type: multiple
+status: published
+selectCount: 2
+tags: [storage, redundancy]
+prompt: Which **two** redundancy options copy your data to a **secondary region**?
+options:
+  - { id: grs, text: "Geo-redundant storage (GRS)" }
+  - { id: gzrs, text: "Geo-zone-redundant storage (GZRS)" }
+  - { id: lrs, text: "Locally redundant storage (LRS)" }
+  - { id: zrs, text: "Zone-redundant storage (ZRS)" }
+correct: [grs, gzrs]
+explanation: |-
+  - **GRS** is like running LRS in two regions: three copies in one location in the
+    primary region, copied asynchronously to one location in the secondary region.
+  - **GZRS** is like ZRS in the primary region plus LRS in the secondary region.
+
+  The secondary region is the primary region's **pair** and can't be changed.
+  **LRS** and **ZRS** protect data only inside the primary region.
+references:
+  - { title: "Azure Storage redundancy", url: "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy" }

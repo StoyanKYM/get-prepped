@@ -1,0 +1,33 @@
+id: ap2-os-019
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows networking commands
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - nslookup
+  - dns
+prompt: Users can reach a web server by its IP address but not by its name. Which command checks what IP address DNS returns for the name?
+options:
+  - id: nslookup
+    text: nslookup
+  - id: tracert
+    text: tracert
+  - id: netstat
+    text: netstat
+  - id: hostname
+    text: hostname
+correct: nslookup
+explanation: |-
+  **nslookup** queries DNS directly and shows which server answered and what address it returned. On Linux and macOS, `dig` does the same job.
+
+  - **tracert** shows the route to a host.
+  - **netstat** lists connections and listening ports.
+  - **hostname** prints the local computer's name.
+references:
+  - title: nslookup
+    url: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,35 @@
+id: ap1-hw-001
+exam: a-plus-core-1
+domain: hardware
+objective: RAID levels
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - raid
+  - raid5
+prompt: A small file server has **three** identical drives. The owner wants striping for speed and to keep all data if **any one** drive fails, while losing as little capacity as possible. Which RAID level fits?
+options:
+  - id: r5
+    text: RAID 5
+  - id: r0
+    text: RAID 0
+  - id: r1
+    text: RAID 1
+  - id: r10
+    text: RAID 10
+correct: r5
+explanation: |-
+  **RAID 5** stripes data with **parity** across at least **three** drives. It survives one drive failure and gives up only one drive's worth of capacity for parity.
+
+  - **RAID 0** stripes with no redundancy: one failed drive loses everything.
+  - **RAID 1** mirrors two drives; half the capacity goes to the copy.
+  - **RAID 10** needs at least **four** drives.
+
+  RAID is not a backup: deleted or encrypted files are deleted or encrypted on every drive.
+references:
+  - title: Standard RAID levels
+    url: https://en.wikipedia.org/wiki/Standard_RAID_levels
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

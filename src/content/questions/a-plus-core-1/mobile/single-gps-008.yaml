@@ -1,0 +1,31 @@
+id: ap1-mob-008
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile device location services
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - gps
+  - location
+prompt: A hiking app needs the phone's latitude, longitude **and altitude** from GPS alone. Signals from at least how many satellites are needed?
+options:
+  - id: four
+    text: "4"
+  - id: one
+    text: "1"
+  - id: two
+    text: "2"
+  - id: three
+    text: "3"
+correct: four
+explanation: |-
+  GPS works out position from the time signals take to arrive from satellites. Three satellites give a fix on the ground; a **fourth** is needed to correct the receiver's clock error and get a reliable 3-D position, including **altitude**.
+
+  Phones also speed this up with Wi-Fi and cell-tower data, but the question asks about GPS alone.
+references:
+  - title: Global Positioning System
+    url: https://en.wikipedia.org/wiki/Global_Positioning_System
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

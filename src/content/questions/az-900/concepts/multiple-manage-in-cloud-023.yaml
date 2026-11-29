@@ -1,0 +1,25 @@
+id: az900-con-023
+exam: az-900
+domain: concepts
+objective: Describe the benefits of security, governance and manageability
+difficulty: easy
+type: multiple
+status: published
+selectCount: 3
+tags: [manageability]
+prompt: Which **three** are ways to manage your cloud environment and resources?
+options:
+  - { id: portal, text: "A web portal" }
+  - { id: cli, text: "A command-line interface" }
+  - { id: ps, text: "PowerShell" }
+  - { id: rack, text: "Physical access to the provider's server racks" }
+correct: [portal, cli, ps]
+explanation: >-
+  You can manage cloud resources through a **web portal**, a **command-line
+  interface**, **APIs** and **PowerShell**.
+
+
+  Customers never get physical access to the provider's datacenter hardware:
+  physical security is always the provider's responsibility.
+references:
+  - { title: "Describe the benefits of using cloud services", url: "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/" }

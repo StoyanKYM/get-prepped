@@ -1,0 +1,31 @@
+id: ap1-ts-005
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting network connectivity
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - apipa
+  - dhcp
+prompt: A laptop has a link light and shows "limited connectivity". Its IP address is **169.254.37.12**. What does this tell you?
+options:
+  - id: dhcp
+    text: The laptop did not get an address from a DHCP server
+  - id: dns
+    text: DNS is not resolving names
+  - id: static
+    text: Someone set a static public IP
+  - id: ipv6
+    text: The laptop is using IPv6 only
+correct: dhcp
+explanation: |-
+  An address starting with **169.254** is **APIPA**: the OS assigns it to itself when no DHCP server answers. The cable works (there is a link light), but without a proper lease the laptop cannot reach other networks.
+
+  Next, find out whether only this client is affected or everyone is (check the DHCP server, the scope and the switch port). Then try `ipconfig /renew`.
+references:
+  - title: "RFC 3927: Link-local IPv4 addresses (APIPA)"
+    url: https://www.rfc-editor.org/rfc/rfc3927
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

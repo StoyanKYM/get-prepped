@@ -1,0 +1,24 @@
+id: az900-con-001
+exam: az-900
+domain: concepts
+objective: Describe the consumption-based model
+difficulty: easy
+type: single
+status: published
+tags: [pricing, consumption]
+prompt: >-
+  A startup runs a test environment for six hours and then deletes it. Under the
+  usual cloud pricing model, what does the startup pay for?
+options:
+  - { id: a, text: "Only the resources it used, for the time it used them" }
+  - { id: b, text: "A full month of capacity, because cloud resources are billed monthly" }
+  - { id: c, text: "The hardware the provider bought to run the environment" }
+  - { id: d, text: "A fixed yearly licence, regardless of usage" }
+correct: a
+explanation: >-
+  Cloud computing uses a **consumption-based (pay-as-you-go)** model: you pay
+  only for the resources you use, for as long as you use them. When you delete
+  the resources, the charges stop. You never pay for the provider's hardware
+  directly; that cost is built into the service price.
+references:
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

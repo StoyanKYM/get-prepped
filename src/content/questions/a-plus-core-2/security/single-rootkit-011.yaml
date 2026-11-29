@@ -1,0 +1,31 @@
+id: ap2-sec-011
+exam: a-plus-core-2
+domain: security
+objective: Malware types
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - rootkit
+  - malware
+prompt: Antivirus scans come back clean, but the PC keeps contacting an unknown server, and the malicious process does not show up in Task Manager. The malware appears to have hidden itself deep inside the operating system. What is this, and what is the most reliable fix?
+options:
+  - id: rootkit
+    text: A rootkit; back up data, wipe the drive and reinstall the OS
+  - id: adware
+    text: Adware; reset the browser
+  - id: worm
+    text: A worm; restart the PC
+  - id: phishing
+    text: Phishing; change the email password
+correct: rootkit
+explanation: |-
+  A **rootkit** gets high-level (kernel or boot) access and hides its own files and processes from the OS and from security tools. Because you cannot trust anything the infected system reports, the reliable fix is to **wipe it and reinstall**. A scan from a bootable environment can sometimes find it.
+
+  Restarting or resetting the browser does not touch malware hidden that deep.
+references:
+  - title: Rootkit
+    url: https://en.wikipedia.org/wiki/Rootkit
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

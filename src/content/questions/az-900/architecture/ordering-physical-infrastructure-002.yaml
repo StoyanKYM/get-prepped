@@ -1,0 +1,25 @@
+id: az900-arch-ord-002
+exam: az-900
+domain: architecture
+objective: Describe Azure regions, availability zones and datacenters
+difficulty: medium
+type: ordering
+status: published
+tags: [regions, availability-zones, datacenters, geographies]
+prompt: Order these parts of the Azure physical infrastructure from the **smallest** to the **largest**.
+steps: # file order = correct order
+  - { id: dc, text: "Datacenter" }
+  - { id: az, text: "Availability zone" }
+  - { id: region, text: "Region" }
+  - { id: geo, text: "Geography" }
+explanation: |-
+  - A **datacenter** is a facility with racks of servers and dedicated power, cooling
+    and networking.
+  - An **availability zone** is made up of one or more datacenters with independent
+    power, cooling and networking, inside a region.
+  - A **region** is a geographical area that contains at least one, and often several,
+    datacenters connected by a low-latency network.
+  - A **geography** groups regions together for data residency and compliance purposes.
+references:
+  - { title: "What are availability zones?", url: "https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview" }
+  - { title: "Describe the core architectural components of Azure", url: "https://learn.microsoft.com/en-us/training/modules/describe-core-architectural-components-of-azure/" }

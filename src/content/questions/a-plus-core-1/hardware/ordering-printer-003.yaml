@@ -1,0 +1,39 @@
+id: ap1-hw-003
+exam: a-plus-core-1
+domain: hardware
+objective: Laser printer imaging process
+difficulty: medium
+type: ordering
+status: published
+set: 1
+tags:
+  - printer
+  - laser
+  - imaging-process
+prompt: Put the steps of the laser printer imaging process in order.
+steps:
+  - id: processing
+    text: "Processing: the whole page is rendered into the printer's memory"
+  - id: charging
+    text: "Charging: the drum gets a uniform negative charge"
+  - id: exposing
+    text: "Exposing: the laser draws the page on the drum"
+  - id: developing
+    text: "Developing: toner sticks to the areas the laser touched"
+  - id: transferring
+    text: "Transferring: the toner image moves from the drum to the paper"
+  - id: fusing
+    text: "Fusing: heat and pressure bond the toner to the paper"
+  - id: cleaning
+    text: "Cleaning: leftover toner and charge are removed from the drum"
+explanation: |-
+  The seven steps are **processing → charging → exposing → developing → transferring → fusing → cleaning**.
+
+  - The laser **removes** the negative charge where it touches the drum.
+  - The negatively charged toner then sticks only to those exposed areas.
+  - Until the **fuser** melts it in with heat and pressure, the toner is only resting on the paper. That is why pages come out warm, and why a bad fuser leaves toner that smears.
+references:
+  - title: Laser printing
+    url: https://en.wikipedia.org/wiki/Laser_printing
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

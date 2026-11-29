@@ -1,0 +1,27 @@
+id: az900-arch-004
+exam: az-900
+domain: architecture
+objective: Describe Azure Storage redundancy options
+difficulty: easy
+type: single
+status: published
+tags: [storage, redundancy]
+prompt: >-
+  Which redundancy option keeps **three copies** of your data in a **single physical
+  location** in the primary region?
+options:
+  - { id: lrs, text: "Locally redundant storage (LRS)" }
+  - { id: zrs, text: "Zone-redundant storage (ZRS)" }
+  - { id: grs, text: "Geo-redundant storage (GRS)" }
+  - { id: gzrs, text: "Geo-zone-redundant storage (GZRS)" }
+correct: lrs
+explanation: |-
+  Data in a storage account is **always replicated three times in the primary region**.
+  There are two ways to do it:
+
+  - **LRS**: three copies in a single physical location (datacenter) in the primary region.
+  - **ZRS**: three copies spread across availability zones in the primary region.
+
+  GRS and GZRS add a copy in a **secondary region** (the region pair).
+references:
+  - { title: "Azure Storage redundancy", url: "https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy" }

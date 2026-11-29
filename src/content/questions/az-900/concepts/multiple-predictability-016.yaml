@@ -1,0 +1,29 @@
+id: az900-con-016
+exam: az-900
+domain: concepts
+objective: Describe the benefits of reliability and predictability
+difficulty: hard
+type: multiple
+status: published
+selectCount: 2
+tags: [predictability, performance]
+prompt: >-
+  Which **two** cloud capabilities support **performance** predictability?
+options:
+  - { id: autoscale, text: "Autoscaling" }
+  - { id: lb, text: "Load balancing" }
+  - { id: pricing, text: "The Pricing calculator" }
+  - { id: capex, text: "Buying servers up front" }
+correct: [autoscale, lb]
+explanation: |-
+  Predictability can be about **performance** or about **cost**.
+
+  - *Performance* predictability is supported by **autoscaling**, which adds
+    resources when demand rises and removes them when it drops, and by
+    **load balancing**, which moves load away from overloaded areas. High
+    availability also supports it.
+  - The **Pricing calculator** supports *cost* predictability: it estimates cloud
+    spend before you deploy anything. Buying servers up front is the on-premises
+    approach that the cloud replaces.
+references:
+  - { title: "Describe the benefits of using cloud services", url: "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/" }

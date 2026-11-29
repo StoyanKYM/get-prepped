@@ -1,0 +1,26 @@
+id: az900-gov-010
+exam: az-900
+domain: governance
+objective: Describe features and tools for governance and compliance
+difficulty: medium
+type: single
+status: published
+tags: [compliance, trust]
+prompt: >-
+  An auditor asks for Microsoft's security, privacy and compliance documentation, such as
+  audit reports for its cloud services. Where should you look?
+options:
+  - { id: stp, text: "The Service Trust Portal" }
+  - { id: defender, text: "Microsoft Defender for Cloud" }
+  - { id: health, text: "Azure Service Health" }
+  - { id: advisor, text: "Azure Advisor" }
+correct: stp
+explanation: |-
+  The **Service Trust Portal** provides access to content, tools and other resources about
+  Microsoft's **security, privacy and compliance practices**, including audit reports.
+  Some documents require signing in with a work or school account.
+
+  It is an information resource, not a service you deploy. Defender for Cloud assesses
+  **your** resources' security posture.
+references:
+  - { title: "Describe features and tools in Azure for governance and compliance", url: "https://learn.microsoft.com/en-us/training/modules/describe-features-tools-azure-for-governance-compliance/" }

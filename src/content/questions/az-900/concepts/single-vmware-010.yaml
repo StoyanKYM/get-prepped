@@ -1,0 +1,24 @@
+id: az900-con-010
+exam: az-900
+domain: concepts
+objective: Define cloud models
+difficulty: easy
+type: single
+status: published
+tags: [hybrid, vmware]
+prompt: >-
+  A company already runs its private cloud on VMware and wants to move those
+  workloads to Azure while keeping them on VMware. Which service fits best?
+options:
+  - { id: avs, text: "Azure VMware Solution" }
+  - { id: arc, text: "Azure Arc" }
+  - { id: functions, text: "Azure Functions" }
+  - { id: appservice, text: "Azure App Service" }
+correct: avs
+explanation: |-
+  **Azure VMware Solution** runs VMware environments on dedicated infrastructure in Azure.
+  A company that already uses VMware can move those workloads to the cloud and keep
+  managing them with the VMware tools it knows, instead of rebuilding them.
+references:
+  - { title: "What is Azure VMware Solution?", url: "https://learn.microsoft.com/en-us/azure/azure-vmware/introduction" }
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

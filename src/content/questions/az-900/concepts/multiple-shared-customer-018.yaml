@@ -1,0 +1,30 @@
+id: az900-con-018
+exam: az-900
+domain: concepts
+objective: Describe the shared responsibility model
+difficulty: medium
+type: multiple
+status: published
+selectCount: 3
+tags: [shared-responsibility]
+prompt: >-
+  Whatever cloud service type you use (IaaS, PaaS or SaaS), which **three**
+  things are **always** your responsibility as the customer?
+options:
+  - { id: data, text: "The information and data stored in the cloud" }
+  - { id: devices, text: "The devices allowed to connect to your cloud" }
+  - { id: identities, text: "The accounts and identities of your people, services and devices" }
+  - { id: hosts, text: "The physical hosts" }
+  - { id: network, text: "The physical network" }
+correct: [data, devices, identities]
+explanation: >-
+  Under the **shared responsibility model**, the customer *always* keeps
+  responsibility for **data**, **endpoints/devices**, and **accounts, identities
+  and access management**, in every deployment type.
+
+
+  The cloud provider is *always* responsible for the **physical datacenter, the
+  physical network and the physical hosts**.
+references:
+  - { title: "Shared responsibility in the cloud", url: "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility" }
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

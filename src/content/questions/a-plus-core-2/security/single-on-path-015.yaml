@@ -1,0 +1,31 @@
+id: ap2-sec-015
+exam: a-plus-core-2
+domain: security
+objective: Threats and vulnerabilities
+difficulty: medium
+type: single
+status: published
+set: 2
+tags:
+  - on-path
+  - mitm
+prompt: On a café's open Wi-Fi, an attacker places their laptop between victims and the router, so all traffic passes through it and can be read or changed. What kind of attack is this?
+options:
+  - id: onpath
+    text: On-path (man-in-the-middle) attack
+  - id: sqli
+    text: SQL injection
+  - id: dictionary
+    text: Dictionary attack
+  - id: tailgating
+    text: Tailgating
+correct: onpath
+explanation: |-
+  In an **on-path** attack, the attacker relays traffic between two parties while reading or changing it. On a LAN this is often done with ARP spoofing.
+
+  **Encryption** (HTTPS, a VPN) and paying attention to **certificate warnings** are the main defences.
+references:
+  - title: Man-in-the-middle attack
+    url: https://en.wikipedia.org/wiki/Man-in-the-middle_attack
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

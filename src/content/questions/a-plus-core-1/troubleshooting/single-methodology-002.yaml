@@ -1,0 +1,31 @@
+id: ap1-ts-002
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting methodology
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - methodology
+  - backup
+prompt: Before touching a user's PC, a technician asks what changed recently, checks the logs and makes sure the user's files are backed up. Which step of the troubleshooting methodology is this?
+options:
+  - id: identify
+    text: Identify the problem
+  - id: theory
+    text: Establish a theory of probable cause
+  - id: plan
+    text: Establish a plan of action
+  - id: verify
+    text: Verify full system functionality
+correct: identify
+explanation: |-
+  **Identify the problem** covers gathering information from the user and the logs, finding out about **recent changes** (updates, new hardware or software), and **backing up** data before any repair that could put it at risk.
+
+  Only after that do you form a theory, test it, and plan the fix.
+references:
+  - title: Troubleshooting
+    url: https://en.wikipedia.org/wiki/Troubleshooting
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,44 @@
+id: ap2-sw-019
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: Troubleshooting mobile issues
+difficulty: medium
+type: categorize
+status: published
+set: 2
+tags:
+  - mobile
+  - malware-symptoms
+prompt: Sort each phone symptom by its most likely cause.
+categories:
+  - id: malware
+    text: Likely malware
+  - id: setting
+    text: Likely a setting or resource issue
+items:
+  - id: ads
+    text: Full-screen ads appear even on the home screen
+    category: malware
+  - id: data
+    text: Mobile data use triples with no change in habits
+    category: malware
+  - id: popups
+    text: Fake "Your phone is infected!" pop-ups urge you to install a cleaner
+    category: malware
+  - id: rotate
+    text: The screen does not rotate in any app
+    category: setting
+  - id: nocalls
+    text: No calls or data, and an airplane icon is shown
+    category: setting
+  - id: noinstall
+    text: New apps will not install and storage is 99% full
+    category: setting
+explanation: |-
+  - **Malware** signs: ads outside apps, unexplained data use, fake security warnings, sudden battery drain and heat, and apps you did not install.
+  - **Settings or resources**: rotation lock, **airplane mode**, and full **storage** (free some space). Check these simple causes before assuming an infection.
+references:
+  - title: Mobile malware
+    url: https://en.wikipedia.org/wiki/Mobile_malware
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

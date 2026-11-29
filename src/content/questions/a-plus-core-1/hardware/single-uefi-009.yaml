@@ -1,0 +1,31 @@
+id: ap1-hw-009
+exam: a-plus-core-1
+domain: hardware
+objective: BIOS/UEFI security settings
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - uefi
+  - secure-boot
+prompt: Which UEFI feature stops the computer from starting a boot loader that has been changed by malware or is not signed by a trusted publisher?
+options:
+  - id: secureboot
+    text: Secure Boot
+  - id: fastboot
+    text: Fast startup
+  - id: bootpw
+    text: Boot order
+  - id: vt
+    text: Virtualization support (VT-x/AMD-V)
+correct: secureboot
+explanation: |-
+  **Secure Boot** checks the digital signature of the boot loader and OS against trusted keys stored in the firmware. If the signature is missing or does not match, for example because malware changed the boot code, the system refuses to boot it. Secure Boot needs **UEFI**; legacy BIOS does not have it.
+
+  Fast startup, the boot order and CPU virtualization support have nothing to do with checking signatures.
+references:
+  - title: Secure Boot
+    url: https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-secure-boot
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

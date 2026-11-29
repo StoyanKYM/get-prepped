@@ -1,0 +1,30 @@
+id: az900-con-009
+exam: az-900
+domain: concepts
+objective: Define cloud models
+difficulty: medium
+type: single
+status: published
+tags: [hybrid, multi-cloud, arc]
+prompt: >-
+  An organization has servers on-premises, workloads in Azure and more workloads
+  with another cloud provider. It wants one consistent way to manage and govern
+  all of them. Which Azure service is designed for this?
+options:
+  - { id: arc, text: "Azure Arc" }
+  - { id: avs, text: "Azure VMware Solution" }
+  - { id: migrate, text: "Azure Migrate" }
+  - { id: databox, text: "Azure Data Box" }
+correct: arc
+explanation: >-
+  **Azure Arc** gives a consistent management platform across public cloud,
+  private cloud, hybrid and multi-cloud environments. Through Azure Resource
+  Manager it extends Azure compliance and monitoring to those resources.
+
+
+  Azure VMware Solution runs VMware workloads *in* Azure, while Azure Migrate and
+  Azure Data Box help you *move* workloads or data into Azure. None of them
+  manages resources where they already are.
+references:
+  - { title: "Azure Arc overview", url: "https://learn.microsoft.com/en-us/azure/azure-arc/overview" }
+  - { title: "Describe cloud computing", url: "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/" }

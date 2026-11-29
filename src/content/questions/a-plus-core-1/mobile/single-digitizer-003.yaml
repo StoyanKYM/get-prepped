@@ -1,0 +1,32 @@
+id: ap1-mob-003
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile display components
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - digitizer
+  - touchscreen
+prompt: A tablet shows a sharp, bright picture, but nothing happens anywhere on the screen when it is tapped. Which component is the most likely cause?
+options:
+  - id: digitizer
+    text: Digitizer
+  - id: backlight
+    text: Backlight
+  - id: inverter
+    text: Inverter
+  - id: gpu
+    text: Graphics processor
+correct: digitizer
+explanation: |-
+  The **digitizer** is the touch layer that turns a finger or stylus press into screen coordinates. The picture is fine, so the display, its backlight and the graphics processor are working; only touch input fails.
+
+  - A failing **backlight** (or, on older laptops, its **inverter**) makes the image dim or barely visible.
+  - A **graphics processor** fault would affect the picture itself.
+references:
+  - title: Touchscreen
+    url: https://en.wikipedia.org/wiki/Touchscreen
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,27 @@
+id: az900-gov-012
+exam: az-900
+domain: governance
+objective: Describe Azure Monitor, including Log Analytics, alerts and Application Insights
+difficulty: easy
+type: single
+status: published
+tags: [monitoring, application-insights]
+prompt: >-
+  Users say an online shop's checkout page has become slow. The developers want to see
+  response times, failed requests and calls to the database for that **web app**.
+  Which Azure Monitor feature is designed for this?
+options:
+  - { id: ai, text: "Application Insights" }
+  - { id: la, text: "Azure Monitor alerts" }
+  - { id: status, text: "Azure Status" }
+  - { id: advisor, text: "Azure Advisor" }
+correct: ai
+explanation: |-
+  **Application Insights** is an Azure Monitor feature that monitors the **performance and
+  usage of web applications**, whether they run in Azure, on-premises or in another cloud.
+  It tracks request rates, response times, failures and dependency calls.
+
+  Alerts notify you when a condition is met, and **Log Analytics** is where you write
+  queries against the data Azure Monitor collects.
+references:
+  - { title: "Application Insights overview", url: "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview" }

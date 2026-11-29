@@ -1,0 +1,26 @@
+id: az900-arch-015
+exam: az-900
+domain: architecture
+objective: Describe Azure identity and access
+difficulty: medium
+type: single
+status: published
+tags: [identity, managed-identity]
+prompt: >-
+  A web app in Azure App Service must read secrets from Azure Key Vault **without storing
+  any credentials** in its code or configuration. What should it use?
+options:
+  - { id: mi, text: "A managed identity" }
+  - { id: b2b, text: "Microsoft Entra B2B collaboration" }
+  - { id: connect, text: "Microsoft Entra Connect" }
+  - { id: guest, text: "A guest user account" }
+correct: mi
+explanation: |-
+  **Managed identities** give Azure resources (VMs, App Service, Functions and others) an
+  identity in Microsoft Entra ID, so they can authenticate to other Azure services
+  **without passwords or secrets** in code. Microsoft manages the credentials.
+
+  B2B collaboration and guest accounts are for **people** from other organizations, and
+  Entra Connect syncs on-premises Active Directory with Entra ID.
+references:
+  - { title: "What are managed identities for Azure resources?", url: "https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview" }

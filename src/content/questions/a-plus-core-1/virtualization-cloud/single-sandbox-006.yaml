@@ -1,0 +1,32 @@
+id: ap1-vc-006
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: Purpose of virtual machines
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - sandbox
+  - malware
+  - snapshot
+prompt: A security analyst wants to open a suspicious email attachment to see what it does, without any risk to the work laptop. What is the safest approach?
+options:
+  - id: vm
+    text: Open it in an isolated virtual machine (a sandbox) and roll back to a snapshot afterwards
+  - id: host
+    text: Open it on the laptop with the antivirus turned off
+  - id: usb
+    text: Copy it to a USB drive and open it from there
+  - id: rename
+    text: Rename the file extension to .txt first
+correct: vm
+explanation: |-
+  A **sandbox** VM keeps the malware away from the host. With a **snapshot** taken beforehand, the VM can be returned to a clean state in seconds. Keep the VM off the production network, and keep the hypervisor up to date.
+
+  Running the file on the host, even from a USB drive, exposes the laptop. Renaming the extension changes nothing about what the file contains.
+references:
+  - title: Sandbox (computer security)
+    url: https://en.wikipedia.org/wiki/Sandbox_(computer_security)
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

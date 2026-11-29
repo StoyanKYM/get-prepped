@@ -1,0 +1,32 @@
+id: ap1-ts-007
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting printers: print quality"
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - printer
+  - laser
+  - ghosting
+prompt: Every page from a laser printer shows a faint copy of earlier content repeated further down the page. Which part is the most likely cause?
+options:
+  - id: drum
+    text: The imaging drum is not being cleaned properly
+  - id: fuser-cold
+    text: The fuser is not hot enough
+  - id: roller
+    text: The pickup roller is worn
+  - id: driver
+    text: The wrong page size is set
+correct: drum
+explanation: |-
+  **Ghosting** (echo images) happens when leftover toner or charge stays on the **drum** after the cleaning step and is printed again on the next turn. Replace the drum or the toner cartridge (on many printers the drum is part of it).
+
+  A cold fuser causes smearing, a worn roller causes feed problems, and a wrong page size causes cut-off or misplaced content.
+references:
+  - title: Laser printing
+    url: https://en.wikipedia.org/wiki/Laser_printing
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

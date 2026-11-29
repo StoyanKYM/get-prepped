@@ -1,0 +1,32 @@
+id: ap2-sw-002
+exam: a-plus-core-2
+domain: software-troubleshooting
+objective: "Troubleshooting Windows: drivers"
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - driver
+  - rollback
+  - bsod
+prompt: Right after a new graphics driver was installed, a PC shows a blue screen every time a video plays. What should be tried first?
+options:
+  - id: rollback
+    text: Roll back the driver in Device Manager
+  - id: reimage
+    text: Reimage the PC
+  - id: ram
+    text: Replace the RAM
+  - id: bios
+    text: Reset the firmware to defaults
+correct: rollback
+explanation: |-
+  The crashes started right after a **driver change**, so undo that change first. In **Device Manager**, open the device's properties and choose **Roll Back Driver** on the Driver tab. If Windows will not start normally, do it from **Safe Mode**.
+
+  Reimaging and hardware swaps are far bigger steps that you would only take after this.
+references:
+  - title: Update drivers through Device Manager
+    url: https://support.microsoft.com/en-us/windows/update-drivers-through-device-manager-in-windows-ec62f46c-ff14-c91d-eead-d7126dc1f7b6
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

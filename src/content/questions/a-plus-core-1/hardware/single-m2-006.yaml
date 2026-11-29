@@ -1,0 +1,34 @@
+id: ap1-hw-006
+exam: a-plus-core-1
+domain: hardware
+objective: "Storage devices: M.2 and NVMe"
+difficulty: hard
+type: single
+status: published
+set: 1
+tags:
+  - m2
+  - nvme
+  - ssd
+prompt: 'A user says: "My new drive is M.2, so it must be NVMe." Which statement is accurate?'
+options:
+  - id: ff
+    text: M.2 is a form factor and slot; an M.2 drive can use either the NVMe (PCIe) or the SATA protocol
+  - id: same
+    text: M.2 and NVMe are two names for the same thing
+  - id: cable
+    text: NVMe drives always connect with a SATA data cable
+  - id: nvme-slower
+    text: NVMe is an older protocol than AHCI and is slower
+correct: ff
+explanation: |-
+  **M.2** describes the card's **shape and connector**. **NVMe** is a **protocol** that talks to the SSD over PCI Express. M.2 drives come in both NVMe and SATA versions, and the slot must support the kind you install (check the keying and the motherboard manual).
+
+  NVMe is much faster than **AHCI**, the protocol used with SATA drives. NVMe drives do not use SATA cables.
+references:
+  - title: M.2
+    url: https://en.wikipedia.org/wiki/M.2
+  - title: NVM Express
+    url: https://en.wikipedia.org/wiki/NVM_Express
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

@@ -1,0 +1,33 @@
+id: ap2-os-005
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows command-line tools
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - gpupdate
+  - group-policy
+prompt: An admin has just changed a Group Policy setting on the domain controller and wants a user's PC to apply it **now**, without waiting for the next refresh. Which command should be run on the PC?
+options:
+  - id: gpupdate
+    text: gpupdate /force
+  - id: gpresult
+    text: gpresult /r
+  - id: ipconfig
+    text: ipconfig /renew
+  - id: sfc
+    text: sfc /scannow
+correct: gpupdate
+explanation: |-
+  **gpupdate /force** reapplies all computer and user policies immediately. Some settings still need a logoff or restart.
+
+  - **gpresult /r** only **shows** which policies are applied.
+  - **ipconfig /renew** requests a new DHCP lease.
+  - **sfc /scannow** repairs protected system files.
+references:
+  - title: gpupdate
+    url: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpupdate
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

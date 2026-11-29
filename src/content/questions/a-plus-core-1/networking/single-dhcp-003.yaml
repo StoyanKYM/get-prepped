@@ -1,0 +1,33 @@
+id: ap1-net-003
+exam: a-plus-core-1
+domain: networking
+objective: DHCP
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - dhcp
+  - reservation
+prompt: An office printer gets its address from DHCP, but staff lose it whenever its IP address changes. The admin wants it to **always get the same address** while staying a DHCP client. What should be configured?
+options:
+  - id: reservation
+    text: A DHCP reservation for the printer's MAC address
+  - id: scope
+    text: A larger DHCP scope
+  - id: lease
+    text: A shorter lease time
+  - id: apipa
+    text: APIPA on the printer
+correct: reservation
+explanation: |-
+  A **DHCP reservation** ties an IP address to a device's **MAC address**, so the server always hands that device the same address. It also keeps all addressing managed in one place, instead of typing a static address on the printer.
+
+  - A larger **scope** only adds more addresses to choose from.
+  - A shorter **lease** makes the address change more often, if anything.
+  - **APIPA** (169.254.x.x) is what a client uses when it **cannot** reach a DHCP server.
+references:
+  - title: "RFC 2131: Dynamic Host Configuration Protocol"
+    url: https://www.rfc-editor.org/rfc/rfc2131
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

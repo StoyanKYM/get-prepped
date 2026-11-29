@@ -1,0 +1,36 @@
+id: ap1-mob-004
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile device management
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - mdm
+  - mam
+  - byod
+prompt: Staff use their own phones for work email (BYOD). If a phone is lost or an employee leaves, the company wants to remove **only the work email app and its data**, leaving personal photos and apps untouched. What should it use?
+options:
+  - id: mam
+    text: Mobile application management (MAM)
+  - id: mdm-wipe
+    text: A full device wipe through mobile device management (MDM)
+  - id: sim
+    text: Disabling the SIM card
+  - id: airplane
+    text: Remotely turning on airplane mode
+correct: mam
+explanation: |-
+  **MAM** controls work **apps** and the data inside them, so it can remove the email app's data without touching anything personal.
+
+  **MDM** controls the **whole device**; a remote wipe through MDM resets the entire phone, personal data included. That is fine for company-owned phones but too much for BYOD.
+
+  Disabling the SIM or switching on airplane mode does not remove any data.
+references:
+  - title: Mobile application management
+    url: https://en.wikipedia.org/wiki/Mobile_application_management
+  - title: Mobile device management
+    url: https://en.wikipedia.org/wiki/Mobile_device_management
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

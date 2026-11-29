@@ -1,0 +1,30 @@
+id: ap1-net-012
+exam: a-plus-core-1
+domain: networking
+objective: DHCP lease process
+difficulty: easy
+type: ordering
+status: published
+set: 2
+tags:
+  - dhcp
+  - dora
+prompt: Put the steps a client follows to get an address from DHCP in the correct order.
+steps:
+  - id: discover
+    text: "Discover: the client broadcasts to find a DHCP server"
+  - id: offer
+    text: "Offer: a server proposes an address and its settings"
+  - id: request
+    text: "Request: the client asks to use the offered address"
+  - id: ack
+    text: "Acknowledge: the server confirms the lease"
+explanation: |-
+  The four steps spell **DORA**: **D**iscover → **O**ffer → **R**equest → **A**cknowledge.
+
+  The lease includes more than the IP address: the subnet mask, default gateway and DNS servers come with it. Before the lease expires, the client asks to **renew** it.
+references:
+  - title: "RFC 2131: Dynamic Host Configuration Protocol"
+    url: https://www.rfc-editor.org/rfc/rfc2131
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

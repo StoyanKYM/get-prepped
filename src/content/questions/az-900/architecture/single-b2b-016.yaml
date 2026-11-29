@@ -1,0 +1,28 @@
+id: az900-arch-016
+exam: az-900
+domain: architecture
+objective: Describe external identities
+difficulty: medium
+type: single
+status: published
+tags: [identity, external-identities]
+prompt: >-
+  An agency you hired needs to use your project-tracking app for three months. You don't
+  want to create and manage passwords for its staff: they should sign in with the
+  accounts their agency already gives them. What should you use?
+options:
+  - { id: b2b, text: "Microsoft Entra B2B collaboration" }
+  - { id: mi, text: "Managed identities" }
+  - { id: ds, text: "Microsoft Entra Domain Services" }
+  - { id: newaccounts, text: "Create a new internal user account for each partner" }
+correct: b2b
+explanation: |-
+  **Microsoft Entra B2B collaboration** (part of External ID) lets you share apps and
+  resources with people from **other organizations**. They use their own credentials, and
+  your organization controls their access.
+
+  Managed identities are for Azure **resources**, and Domain Services provides managed
+  domain join, Group Policy, LDAP and Kerberos/NTLM. Creating internal accounts for
+  partners means more passwords to manage and is not needed.
+references:
+  - { title: "B2B collaboration overview", url: "https://learn.microsoft.com/en-us/entra/external-id/what-is-b2b" }

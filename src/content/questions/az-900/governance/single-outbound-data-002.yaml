@@ -1,0 +1,21 @@
+id: az900-gov-002
+exam: az-900
+domain: governance
+objective: Describe factors that can affect costs in Azure
+difficulty: medium
+type: single
+status: published
+tags: [cost, bandwidth]
+prompt: Which kind of data transfer generally **adds charges** to your Azure bill?
+options:
+  - { id: out, text: "Outbound data (egress), leaving Azure datacenters" }
+  - { id: in, text: "Inbound data (ingress), coming into Azure datacenters" }
+  - { id: both, text: "Both directions are charged at the same rate" }
+  - { id: none, text: "Neither; data transfer is always free" }
+correct: out
+explanation: |-
+  Data coming **into** Azure (inbound, ingress) is generally free. Data going **out** of
+  Azure datacenters (outbound, **egress**) is charged. This is one of the reasons
+  geography and network traffic affect the cost of a solution.
+references:
+  - { title: "Describe factors that can affect costs in Azure", url: "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/2-describe-factors-affect-costs-azure" }

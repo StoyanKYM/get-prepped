@@ -1,0 +1,26 @@
+id: az900-con-017
+exam: az-900
+domain: concepts
+objective: Describe the benefits of reliability and predictability
+difficulty: easy
+type: single
+status: published
+tags: [predictability, cost]
+prompt: >-
+  Before moving to the cloud, a finance manager wants an estimate of the
+  potential cloud spend. Which kind of tool helps with this?
+options:
+  - { id: calc, text: "The Pricing calculator" }
+  - { id: lb, text: "A load balancer" }
+  - { id: autoscale, text: "Autoscaling rules" }
+  - { id: vnet, text: "A virtual network" }
+correct: calc
+explanation: >-
+  **Cost predictability** is about forecasting cloud spend. You can track usage
+  in real time, analyze trends, and use the **Pricing calculator** to estimate
+  potential cloud spend before you deploy anything.
+
+
+  Load balancing and autoscaling support *performance* predictability.
+references:
+  - { title: "Describe the benefits of using cloud services", url: "https://learn.microsoft.com/en-us/training/modules/describe-benefits-use-cloud-services/" }

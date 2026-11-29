@@ -1,0 +1,33 @@
+id: ap1-mob-007
+exam: a-plus-core-1
+domain: mobile
+objective: Mobile device wireless connectivity
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - nfc
+  - payments
+prompt: A café wants customers to pay by holding their phone a few centimetres from the card terminal. Which technology does this use?
+options:
+  - id: nfc
+    text: NFC
+  - id: bt
+    text: Bluetooth
+  - id: ir
+    text: Infrared
+  - id: wifi
+    text: Wi-Fi Direct
+correct: nfc
+explanation: |-
+  **Near-field communication (NFC)** works only over a few centimetres, which suits contactless payments and ID badges. It builds on RFID but allows two-way communication.
+
+  - **Bluetooth** reaches several metres and is meant for peripherals such as headsets.
+  - **Infrared** needs a direct line of sight and is rarely used for payments.
+  - **Wi-Fi Direct** links devices over Wi-Fi at much longer range.
+references:
+  - title: Near-field communication
+    url: https://en.wikipedia.org/wiki/Near-field_communication
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

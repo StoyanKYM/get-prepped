@@ -1,0 +1,25 @@
+id: az900-gov-001
+exam: az-900
+domain: governance
+objective: Describe factors that can affect costs in Azure
+difficulty: easy
+type: multiple
+status: published
+selectCount: 3
+tags: [cost]
+prompt: Which **three** of these can affect the cost of your Azure resources?
+options:
+  - { id: type, text: "The resource type and its settings" }
+  - { id: geo, text: "The region (geography) where the resource is deployed" }
+  - { id: consumption, text: "How much of the resource you consume" }
+  - { id: name, text: "The name you give the resource group" }
+  - { id: language, text: "The display language of the Azure portal" }
+correct: [type, geo, consumption]
+explanation: |-
+  Factors that affect Azure costs include **resource type**, **consumption**,
+  **maintenance**, **geography**, **subscription type** and **Azure Marketplace** purchases.
+
+  The same service can cost different amounts in different regions, and settings such as
+  size or tier change the price. Names and portal settings have no effect on cost.
+references:
+  - { title: "Describe factors that can affect costs in Azure", url: "https://learn.microsoft.com/en-us/training/modules/describe-cost-management-azure/2-describe-factors-affect-costs-azure" }

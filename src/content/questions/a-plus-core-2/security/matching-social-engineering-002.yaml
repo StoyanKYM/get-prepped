@@ -1,0 +1,58 @@
+id: ap2-sec-002
+exam: a-plus-core-2
+domain: security
+objective: Social engineering
+difficulty: medium
+type: matching
+status: published
+set: 1
+tags:
+  - social-engineering
+  - phishing
+prompt: Match each social engineering attack with its description.
+left:
+  - id: phishing
+    text: Phishing
+  - id: vishing
+    text: Vishing
+  - id: smishing
+    text: Smishing
+  - id: whaling
+    text: Whaling
+  - id: tailgating
+    text: Tailgating
+right:
+  - id: email
+    text: A fake email that lures many people to a malicious link
+  - id: voice
+    text: A phone call from someone posing as the bank or IT support
+  - id: sms
+    text: A text message with a fake parcel-delivery link
+  - id: exec
+    text: A targeted message aimed at a senior executive
+  - id: door
+    text: Following an employee through a secure door without badging in
+pairs:
+  - - phishing
+    - email
+  - - vishing
+    - voice
+  - - smishing
+    - sms
+  - - whaling
+    - exec
+  - - tailgating
+    - door
+explanation: |-
+  - **Phishing**: mass email. **Spear phishing** targets one person or team.
+  - **Vishing**: voice phishing over a phone call.
+  - **Smishing**: SMS phishing.
+  - **Whaling**: spear phishing aimed at the "big fish", senior executives.
+  - **Tailgating**: physical entry behind someone else. When the employee knowingly holds the door it is sometimes called **piggybacking**.
+
+  The defence for all of them is mostly **user training**, plus controls such as email filtering and access control vestibules.
+references:
+  - title: Social engineering (security)
+    url: https://en.wikipedia.org/wiki/Social_engineering_(security)
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

@@ -1,0 +1,25 @@
+id: az900-arch-011
+exam: az-900
+domain: architecture
+objective: Define public and private endpoints
+difficulty: medium
+type: single
+status: published
+tags: [networking, endpoints]
+prompt: >-
+  Which kind of endpoint exists **inside a virtual network** and uses a **private IP
+  address** from that network's address space?
+options:
+  - { id: private, text: "Private endpoint" }
+  - { id: public, text: "Public endpoint" }
+  - { id: dns, text: "Azure DNS zone" }
+  - { id: er, text: "ExpressRoute circuit" }
+correct: private
+explanation: |-
+  - A **public endpoint** has a public IP address, so it is reachable from the internet.
+  - A **private endpoint** sits inside your virtual network and gets one of that network's
+    **private IP addresses**. Using Private Link, you can reach a PaaS service (for example
+    a storage account) through such an address, so the traffic never has to cross the
+    public internet.
+references:
+  - { title: "What is a private endpoint?", url: "https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview" }

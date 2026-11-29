@@ -1,0 +1,31 @@
+id: ap1-ts-020
+exam: a-plus-core-1
+domain: troubleshooting
+objective: Troubleshooting displays
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - resolution
+  - native
+prompt: Text on a new LCD monitor looks slightly fuzzy, although the cable is fine. Windows is set to 1600×900, and the monitor's specification says 1920×1080. What should be done?
+options:
+  - id: native
+    text: Set the resolution to the monitor's native 1920×1080
+  - id: refresh
+    text: Lower the refresh rate
+  - id: brightness
+    text: Turn up the brightness
+  - id: vga
+    text: Switch to a VGA cable
+correct: native
+explanation: |-
+  An LCD has a fixed number of pixels, its **native resolution**. Any other resolution has to be scaled, which makes text look soft. Match the OS setting to the native resolution.
+
+  Brightness and refresh rate do not affect sharpness, and analog VGA would make things worse.
+references:
+  - title: Native resolution
+    url: https://en.wikipedia.org/wiki/Native_resolution
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

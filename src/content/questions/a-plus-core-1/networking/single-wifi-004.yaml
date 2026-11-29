@@ -1,0 +1,36 @@
+id: ap1-net-004
+exam: a-plus-core-1
+domain: networking
+objective: Wireless networking standards
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - wifi
+  - 802.11ax
+  - 6ghz
+prompt: Which wireless standard adds the **6 GHz** band?
+options:
+  - id: ax6e
+    text: 802.11ax (Wi-Fi 6E)
+  - id: ac
+    text: 802.11ac (Wi-Fi 5)
+  - id: n
+    text: 802.11n (Wi-Fi 4)
+  - id: g
+    text: 802.11g
+correct: ax6e
+explanation: |-
+  **Wi-Fi 6E** is 802.11ax extended to the **6 GHz** band (plus 2.4 and 5 GHz). The new band is less crowded, so it gives more clean channels.
+
+  - **802.11ac (Wi-Fi 5)**: 5 GHz only.
+  - **802.11n (Wi-Fi 4)**: 2.4 and 5 GHz.
+  - **802.11g**: 2.4 GHz only.
+
+  Note: plain **Wi-Fi 6** (802.11ax) uses both 2.4 and 5 GHz, not only 5 GHz.
+references:
+  - title: Wi-Fi 6
+    url: https://en.wikipedia.org/wiki/Wi-Fi_6
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

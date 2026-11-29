@@ -1,0 +1,26 @@
+id: az900-gov-004
+exam: az-900
+domain: governance
+objective: Describe the purpose of tags
+difficulty: easy
+type: single
+status: published
+tags: [tags, cost]
+prompt: >-
+  Resources from several departments share the same resource groups. The finance team
+  wants to report costs **per department**. What should you add to each resource?
+options:
+  - { id: tags, text: "Tags, for example department = marketing" }
+  - { id: lock, text: "A resource lock" }
+  - { id: initiative, text: "An Azure Policy initiative" }
+  - { id: rbac, text: "A role assignment" }
+correct: tags
+explanation: |-
+  **Tags** are name/value pairs you attach to resources, resource groups and subscriptions.
+  They help you **organize** resources and support **cost reporting**: for example, you
+  can group costs by a `department` or `environment` tag even when resources share
+  resource groups.
+
+  Azure Policy can **require** tags, but the tags themselves carry the information.
+references:
+  - { title: "Use tags to organize your Azure resources", url: "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources" }

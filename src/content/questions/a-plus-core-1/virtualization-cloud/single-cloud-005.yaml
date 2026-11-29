@@ -1,0 +1,33 @@
+id: ap1-vc-005
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: Cloud characteristics
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - cloud
+  - elasticity
+prompt: An online shop's cloud service adds servers automatically during a holiday sale and removes them afterwards, so the shop pays only for what it uses. Which cloud characteristic is this?
+options:
+  - id: elastic
+    text: Elasticity
+  - id: multitenancy
+    text: Multitenancy
+  - id: ingress
+    text: Ingress
+  - id: sync
+    text: File synchronization
+correct: elastic
+explanation: |-
+  **Elasticity** means resources scale **up and down** automatically with demand.
+
+  - **Multitenancy**: many customers share the same infrastructure, each kept separate.
+  - **Ingress**: data going **into** the cloud.
+  - **File synchronization**: keeps files up to date across devices.
+references:
+  - title: "NIST SP 800-145: The NIST Definition of Cloud Computing"
+    url: https://csrc.nist.gov/pubs/sp/800/145/final
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

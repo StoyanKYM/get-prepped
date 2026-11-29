@@ -1,0 +1,31 @@
+id: ap1-net-010
+exam: a-plus-core-1
+domain: networking
+objective: Internet connection types
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - satellite
+  - latency
+prompt: A remote cabin can choose between DSL, cable, fibre and a **geostationary satellite** service. Which one will have by far the highest latency?
+options:
+  - id: sat
+    text: Geostationary satellite
+  - id: dsl
+    text: DSL
+  - id: cable
+    text: Cable
+  - id: fiber
+    text: Fibre
+correct: sat
+explanation: |-
+  A geostationary satellite orbits about 36,000 km up, so each request travels up and back down again, often giving **600 ms or more** of latency. That hurts video calls and online games. The dish also needs a clear view of the sky, and heavy rain or snow can interrupt it.
+
+  DSL, cable and fibre all run over ground cables and have far lower latency; fibre is usually the lowest.
+references:
+  - title: Satellite internet access
+    url: https://en.wikipedia.org/wiki/Satellite_Internet_access
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

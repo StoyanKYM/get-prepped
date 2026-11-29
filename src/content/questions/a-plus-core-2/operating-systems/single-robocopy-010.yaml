@@ -1,0 +1,33 @@
+id: ap2-os-010
+exam: a-plus-core-2
+domain: operating-systems
+objective: Windows command-line tools
+difficulty: medium
+type: single
+status: published
+set: 1
+tags:
+  - robocopy
+  - file-copy
+prompt: A technician must copy a 300 GB folder tree to a new file server, keep NTFS permissions, and be able to **resume** if the network drops. Which command-line tool is built for this?
+options:
+  - id: robocopy
+    text: robocopy
+  - id: copy
+    text: copy
+  - id: xcopy
+    text: xcopy
+  - id: move
+    text: move
+correct: robocopy
+explanation: |-
+  **robocopy** (robust file copy) handles large jobs. It retries and resumes, copies file security (permissions), can mirror a folder (`/MIR`) and writes logs.
+
+  - **copy** works on individual files.
+  - **xcopy** copies folder trees, but it is older and has no restartable mode or mirroring.
+  - **move** relocates files instead of copying them.
+references:
+  - title: robocopy
+    url: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy
+  - title: CompTIA A+ Core 2 (220-1202) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-2-v15/

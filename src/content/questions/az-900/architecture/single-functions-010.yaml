@@ -1,0 +1,26 @@
+id: az900-arch-010
+exam: az-900
+domain: architecture
+objective: Compare compute types
+difficulty: easy
+type: single
+status: published
+tags: [compute, functions, serverless]
+prompt: >-
+  A small piece of code must run each time a file is uploaded. Nothing should keep
+  running between uploads, and you want to pay only while the code runs. Which option fits?
+options:
+  - { id: functions, text: "Azure Functions" }
+  - { id: vm, text: "Azure Virtual Machines" }
+  - { id: aks, text: "Azure Kubernetes Service" }
+  - { id: avd, text: "Azure Virtual Desktop" }
+correct: functions
+explanation: |-
+  **Azure Functions** is an **event-driven, serverless** compute option: an event (a trigger,
+  such as a new file, a timer or an HTTP request) wakes the function, it runs, and the
+  resources are released. You are charged only for the CPU time used while it runs.
+
+  VMs and Kubernetes clusters have to keep running to respond, and Azure Virtual Desktop
+  is for remote desktops.
+references:
+  - { title: "Azure Functions overview", url: "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview" }

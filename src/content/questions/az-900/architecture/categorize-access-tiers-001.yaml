@@ -1,0 +1,29 @@
+id: az900-arch-cat-001
+exam: az-900
+domain: architecture
+objective: Describe storage access tiers
+difficulty: medium
+type: categorize
+status: published
+tags: [storage, access-tiers]
+prompt: Choose the most suitable Blob Storage access tier for each kind of data.
+categories:
+  - { id: hot, text: "Hot" }
+  - { id: cool, text: "Cool" }
+  - { id: archive, text: "Archive" }
+items:
+  - { id: images, text: "Product images shown on a busy online store", category: hot }
+  - { id: dashboard, text: "Data read by a dashboard every few minutes", category: hot }
+  - { id: invoices, text: "Customer invoices kept for a few months and opened only occasionally", category: cool }
+  - { id: backups, text: "Backups kept for years, where waiting hours to read them is acceptable", category: archive }
+explanation: |-
+  - **Hot**: for data that is read or changed **often**, such as product images on a busy site.
+  - **Cool**: for data read **now and then** that you keep for **at least 30 days**, such as
+    invoices.
+  - **Archive**: for data you **almost never** read and keep for **at least 180 days**, where
+    waiting hours is acceptable, such as old backups. Archived blobs are offline; they must
+    be **rehydrated** to the hot or cool tier before you can read or change them.
+
+  There is also a **Cold** tier between cool and archive (at least 90 days).
+references:
+  - { title: "Access tiers for blob data", url: "https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview" }

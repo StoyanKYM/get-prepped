@@ -1,0 +1,33 @@
+id: ap1-mob-001
+exam: a-plus-core-1
+domain: mobile
+objective: Laptop hardware components
+difficulty: easy
+type: single
+status: published
+set: 1
+tags:
+  - laptop
+  - memory
+prompt: A user wants to add memory to a thin laptop. Which kind of memory module will the laptop most likely accept?
+options:
+  - id: sodimm
+    text: SODIMM
+  - id: dimm
+    text: Full-size DIMM
+  - id: simm
+    text: SIMM
+  - id: m2
+    text: M.2 module
+correct: sodimm
+explanation: |-
+  Laptops use **SODIMM** (small outline DIMM) modules: about half the length of a desktop DIMM, usually installed flat (horizontally) on the board.
+
+  - A **full-size DIMM** is the desktop module and does not fit a laptop slot.
+  - **SIMM** is a long-obsolete module type.
+  - **M.2** is a slot for storage and wireless cards, not for system memory.
+references:
+  - title: SO-DIMM
+    url: https://en.wikipedia.org/wiki/SO-DIMM
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

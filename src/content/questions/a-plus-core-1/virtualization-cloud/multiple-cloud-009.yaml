@@ -1,0 +1,38 @@
+id: ap1-vc-009
+exam: a-plus-core-1
+domain: virtualization-cloud
+objective: "Cloud characteristics: metered use"
+difficulty: medium
+type: multiple
+status: published
+set: 2
+tags:
+  - cloud
+  - ingress
+  - egress
+  - cost
+prompt: A company plans to store large backups with a cloud provider. Which **two** statements about typical pricing are correct?
+options:
+  - id: ingress-free
+    text: Uploading data into the cloud (ingress) is usually free
+  - id: egress-billed
+    text: Downloading data out of the cloud (egress) is commonly charged
+  - id: storage-free
+    text: Storing data is free; only compute is billed
+  - id: egress-free
+    text: Egress is always free, so restores cost nothing
+  - id: flat
+    text: Cloud storage always has one flat yearly price
+correct:
+  - ingress-free
+  - egress-billed
+selectCount: 2
+explanation: |-
+  Cloud storage is **metered**: you usually pay for the **amount stored** and for **egress** (data leaving the cloud). **Ingress** (data coming in) is usually free.
+
+  This matters for backups: storing them is cheap, but a large restore can produce a noticeable egress bill.
+references:
+  - title: "NIST SP 800-145: The NIST Definition of Cloud Computing"
+    url: https://csrc.nist.gov/pubs/sp/800/145/final
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/

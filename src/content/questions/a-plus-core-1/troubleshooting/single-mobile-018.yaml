@@ -1,0 +1,32 @@
+id: ap1-ts-018
+exam: a-plus-core-1
+domain: troubleshooting
+objective: "Troubleshooting mobile devices: touchscreen"
+difficulty: easy
+type: single
+status: published
+set: 2
+tags:
+  - mobile
+  - digitizer
+  - calibration
+prompt: On a warehouse tablet, every tap registers about a centimetre to the left of where the finger touches. The picture looks normal. What should be tried first?
+options:
+  - id: calibrate
+    text: Recalibrate the touchscreen (digitizer)
+  - id: backlight
+    text: Replace the backlight
+  - id: battery
+    text: Replace the battery
+  - id: wifi
+    text: Forget and rejoin the Wi-Fi network
+correct: calibrate
+explanation: |-
+  Touches that land in the **wrong place** point to a **calibration** problem with the digitizer. Run the calibration tool or update the OS and firmware. If that fails, the digitizer may need replacing.
+
+  The backlight affects brightness, and the battery and Wi-Fi have no effect on where a touch registers.
+references:
+  - title: Touchscreen
+    url: https://en.wikipedia.org/wiki/Touchscreen
+  - title: CompTIA A+ Core 1 (220-1201) exam objectives
+    url: https://www.comptia.org/en-us/certifications/a/core-1-v15/
